@@ -1,0 +1,75 @@
+{
+"at": "2026-12-16T21:03:00Z",
+"items": [
+{
+"kind": "World",
+"day": "2026-12-16",
+"title": "Zelensky offers to step down",
+"note": "He says he would leave and not run again if it got Russia to end the war.",
+"url": "https://x.com/search?q=Zelensky%20offers%20to%20step%20down%20end%20war%20lang%3Aen"
+},
+{
+"kind": "World",
+"day": "2026-12-16",
+"title": "North Korea fires missiles",
+"note": "South Korea detected several launches toward the sea.",
+"url": "https://x.com/search?q=North%20Korea%20ballistic%20missile%20launch%20lang%3Aen"
+},
+{
+"kind": "Incident",
+"day": "2026-12-16",
+"title": "Deadly airstrikes in Yemen",
+"note": "Dozens of deaths and injuries are reported after Saudi-led strikes.",
+"url": "https://x.com/search?q=Yemen%20airstrikes%20lang%3Aen"
+},
+{
+"kind": "World",
+"day": "2026-12-16",
+"title": "Russia, Ukraine swap POWs",
+"note": "The two sides have begun a multi-day prisoner exchange.",
+"url": "https://x.com/search?q=Russia%20Ukraine%20prisoner%20swap%20lang%3Aen"
+},
+{
+"kind": "Politics",
+"day": "2026-12-16",
+"title": "Lecornu faces 4 censure votes",
+"note": "Motions over the 2027 budget, unlikely to pass without RN support.",
+"url": "https://x.com/search?q=France%20Lecornu%20no%20confidence%20vote%20lang%3Aen"
+},
+{
+"kind": "France",
+"day": "2026-12-16",
+"title": "Row over Kolinka tribute",
+"note": "RN plans to attend Thursday's homage to the Auschwitz survivor.",
+"url": "https://x.com/search?q=Ginette%20Kolinka%20tribute%20National%20Rally%20lang%3Aen"
+},
+{
+"kind": "World",
+"day": "2026-12-15",
+"title": "G20 summit ends divided",
+"note": "Leaders wrapped up the summit split over AI and Ukraine.",
+"url": "https://x.com/search?q=G20%20summit%20AI%20Ukraine%20lang%3Aen"
+},
+{
+"kind": "Economy",
+"day": "2026-12-16",
+"title": "Three nations form trade bloc",
+"note": "Canada, Mexico and Brazil announced closer ties amid US tariffs.",
+"url": "https://x.com/search?q=Canada%20Mexico%20Brazil%20trade%20bloc%20lang%3Aen"
+},
+{
+"kind": "Death",
+"day": "2026-12-14",
+"title": "Chief Raoni dies at 94",
+"note": "Brazil mourns the Kayapo leader and Amazon defender.",
+"url": "https://x.com/search?q=Chief%20Raoni%20death%20lang%3Aen"
+},
+{
+"kind": "Trending",
+"day": "2026-12-15",
+"title": "Trending on X in France",
+"note": "Lisnard, Nanterre, Mayotte, Raoni and Vasseur led the trends.",
+"url": "https://x.com/search?q=France%20trending%20lang%3Aen"
+}
+]
+}
