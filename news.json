@@ -1,89 +1,89 @@
 {
-  "at": "2026-12-16T23:14:13Z",
+  "at": "2026-12-16T23:38:38Z",
   "items": [
     {
       "kind": "World",
       "day": "2026-12-16",
-      "title": "Kyiv missiles kill seven",
-      "note": "Russian missiles killed seven in Kyiv as Zelensky offered to step down.",
-      "url": "https://x.com/search?q=Kyiv%20missile%20strike%20Zelensky%20step%20down%20lang%3Aen"
-    },
-    {
-      "kind": "Politics",
-      "day": "2026-12-16",
-      "title": "Lecornu forces 2027 budgets",
-      "note": "He survived four censure votes and used 49.3; adoption is due Friday.",
-      "url": "https://x.com/search?q=France%20Lecornu%20budget%2049.3%20censure%20lang%3Aen"
+      "title": "POW swap frees 2,004",
+      "note": "Largest swap of the war ends as missiles kill seven in Kyiv.",
+      "url": "https://x.com/search?q=Russia%20Ukraine%20prisoner%20swap%202004%20lang%3Aen"
     },
     {
       "kind": "Breaking",
       "day": "2026-12-16",
-      "title": "Israeli shell kills UN troops",
-      "note": "Four Nepalese peacekeepers died in Syria; Israel calls it inadvertent.",
+      "title": "Four UN peacekeepers die",
+      "note": "An Israeli shell hit a UN post in Syria, killing Nepalese troops.",
       "url": "https://x.com/search?q=UN%20peacekeepers%20killed%20Syria%20Israeli%20shell%20lang%3Aen"
-    },
-    {
-      "kind": "World",
-      "day": "2026-12-16",
-      "title": "Largest POW swap completed",
-      "note": "Russia and Ukraine freed 2,004 captives over two days in Belarus.",
-      "url": "https://x.com/search?q=Russia%20Ukraine%20prisoner%20swap%202004%20lang%3Aen"
-    },
-    {
-      "kind": "Economy",
-      "day": "2026-12-16",
-      "title": "Tankers hit, oil jumps 3%",
-      "note": "Drone strikes on Gulf tankers pushed Brent crude up to $85.52.",
-      "url": "https://x.com/search?q=oil%20tankers%20hit%20Gulf%20Brent%20price%20lang%3Aen"
     },
     {
       "kind": "Politics",
       "day": "2026-12-16",
-      "title": "Le Pen loses court challenge",
-      "note": "Top court refused her constitutional questions; her appeal is in March.",
-      "url": "https://x.com/search?q=Marine%20Le%20Pen%20court%20appeal%20March%20lang%3Aen"
-    },
-    {
-      "kind": "Economy",
-      "day": "2026-12-16",
-      "title": "EU and India sign trade deal",
-      "note": "The pact covers nearly 2 billion people; ratification is still needed.",
-      "url": "https://x.com/search?q=EU%20India%20free%20trade%20agreement%20signed%20lang%3Aen"
-    },
-    {
-      "kind": "Incident",
-      "day": "2026-12-16",
-      "title": "Haiti gang raids kill 300",
-      "note": "The UN counts nearly 300 dead in gang raids around Carrefour.",
-      "url": "https://x.com/search?q=Haiti%20gang%20raids%20UN%20300%20dead%20lang%3Aen"
-    },
-    {
-      "kind": "France",
-      "day": "2026-12-16",
-      "title": "Row over Kolinka tribute",
-      "note": "RN insists on attending Thursday's homage despite family opposition.",
-      "url": "https://x.com/search?q=Ginette%20Kolinka%20tribute%20National%20Rally%20lang%3Aen"
-    },
-    {
-      "kind": "Death",
-      "day": "2026-12-15",
-      "title": "Wally Serote dies at 82",
-      "note": "South Africa mourns its poet laureate and anti-apartheid campaigner.",
-      "url": "https://x.com/search?q=Wally%20Serote%20dies%20poet%20laureate%20lang%3Aen"
+      "title": "Lecornu forces budget",
+      "note": "He survives four censure votes, then uses 49.3 on 2027 budgets.",
+      "url": "https://x.com/search?q=Lecornu%2049.3%20budget%20censure%20votes%20lang%3Aen"
     },
     {
       "kind": "World",
       "day": "2026-12-16",
-      "title": "US court to hear Trump appeal",
-      "note": "Supreme Court will review the $83 million Carroll judgment on Trump.",
-      "url": "https://x.com/search?q=Supreme%20Court%20Trump%20Carroll%20appeal%20lang%3Aen"
+      "title": "Zelensky in Paris",
+      "note": "Macron backs a new European missile defence for Ukraine.",
+      "url": "https://x.com/search?q=Zelensky%20Macron%20Paris%20missile%20defence%20lang%3Aen"
     },
     {
-      "kind": "Trending",
+      "kind": "Economy",
       "day": "2026-12-16",
-      "title": "Trending on X in France",
-      "note": "#PSGSUN, Ndjantou and Akliouche led trends, ahead of Marvel talk.",
-      "url": "https://x.com/search?q=PSGSUN%20Ndjantou%20Akliouche%20trending%20France%20lang%3Aen"
+      "title": "India-EU trade deal",
+      "note": "The Brussels pact covers two billion people; approval is pending.",
+      "url": "https://x.com/search?q=India%20EU%20trade%20deal%20Brussels%20lang%3Aen"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-16",
+      "title": "Tankers hit in Gulf",
+      "note": "Drones hit tankers off Iraq as Iran warns over Hormuz shipping.",
+      "url": "https://x.com/search?q=tankers%20hit%20Iraq%20Hormuz%20Iran%20lang%3Aen"
+    },
+    {
+      "kind": "Politics",
+      "day": "2026-12-16",
+      "title": "Le Pen appeal set",
+      "note": "France's top court rejects her challenges before the 2027 vote.",
+      "url": "https://x.com/search?q=Le%20Pen%20court%20appeal%202027%20lang%3Aen"
+    },
+    {
+      "kind": "France",
+      "day": "2026-12-16",
+      "title": "France braces Saturday",
+      "note": "Over 1,200 cost-of-living actions are listed for 19 December.",
+      "url": "https://x.com/search?q=France%20protests%20December%2019%20cost%20living%20lang%3Aen"
+    },
+    {
+      "kind": "Incident",
+      "day": "2026-12-16",
+      "title": "India mine toll hits 18",
+      "note": "Dozens remain trapped after a West Bengal coal mine blast.",
+      "url": "https://x.com/search?q=India%20coal%20mine%20explosion%2018%20dead%20lang%3Aen"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-16",
+      "title": "North Korea fires again",
+      "note": "New missile launches follow Kim's nuclear-base visit this week.",
+      "url": "https://x.com/search?q=North%20Korea%20missile%20launch%20Kim%20lang%3Aen"
+    },
+    {
+      "kind": "France",
+      "day": "2026-12-16",
+      "title": "Under-15 social ban",
+      "note": "France aims to start youth social media limits on 1 April.",
+      "url": "https://x.com/search?q=France%20social%20media%20ban%20under%2015%20lang%3Aen"
+    },
+    {
+      "kind": "France",
+      "day": "2026-12-16",
+      "title": "Kolinka tribute row",
+      "note": "Her family will attend Thursday's homage despite the RN row.",
+      "url": "https://x.com/search?q=Ginette%20Kolinka%20tribute%20National%20Rally%20lang%3Aen"
     }
   ]
 }
