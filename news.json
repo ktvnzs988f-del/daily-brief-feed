@@ -1,75 +1,89 @@
 {
-"at": "2026-12-16T21:03:00Z",
-"items": [
-{
-"kind": "World",
-"day": "2026-12-16",
-"title": "Zelensky offers to step down",
-"note": "He says he would leave and not run again if it got Russia to end the war.",
-"url": "https://x.com/search?q=Zelensky%20offers%20to%20step%20down%20end%20war%20lang%3Aen"
-},
-{
-"kind": "World",
-"day": "2026-12-16",
-"title": "North Korea fires missiles",
-"note": "South Korea detected several launches toward the sea.",
-"url": "https://x.com/search?q=North%20Korea%20ballistic%20missile%20launch%20lang%3Aen"
-},
-{
-"kind": "Incident",
-"day": "2026-12-16",
-"title": "Deadly airstrikes in Yemen",
-"note": "Dozens of deaths and injuries are reported after Saudi-led strikes.",
-"url": "https://x.com/search?q=Yemen%20airstrikes%20lang%3Aen"
-},
-{
-"kind": "World",
-"day": "2026-12-16",
-"title": "Russia, Ukraine swap POWs",
-"note": "The two sides have begun a multi-day prisoner exchange.",
-"url": "https://x.com/search?q=Russia%20Ukraine%20prisoner%20swap%20lang%3Aen"
-},
-{
-"kind": "Politics",
-"day": "2026-12-16",
-"title": "Lecornu faces 4 censure votes",
-"note": "Motions over the 2027 budget, unlikely to pass without RN support.",
-"url": "https://x.com/search?q=France%20Lecornu%20no%20confidence%20vote%20lang%3Aen"
-},
-{
-"kind": "France",
-"day": "2026-12-16",
-"title": "Row over Kolinka tribute",
-"note": "RN plans to attend Thursday's homage to the Auschwitz survivor.",
-"url": "https://x.com/search?q=Ginette%20Kolinka%20tribute%20National%20Rally%20lang%3Aen"
-},
-{
-"kind": "World",
-"day": "2026-12-15",
-"title": "G20 summit ends divided",
-"note": "Leaders wrapped up the summit split over AI and Ukraine.",
-"url": "https://x.com/search?q=G20%20summit%20AI%20Ukraine%20lang%3Aen"
-},
-{
-"kind": "Economy",
-"day": "2026-12-16",
-"title": "Three nations form trade bloc",
-"note": "Canada, Mexico and Brazil announced closer ties amid US tariffs.",
-"url": "https://x.com/search?q=Canada%20Mexico%20Brazil%20trade%20bloc%20lang%3Aen"
-},
-{
-"kind": "Death",
-"day": "2026-12-14",
-"title": "Chief Raoni dies at 94",
-"note": "Brazil mourns the Kayapo leader and Amazon defender.",
-"url": "https://x.com/search?q=Chief%20Raoni%20death%20lang%3Aen"
-},
-{
-"kind": "Trending",
-"day": "2026-12-15",
-"title": "Trending on X in France",
-"note": "Lisnard, Nanterre, Mayotte, Raoni and Vasseur led the trends.",
-"url": "https://x.com/search?q=France%20trending%20lang%3Aen"
-}
-]
+  "at": "2026-12-16T23:14:13Z",
+  "items": [
+    {
+      "kind": "World",
+      "day": "2026-12-16",
+      "title": "Kyiv missiles kill seven",
+      "note": "Russian missiles killed seven in Kyiv as Zelensky offered to step down.",
+      "url": "https://x.com/search?q=Kyiv%20missile%20strike%20Zelensky%20step%20down%20lang%3Aen"
+    },
+    {
+      "kind": "Politics",
+      "day": "2026-12-16",
+      "title": "Lecornu forces 2027 budgets",
+      "note": "He survived four censure votes and used 49.3; adoption is due Friday.",
+      "url": "https://x.com/search?q=France%20Lecornu%20budget%2049.3%20censure%20lang%3Aen"
+    },
+    {
+      "kind": "Breaking",
+      "day": "2026-12-16",
+      "title": "Israeli shell kills UN troops",
+      "note": "Four Nepalese peacekeepers died in Syria; Israel calls it inadvertent.",
+      "url": "https://x.com/search?q=UN%20peacekeepers%20killed%20Syria%20Israeli%20shell%20lang%3Aen"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-16",
+      "title": "Largest POW swap completed",
+      "note": "Russia and Ukraine freed 2,004 captives over two days in Belarus.",
+      "url": "https://x.com/search?q=Russia%20Ukraine%20prisoner%20swap%202004%20lang%3Aen"
+    },
+    {
+      "kind": "Economy",
+      "day": "2026-12-16",
+      "title": "Tankers hit, oil jumps 3%",
+      "note": "Drone strikes on Gulf tankers pushed Brent crude up to $85.52.",
+      "url": "https://x.com/search?q=oil%20tankers%20hit%20Gulf%20Brent%20price%20lang%3Aen"
+    },
+    {
+      "kind": "Politics",
+      "day": "2026-12-16",
+      "title": "Le Pen loses court challenge",
+      "note": "Top court refused her constitutional questions; her appeal is in March.",
+      "url": "https://x.com/search?q=Marine%20Le%20Pen%20court%20appeal%20March%20lang%3Aen"
+    },
+    {
+      "kind": "Economy",
+      "day": "2026-12-16",
+      "title": "EU and India sign trade deal",
+      "note": "The pact covers nearly 2 billion people; ratification is still needed.",
+      "url": "https://x.com/search?q=EU%20India%20free%20trade%20agreement%20signed%20lang%3Aen"
+    },
+    {
+      "kind": "Incident",
+      "day": "2026-12-16",
+      "title": "Haiti gang raids kill 300",
+      "note": "The UN counts nearly 300 dead in gang raids around Carrefour.",
+      "url": "https://x.com/search?q=Haiti%20gang%20raids%20UN%20300%20dead%20lang%3Aen"
+    },
+    {
+      "kind": "France",
+      "day": "2026-12-16",
+      "title": "Row over Kolinka tribute",
+      "note": "RN insists on attending Thursday's homage despite family opposition.",
+      "url": "https://x.com/search?q=Ginette%20Kolinka%20tribute%20National%20Rally%20lang%3Aen"
+    },
+    {
+      "kind": "Death",
+      "day": "2026-12-15",
+      "title": "Wally Serote dies at 82",
+      "note": "South Africa mourns its poet laureate and anti-apartheid campaigner.",
+      "url": "https://x.com/search?q=Wally%20Serote%20dies%20poet%20laureate%20lang%3Aen"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-16",
+      "title": "US court to hear Trump appeal",
+      "note": "Supreme Court will review the $83 million Carroll judgment on Trump.",
+      "url": "https://x.com/search?q=Supreme%20Court%20Trump%20Carroll%20appeal%20lang%3Aen"
+    },
+    {
+      "kind": "Trending",
+      "day": "2026-12-16",
+      "title": "Trending on X in France",
+      "note": "#PSGSUN, Ndjantou and Akliouche led trends, ahead of Marvel talk.",
+      "url": "https://x.com/search?q=PSGSUN%20Ndjantou%20Akliouche%20trending%20France%20lang%3Aen"
+    }
+  ]
 }
