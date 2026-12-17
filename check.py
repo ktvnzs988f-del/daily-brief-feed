@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 
 # The longest time between two updates, in hours
 FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "playstation.json": 26}
+WINDOW = r"(?:(?:Early|Spring|Mid|Summer|Autumn|Late|Winter) )?20\d\d"
 MOST = 40  # games in `upcoming`
 STATUS = ["Announced", "On sale", "Selling fast", "Sold out"]
 DEAD = "Link does not open: "
@@ -178,6 +179,13 @@ def playstation(data, today, report, past):
             report.fix.append(f"{title}: release is not YYYY-MM-DD or YYYY-MM")
         elif release and release < today[:len(release)]:
             report.fix.append(f"{title}: already out, remove it from `upcoming`")
+        window, years = text(game.get("window")), re.findall(r"\b20\d\d\b", text(game.get("note")))
+        if window and not re.fullmatch(WINDOW, window):
+            report.fix.append(f"{title}: window is not like 2027 or Summer 2027")
+        elif window and not release and window[-4:] < today[:4]:
+            report.fix.append(f"{title}: window is over")
+        elif not window and not release and any(y > today[:4] for y in years):
+            report.check.append(f"{title}: the note tells a year to come. Put it in `window`")
         if not announced:
             report.check.append(f"{title}: no announced date. Look for the day it was first announced")
         elif is_day(announced) and announced > today:

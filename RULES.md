@@ -54,9 +54,10 @@ Names and links in the report are copied from the data files. They are never ins
   - The app calls this list "Top in France". Never use another chart for it, such as the downloads of a month, or of Europe.
   - Every `url` is the game's French page on playstation.com, with `/fr-fr/` in it.
   - If the ranking cannot be read, keep the last French list. The report names the commit that has it when the file holds another one.
-- `upcoming`: at most 40 games, each with `title`, `platform`, `release`, `announced`, `note`, `url`.
+- `upcoming`: at most 40 games, each with `title`, `platform`, `release`, `window`, `announced`, `note`, `url`.
   - Only games confirmed for PS5 or PS4.
   - `release` is `"YYYY-MM-DD"`, or `"YYYY-MM"` when only the month is known, otherwise `""`.
+  - `window` is for a game without `release`: the year, like `"2027"`, or with `Early`, `Spring`, `Mid`, `Summer`, `Autumn`, `Late` or `Winter` before it, like `"Summer 2027"`. The app shows it in place of "TBA". Use `""` when nothing is announced, or when `release` is filled in.
   - `announced` is the day the game was first officially announced. Use `""` only when no source gives it. The app sends no notification about a game without it.
   - On each run, look for games officially announced in the last 14 days and add them, also without a release date. Keep each for at least 14 days, as long as there is room.
   - Never remove a game with a release date before it is out. When the list is full, remove the games without a release date that were announced longest ago, also within their 14 days.
