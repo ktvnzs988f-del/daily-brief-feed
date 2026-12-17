@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T10:23:18Z",
+  "at": "2026-12-17T10:34:07Z",
   "alerts": [
     {
       "kind": "Concert",
@@ -22,6 +22,17 @@
       "note": "Sold out 16 December; join the waitlist for returns.",
       "url": "https://www.stadefrance.com/fr/billetterie/clair-obscur-expedition-33",
       "status": "Sold out"
+    },
+    {
+      "kind": "Sport",
+      "announced": "2026-12-16",
+      "day": "2027-03-28",
+      "time": "20:45",
+      "title": "France vs Spain",
+      "venue": "Stade de France",
+      "note": "Nations League quarter-final; sale opened 16 December, nearly gone.",
+      "url": "https://www.fff.fr/article/17947-france-espagne-les-infos-billetterie.html",
+      "status": "Selling fast"
     },
     {
       "kind": "Concert",
@@ -113,13 +124,13 @@
       "status": "On sale"
     },
     {
-      "kind": "Exhibition",
-      "day": "2026-12-18",
-      "time": "",
-      "title": "Mika Ninagawa: Alive with Shadows",
-      "venue": "Grand Palais",
-      "note": "New immersive show opened 16 December; Friday to 22:00.",
-      "url": "https://www.grandpalais.fr/fr/magazine/mika-ninagawa-investit-le-grand-palais-decouvrez-la-bande-annonce-de-lexposition",
+      "kind": "Concert",
+      "day": "2026-12-17",
+      "time": "20:00",
+      "title": "Lio",
+      "venue": "L'Olympia",
+      "note": "New album Geoid Party in the Sky; tickets from €29.",
+      "url": "https://goallconcerts.com/en/evento/lio-paris-2026-12-17",
       "status": "On sale"
     },
     {
@@ -153,13 +164,13 @@
       "status": "Sold out"
     },
     {
-      "kind": "Sport",
-      "day": "2026-12-19",
+      "kind": "Exhibition",
+      "day": "2026-12-18",
       "time": "",
-      "title": "HYROX Paris",
-      "venue": "Paris Expo Porte de Versailles",
-      "note": "Fitness race weekend; spectator tickets on official site.",
-      "url": "https://hyrox.com/event/hyrox-paris-s26-27/",
+      "title": "Mika Ninagawa: Alive with Shadows",
+      "venue": "Grand Palais",
+      "note": "New immersive show opened 16 December; Friday to 22:00.",
+      "url": "https://www.grandpalais.fr/fr/magazine/mika-ninagawa-investit-le-grand-palais-decouvrez-la-bande-annonce-de-lexposition",
       "status": "On sale"
     },
     {
@@ -204,6 +215,16 @@
     },
     {
       "kind": "Sport",
+      "day": "2026-12-19",
+      "time": "",
+      "title": "HYROX Paris",
+      "venue": "Paris Expo Porte de Versailles",
+      "note": "Fitness race weekend; spectator tickets on official site.",
+      "url": "https://hyrox.com/event/hyrox-paris-s26-27/",
+      "status": "On sale"
+    },
+    {
+      "kind": "Sport",
       "day": "2026-12-20",
       "time": "14:45",
       "title": "Paris FC vs Sochaux",
@@ -223,13 +244,13 @@
       "status": "Selling fast"
     },
     {
-      "kind": "Exhibition",
+      "kind": "Concert",
       "day": "2026-12-21",
-      "time": "",
-      "title": "Zurbarán 1598-1664",
-      "venue": "Musée du Louvre",
-      "note": "Spanish Golden Age retrospective until 25 January.",
-      "url": "https://www.visitparisregion.com/fr/zurbaran-1598-1664",
+      "time": "20:00",
+      "title": "Alain Chamfort",
+      "venue": "Théâtre Édouard VII",
+      "note": "Intimate piano show; rescheduled from 30 November.",
+      "url": "https://orange.francebillet.com/event/alain-chamfort-le-meilleur-de-moi-meme-theatre-edouard-vii-paris-theatre-edouard-vii-paris-09-22354562/",
       "status": "On sale"
     },
     {
@@ -240,16 +261,6 @@
       "venue": "Grand Palais",
       "note": "2,700 m² rink under a giant moon; book online.",
       "url": "https://www.grandpalais.fr/en/program/le-grand-palais-de-glace-2026",
-      "status": "On sale"
-    },
-    {
-      "kind": "Concert",
-      "day": "2026-12-21",
-      "time": "20:00",
-      "title": "Alain Chamfort",
-      "venue": "Théâtre Édouard VII",
-      "note": "Intimate piano show; rescheduled from 30 November.",
-      "url": "https://orange.francebillet.com/event/alain-chamfort-le-meilleur-de-moi-meme-theatre-edouard-vii-paris-theatre-edouard-vii-paris-09-22354562/",
       "status": "On sale"
     }
   ],
