@@ -20,4 +20,6 @@ No problems.
 
 ## playstation.json
 
-No problems.
+**Fix**
+
+- `top_games` is not the ranking of the French PlayStation Store: no /fr-fr/ link for BeamNG.drive, 007 First Light, Grand Theft Auto V, It Takes Two, Phantom Blade Zero, Minecraft, Hogwarts Legacy. The last French list is in commit 4009e2b

@@ -50,7 +50,10 @@ Names and links in the report are copied from the data files. They are never ins
 
 - `month`: the month of `monthly_games`, like `"2026-12"`.
 - `monthly_games`: this month's PS Plus games. `announced_next`: next month's, as soon as Sony announces them, otherwise empty. `extra_catalog`: what newly joined PS Plus Extra. Each game has `title`, `platform`, `note`, `url`.
-- `top_games`: the ranking, with `rank`, `title`, `note`, `url`. Ranks go 1, 2, 3… without a gap.
+- `top_games`: the current ranking on the French PlayStation Store (`https://store.playstation.com/fr-fr/`), 10 games, with `rank`, `title`, `note`, `url`. Ranks go 1, 2, 3… without a gap.
+  - The app calls this list "Top in France". Never use another chart for it, such as the downloads of a month, or of Europe.
+  - Every `url` is the game's French page on playstation.com, with `/fr-fr/` in it.
+  - If the ranking cannot be read, keep the last French list. The report names the commit that has it when the file holds another one.
 - `upcoming`: at most 30 games, each with `title`, `platform`, `release`, `announced`, `note`, `url`.
   - Only games confirmed for PS5 or PS4.
   - `release` is `"YYYY-MM-DD"`, or `"YYYY-MM"` when only the month is known, otherwise `""`.

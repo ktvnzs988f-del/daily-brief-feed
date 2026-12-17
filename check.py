@@ -164,7 +164,9 @@ def playstation(data, today, report, past):
         report.fix.append("`month` is not this month, as YYYY-MM")
     for key in ("monthly_games", "announced_next", "extra_catalog"):
         items(data, key, report, ["platform", "url"], empty=key == "announced_next")
-    ranks(items(data, "top_games", report, ["url"]), "`top_games`", report)
+    ranking = items(data, "top_games", report, ["url"])
+    ranks(ranking, "`top_games`", report)
+    top(ranking, report, past)
     upcoming = items(data, "upcoming", report, ["platform", "url"])
     days(upcoming, "upcoming", "announced", report)
     if len(upcoming) > 30:
@@ -199,6 +201,24 @@ def playstation(data, today, report, past):
             report.check.append(f"{name(title)} is gone from `upcoming`, but it was announced {announced}. Keep new games for 14 days")
 
 
+def is_french(game):
+    return isinstance(game, dict) and bool(re.match(r"https://(store|www)\.playstation\.com/fr-fr/", text(game.get("url"))))
+
+
+def top(found, report, past):
+    """The ranking of the French store: its links show where a list comes from."""
+    lists = [(old["commit"], old["top_games"]) for old in past if isinstance(old.get("top_games"), list) and old["top_games"]]
+    commit, last = next(((c, games) for c, games in lists if all(map(is_french, games))), ("", []))
+    foreign = [name(game["title"]) for game in found if text(game.get("url")) and not is_french(game)]
+    if foreign:
+        where = f". The last French list is in commit {commit}" if commit else ""
+        report.fix.append(f"`top_games` is not the ranking of the French PlayStation Store: no /fr-fr/ link for {', '.join(foreign)}{where}")
+    elif last and len(found) >= 4:
+        new = [g for g in found if not any(same(text(g["title"]), text(old.get("title"))) for old in last)]
+        if len(new) > len(found) / 2:
+            report.check.append(f"`top_games`: {len(new)} of {len(found)} games are new since commit {commit}. Is it still the ranking of the French PlayStation Store?")
+
+
 CHECKS = {"news.json": news, "ai.json": ai, "music.json": music, "paris.json": paris, "playstation.json": playstation}
 
 
@@ -207,7 +227,7 @@ def git(*args):
 
 
 def history(file):
-    """The versions of the last 30 days, the newest first, without the one of now."""
+    """The versions of the last 30 days, the newest first, without the one of now. Each knows its commit."""
     versions = []
     for commit in git("log", "--since=30.days", "--format=%H", "--", file).split()[1:]:
         try:
@@ -215,7 +235,7 @@ def history(file):
         except (subprocess.CalledProcessError, ValueError):
             continue
         if isinstance(data, dict):
-            versions.append(data)
+            versions.append(data | {"commit": commit[:7]})
     return versions
 
 
