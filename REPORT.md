@@ -20,10 +20,6 @@ No problems.
 
 ## playstation.json
 
-**Fix**
-
-- `upcoming` has 31 games; at most 30
-
 **Check**
 
-- BioShock Memento Mori is gone from `upcoming`, but it was announced 2026-12-10. Keep new games for 14 days
+- BioShock Memento Mori is gone from `upcoming`, but it was announced 2026-12-10. Keep new games for 14 days, unless it is not confirmed for PS5 or PS4
