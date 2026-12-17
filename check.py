@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 
 # The longest time between two updates, in hours
 FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "playstation.json": 26}
+MOST = 40  # games in `upcoming`
 STATUS = ["Announced", "On sale", "Selling fast", "Sold out"]
 DEAD = "Link does not open: "
 
@@ -169,8 +170,8 @@ def playstation(data, today, report, past):
     top(ranking, report, past)
     upcoming = items(data, "upcoming", report, ["platform", "url"])
     days(upcoming, "upcoming", "announced", report)
-    if len(upcoming) > 30:
-        report.fix.append(f"`upcoming` has {len(upcoming)} games; at most 30")
+    if len(upcoming) > MOST:
+        report.fix.append(f"`upcoming` has {len(upcoming)} games; at most {MOST}")
     for game in upcoming:
         title, release, announced = name(game["title"]), text(game.get("release")), text(game.get("announced"))
         if release and not is_release(release):
@@ -196,9 +197,9 @@ def playstation(data, today, report, past):
         if any(same(title, text(g["title"])) for g in upcoming):
             continue
         if is_release(release) and release >= today[:len(release)]:
-            report.check.append(f"{name(title)} is gone from `upcoming`, but it comes out {release}. Put it back, unless it was cancelled")
-        elif is_day(announced) and announced > fortnight:
-            report.check.append(f"{name(title)} is gone from `upcoming`, but it was announced {announced}. Keep new games for 14 days")
+            report.check.append(f"{name(title)} is gone from `upcoming`, but it comes out {release}. Put it back, unless it was cancelled or is not confirmed for PS5 or PS4")
+        elif is_day(announced) and announced > fortnight and len(upcoming) < MOST:
+            report.check.append(f"{name(title)} is gone from `upcoming`, but it was announced {announced}. Keep new games for 14 days, unless it is not confirmed for PS5 or PS4")
 
 
 def is_french(game):
