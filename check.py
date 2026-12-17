@@ -1,0 +1,296 @@
+#!/usr/bin/env python3
+"""Checks the data files against RULES.md and writes REPORT.md. Runs after each push, and once a day with --daily.
+
+--daily also opens the links and looks for files that are no longer updated.
+Ends with 1, so that GitHub sends an email, when a file cannot be read or is too old.
+"""
+import json
+import re
+import subprocess
+import sys
+import unicodedata
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+# The longest time between two updates, in hours
+FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "playstation.json": 26}
+STATUS = ["Announced", "On sale", "Selling fast", "Sold out"]
+DEAD = "Link does not open: "
+
+
+class Report:
+    def __init__(self):
+        self.fix, self.check, self.broken = [], [], False
+
+
+def text(value):
+    return value.strip() if isinstance(value, str) else ""
+
+
+def name(value):
+    """A title from the data, safe to show on one line."""
+    return re.sub(r"[\s`<>\[\]*_#|]+", " ", text(value)).strip()[:80] or "an item without a title"
+
+
+def is_day(value):
+    try:
+        return bool(re.fullmatch(r"\d{4}-\d\d-\d\d", value)) and bool(datetime.strptime(value, "%Y-%m-%d"))
+    except (TypeError, ValueError):
+        return False
+
+
+def is_release(value):
+    return is_day(value) or (isinstance(value, str) and is_day(value + "-01"))
+
+
+def moment(value):
+    try:
+        time = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return time if time.tzinfo else None
+    except (AttributeError, ValueError):
+        return None
+
+
+def plain(title):
+    letters = unicodedata.normalize("NFKD", title).casefold()
+    return "".join(c for c in letters if c.isalnum())
+
+
+def same(a, b):
+    """The same game, whatever its signs, and with or without its subtitle; as the app does it."""
+    main = lambda t: re.split(r":|\s[-–—(]", t)[0] or t
+    return plain(a) in (plain(b), plain(main(b))) or plain(main(a)) == plain(b)
+
+
+def items(data, key, report, fields, empty=False):
+    """The items of a list. `fields` must be there and filled in."""
+    found = data.get(key)
+    if not isinstance(found, list):
+        report.fix.append(f"`{key}` is missing or is not a list")
+        return []
+    if not found and not empty:
+        report.fix.append(f"`{key}` is empty")
+    good, seen = [], set()
+    for item in found:
+        if not isinstance(item, dict) or not text(item.get("title")):
+            report.fix.append(f"`{key}` has an item without a title")
+            continue
+        missing = [f for f in fields if not text(item.get(f))]
+        if missing:
+            report.fix.append(f"{name(item['title'])} (`{key}`): no {', '.join(missing)}")
+        if text(item.get("url")) and not text(item["url"]).startswith("https://"):
+            report.fix.append(f"{name(item['title'])} (`{key}`): the url does not start with https://")
+        mark = (plain(text(item["title"])) or text(item["title"]), text(item.get("day")), text(item.get("artist")))
+        if mark in seen:
+            report.fix.append(f"{name(item['title'])} is in `{key}` twice")
+        seen.add(mark)
+        good.append(item)
+    return good
+
+
+def days(found, key, field, report):
+    for item in found:
+        if text(item.get(field)) and not is_day(text(item[field])):
+            report.fix.append(f"{name(item['title'])} (`{key}`): {field} is not YYYY-MM-DD")
+
+
+def ranks(found, where, report):
+    if [i.get("rank") for i in found] != list(range(1, len(found) + 1)):
+        report.fix.append(f"{where}: the ranks do not go 1, 2, 3…")
+
+
+def news(data, today, report, past):
+    found = items(data, "items", report, ["day", "kind", "url"])
+    days(found, "items", "day", report)
+    if len(found) > 15:
+        report.fix.append(f"`items` has {len(found)} stories; the app shows 15")
+
+
+def ai(data, today, report, past):
+    found = items(data, "posts", report, ["day", "who", "url"], empty=True)
+    days(found, "posts", "day", report)
+    if len(found) > 100:
+        report.fix.append(f"`posts` has {len(found)} posts; the app shows 100")
+    for post in found:
+        if text(post.get("url")).startswith("https://") and not text(post["url"]).startswith("https://x.com/"):
+            report.fix.append(f"{name(post['title'])}: the url is not on https://x.com/")
+
+
+def music(data, today, report, past):
+    charts = data.get("charts")
+    if not isinstance(charts, list) or not charts:
+        report.fix.append("`charts` is missing or empty")
+        return
+    for chart in charts:
+        if not isinstance(chart, dict) or not text(chart.get("category")) or not text(chart.get("source")):
+            report.fix.append("A chart has no category or source")
+            continue
+        own = Report()
+        ranks(items(chart, "songs", own, ["artist"]), "`songs`", own)
+        report.fix += [f"Chart {name(chart['category'])}: {line}" for line in own.fix]
+
+
+def paris(data, today, report, past):
+    alerts = items(data, "alerts", report, ["announced", "kind", "status", "url"], empty=True)
+    upcoming = items(data, "upcoming", report, ["day", "kind", "status", "url"], empty=True)
+    if not alerts and not upcoming:
+        report.fix.append("Both `alerts` and `upcoming` are empty")
+    days(alerts, "alerts", "announced", report)
+    for key, found in (("alerts", alerts), ("upcoming", upcoming)):
+        days(found, key, "day", report)
+        for event in found:
+            title = f"{name(event['title'])} (`{key}`)"
+            if text(event.get("status")) and text(event["status"]) not in STATUS:
+                report.fix.append(f"{title}: status must be one of {', '.join(STATUS)}")
+            if text(event.get("time")) and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", text(event["time"])):
+                report.fix.append(f"{title}: time is not HH:MM")
+            if is_day(text(event.get("day"))) and text(event["day"]) < today:
+                report.fix.append(f"{title}: the day is over")
+            if is_day(text(event.get("announced"))) and text(event["announced"]) > today:
+                report.fix.append(f"{title}: announced is in the future")
+    idea = data.get("suggestion")
+    if not isinstance(idea, dict) or not text(idea.get("title")):
+        report.fix.append("`suggestion` is missing")
+
+
+def playstation(data, today, report, past):
+    month = text(data.get("month"))
+    last = (datetime.strptime(today[:7], "%Y-%m") - timedelta(days=1)).strftime("%Y-%m")
+    if month not in (today[:7], last):
+        report.fix.append("`month` is not this month, as YYYY-MM")
+    for key in ("monthly_games", "announced_next", "extra_catalog"):
+        items(data, key, report, ["platform", "url"], empty=key == "announced_next")
+    ranks(items(data, "top_games", report, ["url"]), "`top_games`", report)
+    upcoming = items(data, "upcoming", report, ["platform", "url"])
+    days(upcoming, "upcoming", "announced", report)
+    if len(upcoming) > 30:
+        report.fix.append(f"`upcoming` has {len(upcoming)} games; at most 30")
+    for game in upcoming:
+        title, release, announced = name(game["title"]), text(game.get("release")), text(game.get("announced"))
+        if release and not is_release(release):
+            report.fix.append(f"{title}: release is not YYYY-MM-DD or YYYY-MM")
+        elif release and release < today[:len(release)]:
+            report.fix.append(f"{title}: already out, remove it from `upcoming`")
+        if not announced:
+            report.check.append(f"{title}: no announced date. Look for the day it was first announced")
+        elif is_day(announced) and announced > today:
+            report.fix.append(f"{title}: announced is in the future")
+        if text(game.get("platform")) and not re.search(r"PS[45]", text(game["platform"])):
+            report.fix.append(f"{title}: platform names no PS5 or PS4")
+
+    # A game of the last weeks that is gone too early; how it was when last seen decides.
+    known = []
+    for old in past:
+        for game in old.get("upcoming") if isinstance(old.get("upcoming"), list) else []:
+            if isinstance(game, dict) and text(game.get("title")) and not any(same(text(game["title"]), text(k["title"])) for k in known):
+                known.append(game)
+    fortnight = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=14)).strftime("%Y-%m-%d")
+    for game in known:
+        title, release, announced = text(game["title"]), text(game.get("release")), text(game.get("announced"))
+        if any(same(title, text(g["title"])) for g in upcoming):
+            continue
+        if is_release(release) and release >= today[:len(release)]:
+            report.check.append(f"{name(title)} is gone from `upcoming`, but it comes out {release}. Put it back, unless it was cancelled")
+        elif is_day(announced) and announced > fortnight:
+            report.check.append(f"{name(title)} is gone from `upcoming`, but it was announced {announced}. Keep new games for 14 days")
+
+
+CHECKS = {"news.json": news, "ai.json": ai, "music.json": music, "paris.json": paris, "playstation.json": playstation}
+
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, text=True, check=True).stdout
+
+
+def history(file):
+    """The versions of the last 30 days, the newest first, without the one of now."""
+    versions = []
+    for commit in git("log", "--since=30.days", "--format=%H", "--", file).split()[1:]:
+        try:
+            data = json.loads(git("show", f"{commit}:{file}"))
+        except (subprocess.CalledProcessError, ValueError):
+            continue
+        if isinstance(data, dict):
+            versions.append(data)
+    return versions
+
+
+def links(value):
+    """Every link of a file, except to X, which answers the same for every address."""
+    if isinstance(value, dict):
+        own = [text(value["url"])] if text(value.get("url")).startswith("https://") else []
+        return own + [u for v in value.values() for u in links(v)]
+    if isinstance(value, list):
+        return [u for v in value for u in links(v)]
+    return []
+
+
+def is_dead(url):
+    """Only a clear "not found" counts: many sites refuse programs."""
+    try:
+        request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; link check)"})
+        with urllib.request.urlopen(request, timeout=20):
+            return False
+    except urllib.error.HTTPError as error:
+        return error.code in (404, 410)
+    except Exception:
+        return False
+
+
+def check(file, now, daily, before):
+    report = Report()
+    try:
+        data = json.loads(Path(file).read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError
+    except (OSError, ValueError):
+        report.fix.append("The file is missing or is not valid JSON")
+        report.broken = True
+        return report
+    at = moment(data.get("at"))
+    if not at:
+        report.fix.append("`at` is not a time like 2026-12-17T17:08:10Z")
+    elif at > now + timedelta(minutes=15):
+        report.fix.append("`at` is in the future")
+    elif daily and now - at > timedelta(hours=FILES[file]):
+        report.fix.append(f"Not updated since {at:%Y-%m-%d %H:%M} UTC. Did the task stop?")
+        report.broken = True
+    # What was right when it was written is right
+    today = min(at or now, now).astimezone(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d")
+    CHECKS[file](data, today, report, history(file))
+    urls = sorted({u for u in links(data) if not re.match(r"https://(www\.)?(x|twitter)\.com/", u) and not re.search(r"[\s`]", u)})
+    if daily:
+        with ThreadPoolExecutor(8) as pool:
+            dead = [u for u, gone in zip(urls, pool.map(is_dead, urls)) if gone]
+    else:  # what the last daily check found, while it is still in the file
+        dead = [u for u in urls if f"- {DEAD}`{u}`" in before]
+    report.fix += [f"{DEAD}`{u}`" for u in dead]
+    return report
+
+
+def main():
+    daily, now, out = "--daily" in sys.argv, datetime.now(timezone.utc), Path("REPORT.md")
+    before = out.read_text(encoding="utf-8").splitlines() if out.exists() else []
+    lines, broken = ["# Report", "", "Written by `check.py` after each push. What to do with it is in `RULES.md`."], False
+    for file in FILES:
+        report = check(file, now, daily, before)
+        broken |= report.broken
+        lines += ["", f"## {file}", ""]
+        if not report.fix and not report.check:
+            lines.append("No problems.")
+        for title, found in (("Fix", report.fix), ("Check", report.check)):
+            if found:
+                lines += [f"**{title}**", ""] + [f"- {line}" for line in dict.fromkeys(found)] + [""]
+        while lines[-1] == "":
+            lines.pop()
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(out.read_text(encoding="utf-8"))
+    return 1 if broken else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,45 @@
+name: Check the data
+
+on:
+  push:
+    branches: [main]
+    paths: ["*.json", "check.py", ".github/workflows/check.yml"]
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One at a time; of those that wait, only the latest runs.
+concurrency:
+  group: check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Check
+        id: check
+        env:
+          DAILY: ${{ github.event_name != 'push' && '--daily' || '' }}
+        run: python3 check.py $DAILY
+      - name: Save the report
+        if: success() || steps.check.outcome == 'failure'
+        run: |
+          git add REPORT.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Update REPORT.md"
+          for i in 1 2 3 4 5; do
+            git push -q && exit 0
+            sleep $((i * 2))
+            git pull -q --rebase
+          done
+          exit 1
