@@ -1,6 +1,28 @@
 {
-  "at": "2026-12-17T10:34:07Z",
+  "at": "2026-12-17T16:54:51Z",
   "alerts": [
+    {
+      "kind": "Concert",
+      "announced": "2026-12-17",
+      "day": "2028-07-28",
+      "time": "",
+      "title": "Clair Obscur: A Painted Symphony",
+      "venue": "Stade de France",
+      "note": "Second date added; sale opened 17 December 17:00; 29 July sold out.",
+      "url": "https://www.stadefrance.com/fr/billetterie/clair-obscur-expedition-33",
+      "status": "Selling fast"
+    },
+    {
+      "kind": "Show",
+      "announced": "2026-12-17",
+      "day": "2026-12-17",
+      "time": "19:30",
+      "title": "Rituels — tonight cancelled",
+      "venue": "Opéra Bastille",
+      "note": "17 December 19:30 cancelled (strike); run continues to 2 January.",
+      "url": "https://www.operadeparis.fr/saison-26-27/ballet/rituels?r=1",
+      "status": "Announced"
+    },
     {
       "kind": "Concert",
       "announced": "2026-12-17",
@@ -14,14 +36,47 @@
     },
     {
       "kind": "Concert",
-      "announced": "2026-12-16",
-      "day": "2028-07-29",
-      "time": "",
-      "title": "Clair Obscur: A Painted Symphony",
-      "venue": "Stade de France",
-      "note": "Sold out 16 December; join the waitlist for returns.",
-      "url": "https://www.stadefrance.com/fr/billetterie/clair-obscur-expedition-33",
-      "status": "Sold out"
+      "announced": "2026-12-17",
+      "day": "2027-07-05",
+      "time": "20:00",
+      "title": "Leon Bridges",
+      "venue": "Zénith Paris - La Villette",
+      "note": "The Happiness Anytime Tour; general sale opened 17 December.",
+      "url": "https://concerts.paris/events/tour-leon-bridges-paris",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-17",
+      "day": "2027-05-19",
+      "time": "20:00",
+      "title": "Ricardo Arjona",
+      "venue": "L'Olympia",
+      "note": "New Paris date; on sale 17 December after Madrid sold out.",
+      "url": "https://concerts.paris/events/serie-ricardo-arjona-mundo-arjona",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-17",
+      "day": "2027-06-23",
+      "time": "20:00",
+      "title": "Beth Hart",
+      "venue": "Le Grand Rex",
+      "note": "Extra Grand Rex night added; on sale 17 December, from €57.50.",
+      "url": "https://orange.francebillet.com/artist/beth-hart/beth-hart-tournee-3935148/",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-17",
+      "day": "2027-04-24",
+      "time": "20:00",
+      "title": "Zaïko Langa Langa",
+      "venue": "Adidas Arena",
+      "note": "On sale 18 December; return after sold-out Zénith in April 2026.",
+      "url": "https://concerts.paris/events/tour-zaiko-langa-langa",
+      "status": "Announced"
     },
     {
       "kind": "Sport",
@@ -30,9 +85,9 @@
       "time": "20:45",
       "title": "France vs Spain",
       "venue": "Stade de France",
-      "note": "Nations League quarter-final; sale opened 16 December, nearly gone.",
+      "note": "Nations League quarter-final; general sale opened 16 December.",
       "url": "https://www.fff.fr/article/17947-france-espagne-les-infos-billetterie.html",
-      "status": "Selling fast"
+      "status": "On sale"
     },
     {
       "kind": "Concert",
@@ -41,7 +96,7 @@
       "time": "20:00",
       "title": "Theodora",
       "venue": "Accor Arena",
-      "note": "Sexy Tour 4 Life finale; on sale since 16 December.",
+      "note": "Sexy Tour 4 Life finale 13 and 14 December; on sale since 16 December.",
       "url": "https://concerts.paris/nl/events/serie-theodora-sexy-tour-4-life",
       "status": "Selling fast"
     },
@@ -58,12 +113,23 @@
     },
     {
       "kind": "Concert",
+      "announced": "2026-12-16",
+      "day": "2027-06-25",
+      "time": "20:00",
+      "title": "Milo J",
+      "venue": "Bataclan",
+      "note": "LVEMC Tour; presale 17 December, general sale 18 December.",
+      "url": "https://concerts.paris/events/tour-milo-j-paris",
+      "status": "Announced"
+    },
+    {
+      "kind": "Concert",
       "announced": "2026-12-14",
       "day": "2027-04-29",
       "time": "20:00",
       "title": "Chance the Rapper",
       "venue": "Élysée Montmartre",
-      "note": "Coloring Book 10-year tour; sale opens 18 December.",
+      "note": "Coloring Book 10-year tour; presale open, general sale 18 December.",
       "url": "https://www.officialcharts.com/chart-news/chance-the-rapper-coloring-book-10-year-euro-uk-tour-2027-tickets-dates-venues/",
       "status": "Announced"
     },
@@ -102,6 +168,17 @@
     },
     {
       "kind": "Concert",
+      "announced": "2026-12-11",
+      "day": "2027-04-24",
+      "time": "18:00",
+      "title": "Lecya",
+      "venue": "L'Olympia",
+      "note": "First tour; on sale since 11 December after sold-out Cigale nights.",
+      "url": "https://findmuse.app/concerts/paris/lecya-lolympia-2027-04-24",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
       "announced": "2026-12-10",
       "day": "2027-06-24",
       "time": "20:00",
@@ -110,6 +187,28 @@
       "note": "Moved from Bercy; on sale since 10 December.",
       "url": "https://www.plenitudearena.com/evenement/jennifer-lopez/",
       "status": "On sale"
+    },
+    {
+      "kind": "Sport",
+      "announced": "2026-12-10",
+      "day": "2027-05-15",
+      "time": "10:30",
+      "title": "Coupe de France Handball Finals",
+      "venue": "Accor Arena",
+      "note": "Ten finals 15 and 16 May; tickets on sale since 10 December.",
+      "url": "https://www.ffhandball.fr/evenement/finales-de-coupes-de-france-caisse-depargne-2027/",
+      "status": "On sale"
+    },
+    {
+      "kind": "Event",
+      "announced": "2026-12-10",
+      "day": "2026-12-31",
+      "time": "23:50",
+      "title": "New Year's Eve Champs-Élysées",
+      "venue": "Champs-Élysées",
+      "note": "Free; mapping 23:50, fireworks at midnight; avenue opens 19:00.",
+      "url": "https://stillinparis.com/todoin/specialevents/nye/new-years-eve-champs-elysees-paris/",
+      "status": "Announced"
     }
   ],
   "upcoming": [
@@ -121,7 +220,7 @@
       "venue": "Zénith Paris - La Villette",
       "note": "First album live at the Zénith; doors 18:30.",
       "url": "https://le-zenith.com/shows/Jolagreen23-21936",
-      "status": "On sale"
+      "status": "Selling fast"
     },
     {
       "kind": "Concert",
@@ -129,7 +228,7 @@
       "time": "20:00",
       "title": "Lio",
       "venue": "L'Olympia",
-      "note": "New album Geoid Party in the Sky; tickets from €29.",
+      "note": "New album Geoid Party in the Sky, live at L'Olympia tonight.",
       "url": "https://goallconcerts.com/en/evento/lio-paris-2026-12-17",
       "status": "On sale"
     },
@@ -139,7 +238,7 @@
       "time": "20:00",
       "title": "Soweto Gospel Choir",
       "venue": "Casino de Paris",
-      "note": "Pou Zot! gospel show; tickets from €26.50.",
+      "note": "Pou Zot! gospel show; also 19 and 20 December; from €26.50.",
       "url": "https://orange.francebillet.com/event/soweto-gospel-choir-pou-zot-casino-de-paris-paris-09-21735533/",
       "status": "On sale"
     },
@@ -159,9 +258,9 @@
       "time": "20:00",
       "title": "Orelsan",
       "venue": "Accor Arena",
-      "note": "Residency night; certified resale only on official site.",
+      "note": "Released and resale tickets on sale; also 19 and 20 December.",
       "url": "https://www.accorarena.com/fr/programmation/orelsan--542ab",
-      "status": "Sold out"
+      "status": "Selling fast"
     },
     {
       "kind": "Exhibition",
@@ -189,8 +288,18 @@
       "time": "15:00",
       "title": "Le Roi Soleil",
       "venue": "Dôme de Paris",
-      "note": "Final Paris run opens 19 December; also 20:30.",
+      "note": "Final Paris run opens 19 December; also 20:30 and 20 December.",
       "url": "https://www.ledomedeparis.com/fr/spectacle/381/le-roi-soleil",
+      "status": "On sale"
+    },
+    {
+      "kind": "Sport",
+      "day": "2026-12-19",
+      "time": "16:35",
+      "title": "Racing 92 vs Vannes",
+      "venue": "Plenitude Arena",
+      "note": "Top 14 clash in Nanterre; tickets on sale at the club.",
+      "url": "https://www.racing92.fr/billetterie/racing-92-rc-vannes/",
       "status": "On sale"
     },
     {
@@ -209,18 +318,18 @@
       "time": "21:00",
       "title": "Stade Français vs Toulouse",
       "venue": "Stade de France",
-      "note": "Top 14 Classico; pre-show from 19:15, tickets from €15.",
+      "note": "Top 14 Classico; 60,000+ sold; gates 19:15, pre-show 20:00.",
       "url": "https://orange.francebillet.com/event/stade-francais-paris-stade-toulousain-stade-de-france-22390919/",
       "status": "Selling fast"
     },
     {
-      "kind": "Sport",
-      "day": "2026-12-19",
-      "time": "",
-      "title": "HYROX Paris",
-      "venue": "Paris Expo Porte de Versailles",
-      "note": "Fitness race weekend; spectator tickets on official site.",
-      "url": "https://hyrox.com/event/hyrox-paris-s26-27/",
+      "kind": "Exhibition",
+      "day": "2026-12-20",
+      "time": "09:30",
+      "title": "La naissance des vagues",
+      "venue": "La Conciergerie",
+      "note": "Last day; installation under the medieval vaults, to 18:00.",
+      "url": "https://www.paris.fr/evenements/la-naissance-des-vagues-128386",
       "status": "On sale"
     },
     {
@@ -251,16 +360,6 @@
       "venue": "Théâtre Édouard VII",
       "note": "Intimate piano show; rescheduled from 30 November.",
       "url": "https://orange.francebillet.com/event/alain-chamfort-le-meilleur-de-moi-meme-theatre-edouard-vii-paris-theatre-edouard-vii-paris-09-22354562/",
-      "status": "On sale"
-    },
-    {
-      "kind": "Event",
-      "day": "2026-12-21",
-      "time": "",
-      "title": "Le Grand Palais de Glace",
-      "venue": "Grand Palais",
-      "note": "2,700 m² rink under a giant moon; book online.",
-      "url": "https://www.grandpalais.fr/en/program/le-grand-palais-de-glace-2026",
       "status": "On sale"
     }
   ],
