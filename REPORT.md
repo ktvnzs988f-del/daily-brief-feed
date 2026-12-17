@@ -20,7 +20,10 @@ No problems.
 
 ## playstation.json
 
+**Fix**
+
+- `upcoming` has 31 games; at most 30
+
 **Check**
 
-- Clutch is gone from `upcoming`, but it comes out 2027-03-08. Put it back, unless it was cancelled
-- Lords of the Fallen II is gone from `upcoming`, but it comes out 2027-04-29. Put it back, unless it was cancelled
+- BioShock Memento Mori is gone from `upcoming`, but it was announced 2026-12-10. Keep new games for 14 days
