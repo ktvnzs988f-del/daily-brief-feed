@@ -1,1 +1,264 @@
-{"at":"2026-12-17T10:06:06Z","events":[{"kind":"Concert","announced":"2026-12-16","day":"2028-04-10","time":"","title":"Adèle Castillon","venue":"Accor Arena","note":"First Bercy show announced; general sale opened 16 December.","url":"https://www.accorarena.com/fr/programmation/adele-castillon--f0399","status":"On sale"},{"kind":"Concert","announced":"2026-12-14","day":"2028-07-29","time":"","title":"Clair Obscur: A Painted Symphony","venue":"Stade de France","note":"Stade de France finale announced; tickets opened 14 December.","url":"https://www.stadefrance.com/fr/billetterie/clair-obscur-expedition-33","status":"On sale"},{"kind":"Concert","announced":"2026-12-14","day":"2027-04-29","time":"20:00","title":"Chance the Rapper","venue":"Élysée Montmartre","note":"Paris opener announced; tickets open 18 December at 10:00.","url":"https://www.officialcharts.com/chart-news/chance-the-rapper-coloring-book-10-year-euro-uk-tour-2027-tickets-dates-venues/","status":"Announced"},{"kind":"Concert","announced":"2026-12-11","day":"2027-07-09","time":"20:00","title":"Frieren Film Concert","venue":"Zénith Paris - La Villette","note":"Paris date announced; general sale opened 11 December.","url":"https://www.brusselsphilharmonic.be/en/concerts/frieren-beyond-journeys-end-film-concert-09-07-2027","status":"On sale"},{"kind":"Concert","announced":"2026-12-10","day":"2027-06-24","time":"20:00","title":"Jennifer Lopez","venue":"Plenitude Arena","note":"Moved to Plenitude Arena; tickets opened 10 December.","url":"https://www.plenitudearena.com/evenement/jennifer-lopez/","status":"On sale"}]}
+{
+  "at": "2026-12-17T10:23:18Z",
+  "alerts": [
+    {
+      "kind": "Concert",
+      "announced": "2026-12-17",
+      "day": "2027-12-04",
+      "time": "20:30",
+      "title": "Sheila Tour 65",
+      "venue": "Salle Pleyel",
+      "note": "65-year tour; general sale opened 17 December; also 5 December.",
+      "url": "https://www.sortiraparis.com/scenes/concert-musique/articles/361391-sheila-en-concert-a-la-salle-pleyel-a-paris-en-decembre-2027",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-16",
+      "day": "2028-07-29",
+      "time": "",
+      "title": "Clair Obscur: A Painted Symphony",
+      "venue": "Stade de France",
+      "note": "Sold out 16 December; join the waitlist for returns.",
+      "url": "https://www.stadefrance.com/fr/billetterie/clair-obscur-expedition-33",
+      "status": "Sold out"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-16",
+      "day": "2027-12-13",
+      "time": "20:00",
+      "title": "Theodora",
+      "venue": "Accor Arena",
+      "note": "Sexy Tour 4 Life finale; on sale since 16 December.",
+      "url": "https://concerts.paris/nl/events/serie-theodora-sexy-tour-4-life",
+      "status": "Selling fast"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-16",
+      "day": "2028-04-10",
+      "time": "",
+      "title": "Adèle Castillon",
+      "venue": "Accor Arena",
+      "note": "First Bercy show; general sale opened 16 December.",
+      "url": "https://www.accorarena.com/fr/programmation/adele-castillon--f0399",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-14",
+      "day": "2027-04-29",
+      "time": "20:00",
+      "title": "Chance the Rapper",
+      "venue": "Élysée Montmartre",
+      "note": "Coloring Book 10-year tour; sale opens 18 December.",
+      "url": "https://www.officialcharts.com/chart-news/chance-the-rapper-coloring-book-10-year-euro-uk-tour-2027-tickets-dates-venues/",
+      "status": "Announced"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-14",
+      "day": "2027-09-22",
+      "time": "19:00",
+      "title": "Cannibal Corpse",
+      "venue": "L'Olympia",
+      "note": "With Deicide and Kataklysm; on sale since 14 December.",
+      "url": "https://concerts.paris/nl/events/serie-cannibal-corpse-deicide-kataklysm",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-11",
+      "day": "2027-07-09",
+      "time": "20:00",
+      "title": "Frieren Film Concert",
+      "venue": "Zénith Paris - La Villette",
+      "note": "Film concert with Evan Call; on sale since 11 December.",
+      "url": "https://www.brusselsphilharmonic.be/en/concerts/frieren-beyond-journeys-end-film-concert-09-07-2027",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-11",
+      "day": "2027-12-12",
+      "time": "19:30",
+      "title": "Bilal Hassani",
+      "venue": "L'Olympia",
+      "note": "Bonsoir Tour; tickets on sale since 11 December.",
+      "url": "https://concerts.paris/en/events/serie-bilal-hassani-bonsoir-tour",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-10",
+      "day": "2027-06-24",
+      "time": "20:00",
+      "title": "Jennifer Lopez",
+      "venue": "Plenitude Arena",
+      "note": "Moved from Bercy; on sale since 10 December.",
+      "url": "https://www.plenitudearena.com/evenement/jennifer-lopez/",
+      "status": "On sale"
+    }
+  ],
+  "upcoming": [
+    {
+      "kind": "Concert",
+      "day": "2026-12-17",
+      "time": "20:00",
+      "title": "Jolagreen23",
+      "venue": "Zénith Paris - La Villette",
+      "note": "First album live at the Zénith; doors 18:30.",
+      "url": "https://le-zenith.com/shows/Jolagreen23-21936",
+      "status": "On sale"
+    },
+    {
+      "kind": "Exhibition",
+      "day": "2026-12-18",
+      "time": "",
+      "title": "Mika Ninagawa: Alive with Shadows",
+      "venue": "Grand Palais",
+      "note": "New immersive show opened 16 December; Friday to 22:00.",
+      "url": "https://www.grandpalais.fr/fr/magazine/mika-ninagawa-investit-le-grand-palais-decouvrez-la-bande-annonce-de-lexposition",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "day": "2026-12-18",
+      "time": "20:00",
+      "title": "Soweto Gospel Choir",
+      "venue": "Casino de Paris",
+      "note": "Pou Zot! gospel show; tickets from €26.50.",
+      "url": "https://orange.francebillet.com/event/soweto-gospel-choir-pou-zot-casino-de-paris-paris-09-21735533/",
+      "status": "On sale"
+    },
+    {
+      "kind": "Sport",
+      "day": "2026-12-18",
+      "time": "20:00",
+      "title": "PSG Handball vs Cesson-Rennes",
+      "venue": "Stade Pierre-de-Coubertin",
+      "note": "Coupe de France quarter-final at Coubertin.",
+      "url": "https://www.psg.fr/content/berlin-veszprem-nantes-un-mois-xxl-a-venir-pour-nos-parisiens-paris-saint-germain-handball-2026-2027",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "day": "2026-12-18",
+      "time": "20:00",
+      "title": "Orelsan",
+      "venue": "Accor Arena",
+      "note": "Residency night; certified resale only on official site.",
+      "url": "https://www.accorarena.com/fr/programmation/orelsan--542ab",
+      "status": "Sold out"
+    },
+    {
+      "kind": "Sport",
+      "day": "2026-12-19",
+      "time": "",
+      "title": "HYROX Paris",
+      "venue": "Paris Expo Porte de Versailles",
+      "note": "Fitness race weekend; spectator tickets on official site.",
+      "url": "https://hyrox.com/event/hyrox-paris-s26-27/",
+      "status": "On sale"
+    },
+    {
+      "kind": "Event",
+      "day": "2026-12-19",
+      "time": "10:00",
+      "title": "Station Grand Nord",
+      "venue": "Parc Floral de Paris",
+      "note": "Opens 19 December: sledging, ice rink, Ice Museum.",
+      "url": "https://www.paris.fr/evenements/station-grand-nord-noel-en-famille-au-parc-floral-de-paris-128502",
+      "status": "On sale"
+    },
+    {
+      "kind": "Show",
+      "day": "2026-12-19",
+      "time": "15:00",
+      "title": "Le Roi Soleil",
+      "venue": "Dôme de Paris",
+      "note": "Final Paris run opens 19 December; also 20:30.",
+      "url": "https://www.ledomedeparis.com/fr/spectacle/381/le-roi-soleil",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "day": "2026-12-19",
+      "time": "20:00",
+      "title": "Louis de Funès en ciné-concert",
+      "venue": "Salle Pleyel",
+      "note": "25 film classics with live orchestra; one night only.",
+      "url": "https://by-night.fr/paris/soiree/louis-de-funes-en-cine-concert--4358815",
+      "status": "On sale"
+    },
+    {
+      "kind": "Sport",
+      "day": "2026-12-19",
+      "time": "21:00",
+      "title": "Stade Français vs Toulouse",
+      "venue": "Stade de France",
+      "note": "Top 14 Classico; pre-show from 19:15, tickets from €15.",
+      "url": "https://orange.francebillet.com/event/stade-francais-paris-stade-toulousain-stade-de-france-22390919/",
+      "status": "Selling fast"
+    },
+    {
+      "kind": "Sport",
+      "day": "2026-12-20",
+      "time": "14:45",
+      "title": "Paris FC vs Sochaux",
+      "venue": "Stade Jean-Bouin",
+      "note": "Coupe de France tie at Stade Jean-Bouin.",
+      "url": "https://www.sortiraparis.com/loisirs/sport/articles/360673-coupe-de-france-paris-fc-sochaux-a-jean-bouin-le-20-decembre",
+      "status": "On sale"
+    },
+    {
+      "kind": "Sport",
+      "day": "2026-12-20",
+      "time": "19:00",
+      "title": "Paris Basketball vs Dijon",
+      "venue": "Adidas Arena",
+      "note": "Betclic Élite top clash, Christmas Week; from €10.",
+      "url": "https://billetterie.parisbasketball.com/fr/catalogue/match-paris-basketball-jda-dijon",
+      "status": "Selling fast"
+    },
+    {
+      "kind": "Exhibition",
+      "day": "2026-12-21",
+      "time": "",
+      "title": "Zurbarán 1598-1664",
+      "venue": "Musée du Louvre",
+      "note": "Spanish Golden Age retrospective until 25 January.",
+      "url": "https://www.visitparisregion.com/fr/zurbaran-1598-1664",
+      "status": "On sale"
+    },
+    {
+      "kind": "Event",
+      "day": "2026-12-21",
+      "time": "",
+      "title": "Le Grand Palais de Glace",
+      "venue": "Grand Palais",
+      "note": "2,700 m² rink under a giant moon; book online.",
+      "url": "https://www.grandpalais.fr/en/program/le-grand-palais-de-glace-2026",
+      "status": "On sale"
+    },
+    {
+      "kind": "Concert",
+      "day": "2026-12-21",
+      "time": "20:00",
+      "title": "Alain Chamfort",
+      "venue": "Théâtre Édouard VII",
+      "note": "Intimate piano show; rescheduled from 30 November.",
+      "url": "https://orange.francebillet.com/event/alain-chamfort-le-meilleur-de-moi-meme-theatre-edouard-vii-paris-theatre-edouard-vii-paris-09-22354562/",
+      "status": "On sale"
+    }
+  ],
+  "suggestion": {
+    "type": "Museum",
+    "day": "2026-12-17",
+    "title": "Musée Jacquemart-André",
+    "area": "Haussmann, 75008",
+    "note": "Elegant house-museum for a warm winter visit. Timeless Tintoretto shows some 40 works to 24 January. Tip: go Friday evening, open to 21:00, and finish with tea at Le Nélie.",
+    "url": "https://www.musee-jacquemart-andre.com/en/timeless-tintoretto"
+  }
+}
