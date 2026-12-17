@@ -22,4 +22,5 @@ No problems.
 
 **Check**
 
-- Twin Peaks: The Game is gone from `upcoming`, but it was announced 2026-12-09. Keep new games for 14 days
+- Clutch is gone from `upcoming`, but it comes out 2027-03-08. Put it back, unless it was cancelled
+- Lords of the Fallen II is gone from `upcoming`, but it comes out 2027-04-29. Put it back, unless it was cancelled
