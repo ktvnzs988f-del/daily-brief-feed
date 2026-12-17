@@ -20,6 +20,6 @@ No problems.
 
 ## playstation.json
 
-**Fix**
+**Check**
 
-- `top_games` is not the ranking of the French PlayStation Store: no /fr-fr/ link for BeamNG.drive, 007 First Light, Grand Theft Auto V, It Takes Two, Phantom Blade Zero, Minecraft, Hogwarts Legacy. The last French list is in commit 4009e2b
+- Twin Peaks: The Game is gone from `upcoming`, but it was announced 2026-12-09. Keep new games for 14 days
