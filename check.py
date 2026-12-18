@@ -161,6 +161,13 @@ def paris(data, today, report, past):
                 report.fix.append(f"{title}: the day is over")
             if is_day(text(event.get("announced"))) and text(event["announced"]) > today:
                 report.fix.append(f"{title}: announced is in the future")
+            if not text(event.get("details")):
+                report.fix.append(f"{title}: no details")
+            if text(event.get("onsale")) and not re.fullmatch(r"\d{4}-\d\d-\d\d(T([01]\d|2[0-3]):[0-5]\d)?", text(event["onsale"])):
+                report.fix.append(f"{title}: onsale is not YYYY-MM-DD or YYYY-MM-DDTHH:MM")
+    picked = {(text(e.get("title")), text(e.get("day"))) for e in alerts + upcoming if e.get("pick") is True}
+    if len(picked) > 5:
+        report.fix.append(f"{len(picked)} events have `pick`; at most 5")
     idea = data.get("suggestion")
     if not isinstance(idea, dict) or not text(idea.get("title")):
         report.fix.append("`suggestion` is missing")

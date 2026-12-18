@@ -62,6 +62,12 @@ Never build or guess a post link: use only one you have actually seen.
 - `upcoming`: what is on in the coming days. The same fields without `announced`, and `day` is always filled in.
 - `status` is one of `Announced`, `On sale`, `Selling fast`, `Sold out`.
 - No event whose day is over.
+- Every event of `alerts` and `upcoming` also has these fields, which the app shows:
+  - `details`, required: 40 to 90 words in your own words on who or what it is and why it is worth going. Only confirmed facts.
+  - `genre`: one or two words, like `"Rap"`, `"Gospel"`, `"Handball"` or `"Photography"`. `""` when unclear.
+  - `price`: the lowest price, like `"from €26.50"`, or `"Free"`. `""` when not published.
+  - `onsale`: when tickets go on sale, `"YYYY-MM-DDTHH:MM"` in Paris, or `"YYYY-MM-DD"`. `""` when not announced or already on sale. Never guess it.
+  - `pick`: `true` for the 5 events most worth it for the user, as your task instructions describe their taste, otherwise `false`. At most 5 `true` in the whole file.
 - Keep the `title` and `day` of an event the same on every run. The app knows an event by these two, and a change looks like a new event.
 - `suggestion`: one idea with `type`, `title`, `area`, `note`, `url`.
 
