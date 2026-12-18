@@ -22,4 +22,5 @@ No problems.
 
 **Check**
 
+- New Ace Attorney Project is gone from `upcoming`, but it was announced 2026-12-10. Keep new games for 14 days, unless it is not confirmed for PS5 or PS4
 - BioShock Memento Mori is gone from `upcoming`, but it was announced 2026-12-10. Keep new games for 14 days, unless it is not confirmed for PS5 or PS4
