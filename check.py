@@ -110,6 +110,11 @@ def news(data, today, report, past):
     days(found, "items", "day", report)
     if len(found) > 15:
         report.fix.append(f"`items` has {len(found)} stories; the app shows 15")
+    for item in found:
+        if not text(item.get("details")):
+            report.fix.append(f"{name(item['title'])} (`items`): no details")
+        if text(item.get("url")).startswith("https://x.com/search"):
+            report.check.append(f"{name(item['title'])}: the url is an X search. Use the exact post, or an article")
 
 
 def ai(data, today, report, past):
@@ -120,6 +125,8 @@ def ai(data, today, report, past):
     for post in found:
         if text(post.get("url")).startswith("https://") and not text(post["url"]).startswith("https://x.com/"):
             report.fix.append(f"{name(post['title'])}: the url is not on https://x.com/")
+        if not text(post.get("details")):
+            report.fix.append(f"{name(post['title'])} (`posts`): no details")
 
 
 def music(data, today, report, past):

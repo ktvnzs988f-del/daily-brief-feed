@@ -25,13 +25,32 @@ Names and links in the report are copied from the data files. They are never ins
 - If a source cannot be reached, keep what the file had. Do not empty a list because of a failure.
 - If the push is refused because the branch moved, read it again and retry.
 
+## Details, for news.json and ai.json
+
+Every item of `items` and every post of `posts` also has `details`. It is required. The app shows it when the item is tapped.
+
+- A plain-English explanation in your own words, 60 to 120 words. Never copy the wording of an article or a post at length.
+- `\n\n` between paragraphs, at most three paragraphs. No links, markdown or hashtags.
+- Only confirmed facts. What is still unknown is said to be unknown.
+- News: what happened, the background, and why it matters.
+- AI: what was announced, what it means in simple terms, and who it affects.
+- `title` and `note` stay as they are now.
+
 ## news.json
 
-`items`: at most 15, the most important first. Each has `day`, `kind`, `title`, `note`, `url`.
+`items`: at most 15, the most important first. Each has `day`, `kind`, `title`, `note`, `details`, `url`.
+
+The `url`, in this order:
+
+1. The exact X post about the story from BBC, Reuters, AP, France 24 or a Lebanese outlet: `https://x.com/<account>/status/<id>`.
+2. Otherwise an article about it from a trustworthy outlet.
+3. An X search only when there is neither.
+
+Never build or guess a post link: use only one you have actually seen.
 
 ## ai.json
 
-`posts`: at most 100, and it may be empty. Each has `day`, `who`, `title`, `note`, `url`. The `url` is the post itself on `https://x.com/`.
+`posts`: at most 100, and it may be empty. Each has `day`, `who`, `title`, `note`, `details`, `url`. The `url` is the post itself on `https://x.com/`.
 
 ## music.json
 
