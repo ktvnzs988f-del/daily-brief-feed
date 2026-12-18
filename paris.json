@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T16:54:51Z",
+  "at": "2026-12-18T06:14:00Z",
   "alerts": [
     {
       "kind": "Concert",
@@ -11,17 +11,6 @@
       "note": "Second date added; sale opened 17 December 17:00; 29 July sold out.",
       "url": "https://www.stadefrance.com/fr/billetterie/clair-obscur-expedition-33",
       "status": "Selling fast"
-    },
-    {
-      "kind": "Show",
-      "announced": "2026-12-17",
-      "day": "2026-12-17",
-      "time": "19:30",
-      "title": "Rituels — tonight cancelled",
-      "venue": "Opéra Bastille",
-      "note": "17 December 19:30 cancelled (strike); run continues to 2 January.",
-      "url": "https://www.operadeparis.fr/saison-26-27/ballet/rituels?r=1",
-      "status": "Announced"
     },
     {
       "kind": "Concert",
@@ -76,6 +65,17 @@
       "venue": "Adidas Arena",
       "note": "On sale 18 December; return after sold-out Zénith in April 2026.",
       "url": "https://concerts.paris/events/tour-zaiko-langa-langa",
+      "status": "Announced"
+    },
+    {
+      "kind": "Concert",
+      "announced": "2026-12-16",
+      "day": "2027-11-03",
+      "time": "",
+      "title": "Alpha Wann",
+      "venue": "Accor Arena",
+      "note": "Announced 16 December; presale 17 December, general sale 18 December 12:00.",
+      "url": "https://culturap.fr/alpha-wann-annonce-laccor-arena-le-3-novembre-2027-a-paris/",
       "status": "Announced"
     },
     {
@@ -176,62 +176,9 @@
       "note": "First tour; on sale since 11 December after sold-out Cigale nights.",
       "url": "https://findmuse.app/concerts/paris/lecya-lolympia-2027-04-24",
       "status": "On sale"
-    },
-    {
-      "kind": "Concert",
-      "announced": "2026-12-10",
-      "day": "2027-06-24",
-      "time": "20:00",
-      "title": "Jennifer Lopez",
-      "venue": "Plenitude Arena",
-      "note": "Moved from Bercy; on sale since 10 December.",
-      "url": "https://www.plenitudearena.com/evenement/jennifer-lopez/",
-      "status": "On sale"
-    },
-    {
-      "kind": "Sport",
-      "announced": "2026-12-10",
-      "day": "2027-05-15",
-      "time": "10:30",
-      "title": "Coupe de France Handball Finals",
-      "venue": "Accor Arena",
-      "note": "Ten finals 15 and 16 May; tickets on sale since 10 December.",
-      "url": "https://www.ffhandball.fr/evenement/finales-de-coupes-de-france-caisse-depargne-2027/",
-      "status": "On sale"
-    },
-    {
-      "kind": "Event",
-      "announced": "2026-12-10",
-      "day": "2026-12-31",
-      "time": "23:50",
-      "title": "New Year's Eve Champs-Élysées",
-      "venue": "Champs-Élysées",
-      "note": "Free; mapping 23:50, fireworks at midnight; avenue opens 19:00.",
-      "url": "https://stillinparis.com/todoin/specialevents/nye/new-years-eve-champs-elysees-paris/",
-      "status": "Announced"
     }
   ],
   "upcoming": [
-    {
-      "kind": "Concert",
-      "day": "2026-12-17",
-      "time": "20:00",
-      "title": "Jolagreen23",
-      "venue": "Zénith Paris - La Villette",
-      "note": "First album live at the Zénith; doors 18:30.",
-      "url": "https://le-zenith.com/shows/Jolagreen23-21936",
-      "status": "Selling fast"
-    },
-    {
-      "kind": "Concert",
-      "day": "2026-12-17",
-      "time": "20:00",
-      "title": "Lio",
-      "venue": "L'Olympia",
-      "note": "New album Geoid Party in the Sky, live at L'Olympia tonight.",
-      "url": "https://goallconcerts.com/en/evento/lio-paris-2026-12-17",
-      "status": "On sale"
-    },
     {
       "kind": "Concert",
       "day": "2026-12-18",
@@ -261,16 +208,6 @@
       "note": "Released and resale tickets on sale; also 19 and 20 December.",
       "url": "https://www.accorarena.com/fr/programmation/orelsan--542ab",
       "status": "Selling fast"
-    },
-    {
-      "kind": "Exhibition",
-      "day": "2026-12-18",
-      "time": "",
-      "title": "Mika Ninagawa: Alive with Shadows",
-      "venue": "Grand Palais",
-      "note": "New immersive show opened 16 December; Friday to 22:00.",
-      "url": "https://www.grandpalais.fr/fr/magazine/mika-ninagawa-investit-le-grand-palais-decouvrez-la-bande-annonce-de-lexposition",
-      "status": "On sale"
     },
     {
       "kind": "Event",
@@ -361,14 +298,44 @@
       "note": "Intimate piano show; rescheduled from 30 November.",
       "url": "https://orange.francebillet.com/event/alain-chamfort-le-meilleur-de-moi-meme-theatre-edouard-vii-paris-theatre-edouard-vii-paris-09-22354562/",
       "status": "On sale"
+    },
+    {
+      "kind": "Show",
+      "day": "2026-12-22",
+      "time": "20:00",
+      "title": "Gus: Givré",
+      "venue": "Casino de Paris",
+      "note": "Magic and grand illusions in a high-mountain world, by Arthur Jugnot.",
+      "url": "https://www.sortiraparis.com/scenes/spectacle/articles/313648-gus-givre-au-casino-de-paris-en-decembre-2026",
+      "status": "On sale"
+    },
+    {
+      "kind": "Show",
+      "day": "2026-12-22",
+      "time": "21:00",
+      "title": "Monsieur Fraize",
+      "venue": "La Nouvelle Seine",
+      "note": "Marc Fraize's shy clown returns; also 23 December at 21:00.",
+      "url": "https://www.sortiraparis.com/scenes/spectacle/articles/359616-monsieur-fraize-de-retour-a-la-nouvelle-seine-pour-5-representations-en-decembre",
+      "status": "On sale"
+    },
+    {
+      "kind": "Show",
+      "day": "2026-12-22",
+      "time": "",
+      "title": "Le Lac des cygnes de Preljocaj",
+      "venue": "La Seine Musicale",
+      "note": "Ecological Swan Lake with 26 dancers; runs 22 to 27 December, from €25.",
+      "url": "https://www.sortiraparis.com/scenes/spectacle/articles/327597-le-lac-des-cygnes-de-preljocaj-a-la-seine-musicale-a-boulogne-billancourt-92",
+      "status": "On sale"
     }
   ],
   "suggestion": {
-    "type": "Museum",
-    "day": "2026-12-17",
-    "title": "Musée Jacquemart-André",
-    "area": "Haussmann, 75008",
-    "note": "Elegant house-museum for a warm winter visit. Timeless Tintoretto shows some 40 works to 24 January. Tip: go Friday evening, open to 21:00, and finish with tea at Le Nélie.",
-    "url": "https://www.musee-jacquemart-andre.com/en/timeless-tintoretto"
+    "type": "Day trip",
+    "day": "2026-12-18",
+    "title": "Saint-Germain-en-Laye château",
+    "area": "Saint-Germain-en-Laye",
+    "note": "Royal château housing the Musée d'Archéologie nationale, then Le Nôtre's Grande Terrasse over the Seine. Tip: RER A to the terminus; museum 10:00-17:00, closed Tuesday.",
+    "url": "https://musee-archeologienationale.fr/en/actualite/prepare-your-visit"
   }
 }
