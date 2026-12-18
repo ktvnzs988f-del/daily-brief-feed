@@ -1,6 +1,17 @@
 {
-  "at": "2026-12-18T06:14:00Z",
+  "at": "2026-12-18T09:53:41Z",
   "alerts": [
+    {
+      "kind": "Concert",
+      "announced": "2026-12-18",
+      "day": "2027-04-29",
+      "time": "20:00",
+      "title": "Chance the Rapper",
+      "venue": "Élysée Montmartre",
+      "note": "Coloring Book 10-year tour; general sale opened 18 December 10:00.",
+      "url": "https://concerts.paris/events/tour-chance-the-rapper",
+      "status": "On sale"
+    },
     {
       "kind": "Concert",
       "announced": "2026-12-17",
@@ -118,20 +129,31 @@
       "time": "20:00",
       "title": "Milo J",
       "venue": "Bataclan",
-      "note": "LVEMC Tour; presale 17 December, general sale 18 December.",
+      "note": "LVEMC Tour; presale 17 December, general sale 18 December 12:00.",
       "url": "https://concerts.paris/events/tour-milo-j-paris",
       "status": "Announced"
     },
     {
-      "kind": "Concert",
-      "announced": "2026-12-14",
-      "day": "2027-04-29",
-      "time": "20:00",
-      "title": "Chance the Rapper",
-      "venue": "Élysée Montmartre",
-      "note": "Coloring Book 10-year tour; presale open, general sale 18 December.",
-      "url": "https://www.officialcharts.com/chart-news/chance-the-rapper-coloring-book-10-year-euro-uk-tour-2027-tickets-dates-venues/",
+      "kind": "Event",
+      "announced": "2026-12-16",
+      "day": "2027-04-08",
+      "time": "19:00",
+      "title": "Les Flammes 2027",
+      "venue": "La Seine Musicale",
+      "note": "5th edition announced 16 December; general sale 18 December 14:00.",
+      "url": "https://www.laseinemusicale.com/spectacles-concerts/les-flammes-2027/",
       "status": "Announced"
+    },
+    {
+      "kind": "Event",
+      "announced": "2026-12-15",
+      "day": "2027-01-22",
+      "time": "",
+      "title": "Hyper Weekend Festival",
+      "venue": "Maison de la Radio",
+      "note": "Déjà Demain line-up announced 15 December; 12 free concerts, 22-24 January.",
+      "url": "https://www.radiofrance.com/presse/lhyper-weekend-festival-de-radio-france-annonce-les-artistes-de-la-scene-deja-demain",
+      "status": "On sale"
     },
     {
       "kind": "Concert",
