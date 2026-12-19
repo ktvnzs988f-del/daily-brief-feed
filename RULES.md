@@ -67,14 +67,15 @@ Never build or guess a post link: use only one you have actually seen.
   - `genre`: one or two words, like `"Rap"`, `"Gospel"`, `"Handball"` or `"Photography"`. `""` when unclear.
   - `price`: the lowest price, like `"from €26.50"`, or `"Free"`. `""` when not published.
   - `onsale`: when tickets go on sale, `"YYYY-MM-DDTHH:MM"` in Paris, or `"YYYY-MM-DD"`. `""` when not announced or already on sale. Never guess it.
-  - `pick`: `true` only while the event is in an active window as your task instructions describe (recently found, happening within 7 days, or recently changed), otherwise `false`. At most 10 `true` in the whole file. A pick-qualifying event outside its active windows stays in `alerts` with `pick`: `false` as a dormant tracked pick until its event day passes; the app hides dormant picks from its tabs.
+  - `pick`: `true` only while the event is in an active window as your task instructions describe (recently found, happening within 7 days, or recently changed), otherwise `false`. At most 10 `true` in the whole file. A pick-qualifying event outside its active windows stays in `alerts` with `pick`: `false` as a dormant tracked pick until its event day passes; the app hides dormant tracked picks (`dormant`: `true`) from its tabs.
+  - `dormant` (alerts items only): boolean, required on every `alerts` item. `true` only for a dormant tracked pick; `false` for every other alerts item (general announcements and active picks). `dormant`: `true` requires `pick`: `false`. At most 10 items with `dormant`: `true`. `upcoming` items do not carry `dormant`.
 - Keep the `title` and `day` of an event the same on every run. The app knows an event by these two, and a change looks like a new event.
-- `alerts` holds at most 20 active items (general announcements and active picks) plus at most 10 dormant tracked picks.
+- `alerts` holds at most 20 active items plus at most 10 dormant tracked picks. The active count is the items with `dormant`: `false` (general announcements and active picks); dormant tracked picks are exactly the items with `dormant`: `true`.
 - `suggestion`: one idea with `type`, `title`, `area`, `note`, `url`.
 
 ## paris-history.json
 
-- `items`: events and suggestions that have left `paris.json`, newest first. Each item keeps the fields it had in `paris.json` and adds `section` (`alerts`, `upcoming` or `suggestion`) and `archived` (`YYYY-MM-DD`, the day it left `paris.json`).
+- `items`: events and suggestions that have left `paris.json`, newest first. Each item keeps the fields it had in `paris.json` and adds `section` (`alerts`, `upcoming` or `suggestion`) and `archived` (`YYYY-MM-DD`, the day it left `paris.json`). Archived items preserve `pick` and `dormant` exactly as they were in `paris.json` (alerts-origin items keep their `dormant` value). For-you history means `pick`: `true` or `dormant`: `true`; Events history means section `alerts` with `pick`: `false` and `dormant` not `true`.
 - The same field rules as `paris.json` apply to each item. No duplicates: one entry per event, keyed by its title, day and venue; keep the newest copy.
 - At most 200 items and none archived more than 90 days ago. When an item leaves `paris.json`, it is added here; nothing is invented for this file.
 
