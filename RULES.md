@@ -67,9 +67,16 @@ Never build or guess a post link: use only one you have actually seen.
   - `genre`: one or two words, like `"Rap"`, `"Gospel"`, `"Handball"` or `"Photography"`. `""` when unclear.
   - `price`: the lowest price, like `"from €26.50"`, or `"Free"`. `""` when not published.
   - `onsale`: when tickets go on sale, `"YYYY-MM-DDTHH:MM"` in Paris, or `"YYYY-MM-DD"`. `""` when not announced or already on sale. Never guess it.
-  - `pick`: `true` for the 10 events most worth it for the user, as your task instructions describe their taste, otherwise `false`. At most 10 `true` in the whole file.
+  - `pick`: `true` only while the event is in an active window as your task instructions describe (recently found, happening within 7 days, or recently changed), otherwise `false`. At most 10 `true` in the whole file. A pick-qualifying event outside its active windows stays in `alerts` with `pick`: `false` as a dormant tracked pick until its event day passes; the app hides dormant picks from its tabs.
 - Keep the `title` and `day` of an event the same on every run. The app knows an event by these two, and a change looks like a new event.
+- `alerts` holds at most 20 active items (general announcements and active picks) plus at most 10 dormant tracked picks.
 - `suggestion`: one idea with `type`, `title`, `area`, `note`, `url`.
+
+## paris-history.json
+
+- `items`: events and suggestions that have left `paris.json`, newest first. Each item keeps the fields it had in `paris.json` and adds `section` (`alerts`, `upcoming` or `suggestion`) and `archived` (`YYYY-MM-DD`, the day it left `paris.json`).
+- The same field rules as `paris.json` apply to each item. No duplicates: one entry per event, keyed by its title, day and venue; keep the newest copy.
+- At most 200 items and none archived more than 90 days ago. When an item leaves `paris.json`, it is added here; nothing is invented for this file.
 
 ## playstation.json
 
