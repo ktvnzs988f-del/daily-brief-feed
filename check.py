@@ -17,7 +17,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 # The longest time between two updates, in hours
-FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "playstation.json": 26}
+FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "paris-history.json": 26,
+         "playstation.json": 26}
 WINDOW = r"(?:(?:Early|Spring|Mid|Summer|Autumn|Late|Winter) )?20\d\d"
 MOST = 40  # games in `upcoming`
 STATUS = ["Announced", "On sale", "Selling fast", "Sold out"]
@@ -168,9 +169,63 @@ def paris(data, today, report, past):
     picked = {(text(e.get("title")), text(e.get("day"))) for e in alerts + upcoming if e.get("pick") is True}
     if len(picked) > 10:
         report.fix.append(f"{len(picked)} events have `pick`; at most 10")
+    for event in alerts:
+        title = f"{name(event['title'])} (`alerts`)"
+        dormant_flag(event, title, report)
+    for event in upcoming:
+        if "dormant" in event:
+            report.fix.append(f"{name(event['title'])} (`upcoming`): only `alerts` carry `dormant`")
+    dormant = sum(e.get("dormant") is True for e in alerts)
+    if dormant > 10:
+        report.fix.append(f"{dormant} events are dormant; at most 10")
+    if len(alerts) - dormant > 20:
+        report.fix.append(f"`alerts` has {len(alerts) - dormant} active events; at most 20")
     idea = data.get("suggestion")
     if not isinstance(idea, dict) or not text(idea.get("title")):
         report.fix.append("`suggestion` is missing")
+
+
+def dormant_flag(event, title, report):
+    if not isinstance(event.get("dormant"), bool):
+        report.fix.append(f"{title}: `dormant` must be true or false")
+    elif event["dormant"] and event.get("pick") is not False:
+        report.fix.append(f"{title}: a dormant event has `pick` false")
+
+
+def paris_history(data, today, report, past):
+    found = data.get("items")
+    if not isinstance(found, list):
+        report.fix.append("`items` is missing or is not a list")
+        return
+    if len(found) > 200:
+        report.fix.append(f"`items` has {len(found)}; at most 200")
+    oldest = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=90)).strftime("%Y-%m-%d")
+    seen, order = set(), []
+    for item in found:
+        if not isinstance(item, dict) or not text(item.get("title")):
+            report.fix.append("`items` has an item without a title")
+            continue
+        title, section, archived = name(item["title"]), text(item.get("section")), text(item.get("archived"))
+        if section not in ("alerts", "upcoming", "suggestion"):
+            report.fix.append(f"{title}: section must be alerts, upcoming or suggestion")
+        if section == "alerts":
+            dormant_flag(item, title, report)
+        elif "dormant" in item:
+            report.fix.append(f"{title}: only an item from `alerts` carries `dormant`")
+        if not is_day(archived):
+            report.fix.append(f"{title}: archived is not YYYY-MM-DD")
+        else:
+            order.append(archived)
+            if archived < oldest:
+                report.fix.append(f"{title}: archived more than 90 days ago")
+            elif archived > today:
+                report.fix.append(f"{title}: archived is in the future")
+        mark = (plain(text(item["title"])) or text(item["title"]), text(item.get("day")), plain(text(item.get("venue"))))
+        if mark in seen:
+            report.fix.append(f"{title} is in `items` twice")
+        seen.add(mark)
+    if order != sorted(order, reverse=True):
+        report.fix.append("`items` is not newest first")
 
 
 def playstation(data, today, report, past):
@@ -242,7 +297,7 @@ def top(found, report, past):
             report.check.append(f"`top_games`: {len(new)} of {len(found)} games are new since commit {commit}. Is it still the ranking of the French PlayStation Store?")
 
 
-CHECKS = {"news.json": news, "ai.json": ai, "music.json": music, "paris.json": paris, "playstation.json": playstation}
+CHECKS = {"news.json": news, "ai.json": ai, "music.json": music, "paris.json": paris, "paris-history.json": paris_history, "playstation.json": playstation}
 
 
 def git(*args):
@@ -305,7 +360,8 @@ def check(file, now, daily, before):
     # What was right when it was written is right
     today = min(at or now, now).astimezone(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d")
     CHECKS[file](data, today, report, history(file))
-    urls = sorted({u for u in links(data) if not re.match(r"https://(www\.)?(x|twitter)\.com/", u) and not re.search(r"[\s`]", u)})
+    # Past events keep their old pages, which may be gone: their links are not tried
+    urls = sorted({u for u in links({} if file == "paris-history.json" else data) if not re.match(r"https://(www\.)?(x|twitter)\.com/", u) and not re.search(r"[\s`]", u)})
     if daily:
         with ThreadPoolExecutor(8) as pool:
             dead = [u for u, gone in zip(urls, pool.map(is_dead, urls)) if gone]
