@@ -1,6 +1,15 @@
 {
-  "at": "2026-12-18T17:16:27Z",
+  "at": "2026-12-19T06:05:17Z",
   "releases": [
+    {
+      "artist": "Bessan Ismail",
+      "title": "Sadouni",
+      "type": "Song",
+      "day": "2026-12-19",
+      "note": "Words: Fouad Jned, Amer Lawand; music: Fouad Jned",
+      "url": "https://www.youtube.com/watch?v=H2xENQAZHRo",
+      "image": ""
+    },
     {
       "artist": "Bilel Tacchini",
       "title": "Rani Kima Rani",
@@ -18,7 +27,26 @@
       "note": "with Fourat",
       "url": "https://open.spotify.com/album/0fc5moiic4bU4hsHYGnMo7",
       "image": "https://i.scdn.co/image/ab67616d0000b2735b2989ed56b78e63ba93078c"
+    },
+    {
+      "artist": "Joseph Attieh",
+      "title": "Hdiyet Hobbak (Christmas Version)",
+      "type": "Single",
+      "day": "2026-12-18",
+      "note": "New Christmas version; arr. Jamil Toufic",
+      "url": "https://www.youtube.com/watch?v=tzPP_6J20gk",
+      "image": "https://linkstorage.linkfire.com/medialinks/images/97e8c083-3814-4405-80ac-405cd828f15d/artwork-440x440.jpg"
     }
   ],
-  "upcoming": []
+  "upcoming": [
+    {
+      "artist": "Najwa Karam",
+      "title": "Shou Ma Sar",
+      "type": "Album",
+      "day": "2026-12-20",
+      "note": "23rd album; 8 songs incl. Shta'tellak, Tak Tak",
+      "url": "https://music.apple.com/lb/album/shtatellak/6807077771",
+      "image": ""
+    }
+  ]
 }
