@@ -20,4 +20,7 @@ No problems.
 
 ## playstation.json
 
-No problems.
+**Check**
+
+- SUNSOFT is Back! Retro Game Selection 3 is gone from `upcoming`, but it comes out 2027-03-25. Put it back, unless it was cancelled or is not confirmed for PS5 or PS4
+- Romancing SaGa 3: Destinies United is gone from `upcoming`, but it comes out 2027-02-04. Put it back, unless it was cancelled or is not confirmed for PS5 or PS4
