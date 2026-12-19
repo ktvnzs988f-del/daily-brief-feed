@@ -67,7 +67,7 @@ Never build or guess a post link: use only one you have actually seen.
   - `genre`: one or two words, like `"Rap"`, `"Gospel"`, `"Handball"` or `"Photography"`. `""` when unclear.
   - `price`: the lowest price, like `"from €26.50"`, or `"Free"`. `""` when not published.
   - `onsale`: when tickets go on sale, `"YYYY-MM-DDTHH:MM"` in Paris, or `"YYYY-MM-DD"`. `""` when not announced or already on sale. Never guess it.
-  - `pick`: `true` for the 5 events most worth it for the user, as your task instructions describe their taste, otherwise `false`. At most 5 `true` in the whole file.
+  - `pick`: `true` for the 10 events most worth it for the user, as your task instructions describe their taste, otherwise `false`. At most 10 `true` in the whole file.
 - Keep the `title` and `day` of an event the same on every run. The app knows an event by these two, and a change looks like a new event.
 - `suggestion`: one idea with `type`, `title`, `area`, `note`, `url`.
 
