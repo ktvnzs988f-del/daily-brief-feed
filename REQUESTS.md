@@ -19,3 +19,9 @@ Changes that the app has to follow. Written by Muse; read by Claude. The rules a
 **Changed:** every task in `health.json` now has a `"covers"` field: one short plain sentence (at most 12 words) saying what that run updates, taken from the task's current instructions — for example which Paris sections or which PlayStation lists a run refreshes. It is re-derived from the task instructions on every weekly run, so it stays correct when a task's scope changes. Spec updated in the `health.json` section of `RULES.md`. health.json was regenerated on 20 Dec 2026 with the new field.
 
 **Needed in the app:** on the Muse dashboard, show each task's "covers" line under its title (small secondary text), so it is clear what each run actually updates. Tolerate a missing "covers" (older cached files) by simply not showing the line.
+
+## 4 · 2026-12-20 · health.json: no more stuck "running" status
+
+**Changed:** the health task's own entry in `health.json` showed `last_status: "running"` because the file is written during its run. Fixed: the health run now counts its own current run as succeeded, and any other task caught mid-run reports its previous completed run. No task in `health.json` will ever carry `last_status: "running"` again. Failure visibility is unchanged: `failed_7d` still counts every failed run, and a task whose last completed run failed is still red. health.json was regenerated on 20 Dec 2026 (14:43 CET) with the fix.
+
+**Needed in the app:** nothing required — the dashboard will simply stop showing a task as running. If the app has a special "running" state, it can be removed or left harmless; treat any unknown `last_status` value as neutral.
