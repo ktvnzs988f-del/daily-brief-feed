@@ -1,17 +1,21 @@
 {
-  "at": "2026-12-20T12:27:33Z",
+  "at": "2026-12-20T12:35:18Z",
   "window_days": 7,
   "usage": {
     "plan": "free",
     "weekly_used_percent": 100,
+    "weekly_remaining_percent": 0,
     "weekly_resets": "2026-12-22T19:25:00+01:00",
     "additional_used_percent": 1,
-    "additional_remaining": "2.9B tokens"
+    "additional_remaining": "2.9B tokens",
+    "additional_remaining_tokens": 2900000000,
+    "capacity_source": "additional tokens",
+    "additional_cover_weeks": 11.5
   },
   "totals": {
     "tasks": 16,
-    "runs_7d": 67,
-    "recorded_tokens_7d": 245648488,
+    "runs_7d": 68,
+    "recorded_tokens_7d": 252429075,
     "green": 16,
     "red": 0,
     "disabled": 13
@@ -130,6 +134,20 @@
       "health": "green"
     },
     {
+      "id": "nextwatch-coming-soon",
+      "title": "NextWatch Coming Soon",
+      "system": "NextWatch",
+      "schedule": "Wed 06:45",
+      "runs_7d": 1,
+      "succeeded_7d": 0,
+      "failed_7d": 0,
+      "recorded_tokens_7d": 8084347,
+      "last_run": "2026-12-20T13:20:30+01:00",
+      "last_status": "running",
+      "next_run": "2026-12-23T06:45:00+01:00",
+      "health": "green"
+    },
+    {
       "id": "daily-brief-news-2241",
       "title": "Daily Brief: News 21:00",
       "system": "Daily Brief",
@@ -200,20 +218,6 @@
       "health": "green"
     },
     {
-      "id": "nextwatch-coming-soon",
-      "title": "NextWatch Coming Soon",
-      "system": "NextWatch",
-      "schedule": "Wed 06:45",
-      "runs_7d": 1,
-      "succeeded_7d": 0,
-      "failed_7d": 0,
-      "recorded_tokens_7d": 2899812,
-      "last_run": "2026-12-20T13:20:30+01:00",
-      "last_status": "running",
-      "next_run": "2026-12-23T06:45:00+01:00",
-      "health": "green"
-    },
-    {
       "id": "nextwatch-for-you",
       "title": "NextWatch For You",
       "system": "NextWatch",
@@ -232,11 +236,11 @@
       "title": "Muse health dashboard (weekly)",
       "system": "Health",
       "schedule": "Mon 08:00",
-      "runs_7d": 1,
-      "succeeded_7d": 0,
+      "runs_7d": 2,
+      "succeeded_7d": 1,
       "failed_7d": 0,
-      "recorded_tokens_7d": 0,
-      "last_run": "2026-12-20T13:25:23+01:00",
+      "recorded_tokens_7d": 1596052,
+      "last_run": "2026-12-20T13:33:05+01:00",
       "last_status": "running",
       "next_run": "2026-12-21T08:00:00+01:00",
       "health": "green"
