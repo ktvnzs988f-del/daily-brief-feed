@@ -96,3 +96,18 @@ Never build or guess a post link: use only one you have actually seen.
   - Never remove a game with a release date before it is out. When the list is full, remove the games without a release date that were announced longest ago, also within their 14 days.
   - If a game is delayed, keep it and change `release`. Remove a game when it is out, cancelled, or turns out not to be confirmed for PS5 or PS4.
 - Keep the spelling of a title the same on every run.
+
+
+## insights.json — AI community insights (added 20 Dec 2026, 2-week trial)
+
+Format: {"at": ISO8601 UTC, "items": [ ... ]}. Each item: "title", "source" (e.g. "Hacker News", "Latent Space", "GitHub"), "category" ("reaction" | "opinion" | "build"), "url" (direct https link to the article/repo/paper), "summary" (40-60 words: why it matters, not just what it is), "signal" (short evidence string such as "HN · 778 pts · 794 comments" or "GitHub · 2.3K stars · created 10 Dec", or ""), "date" (YYYY-MM-DD, publication/creation date).
+
+Rules:
+- Daily file, new-only: include only items not included in any previous insights.json (track seen URLs in the run cache). First run may look back 72 hours (reaction) / 7 days (opinion).
+- Cap 12 items (aim 8-12): reaction at most 5, opinion at most 4, build at most 4. Fewer is fine on quiet days; never pad.
+- Reaction sources: Hacker News stories about AI/LLMs/agents/MCP with at least 100 points (80+ allowed only if fewer than 3 reaction items qualify), published in the last 48 hours. Prefer stories with substantive discussion (comments count in signal).
+- Opinion sources (new posts only, AI-relevant): Simon Willison (simonwillison.net), Latent Space, Interconnects, One Useful Thing, Import AI, AI Snake Oil. At most 1 item per source per day.
+- Build sources: GitHub repositories on MCP/agent topics created in the last 14 days with at least 200 stars (top by stars, at most 3); Hugging Face daily papers (top by upvotes, AI-relevant only, at most 2).
+- Dedupe against ai.json: if an item is only the official announcement already covered there, skip it; a community reaction to that announcement is welcome.
+- Summaries must be grounded in the actual article/repo/paper (open it when the title/metadata is not enough to say why it matters). Never invent claims, points, or stars.
+- File must stay under 16,000 bytes; valid JSON or do not push.
