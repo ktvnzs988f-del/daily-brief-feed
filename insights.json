@@ -1,0 +1,113 @@
+{
+  "at": "2026-12-20T08:37:01Z",
+  "items": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "A viral post accusing Anthropic of threatening scientific freedom became the most discussed AI story on Hacker News this week. Commenters tied it to Anthropic's new research safeguards, with some cancelling subscriptions and urging teams to diversify across model providers. It matters because trust, not capability alone, is now shaping which labs researchers will build on.",
+      "signal": "HN · 2363 pts · 801 comments",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://github.com/the-shop/mitnc",
+      "summary": "This license offers MIT-style permissions to everyone except Anthropic, explicitly excluding its crawlers, training pipelines and internal research models while reserving text-and-data-mining rights. It responds to Anthropic blocking public pretraining research while keeping internal models uncapped. Commenters debated enforceability, but the signal matters: licensing is becoming a protest tool in the open-science fight.",
+      "signal": "HN · 1874 pts · 443 comments",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "summary": "Mistral previewed two open models built with NVIDIA: Nano at 95B parameters with 7B active, runnable on a single Hopper GPU, and Flash at 422B with 24B active. Mistral claims frontier-class efficiency, strong agentic coding gains and low token prices. It matters because cheaper, self-hostable open models keep narrowing the closed frontier's practical advantage.",
+      "signal": "HN · 1685 pts · 393 comments",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "A biomedical postdoc reports Opus 5.5 refusing ordinary machine-learning code for analysing healthy-donor blood cells, with sessions flagged for biology safeguards, and even failing on a generic bioinformatics grant task. Fable 5.2 still worked. It matters as concrete evidence of safeguard collateral damage: legitimate science can lose a paid tool overnight without a clear appeal path.",
+      "signal": "HN · 1418 pts · 443 comments",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Gemini Helium: fast AI for high-volume workloads",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Google's Helium targets high-volume agent work: it matches Hydrogen's top intelligence score using over 40 percent fewer output tokens, finishes some coding turns twice as fast, and cuts developer reverts by 40 percent in internal tests. Priced at $1.50 and $7.50 per million tokens with 1M context, it matters because fast, disciplined subagents are becoming the default execution layer.",
+      "signal": "HN · 817 pts · 667 comments",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects",
+      "category": "opinion",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "summary": "Interconnects argues Anthropic's plan to block pretraining, tokenizer, architecture, optimizer and scaling research, while its internal models stay uncapped, concentrates frontier knowledge in one company. It says open science is how safety risks get found and policy gets informed, so restricting diffusion increases risk. It matters as the clearest statement of the open-versus-control argument now splitting AI research.",
+      "signal": "",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "source": "Latent Space",
+      "category": "opinion",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "summary": "Latent Space tracks three live interaction models in three days, led by GPT-Live-1.2, whose full-duplex frontend sees, listens and speaks while delegating work to a backend reasoning model. It prices an hour of conversation from $3.59 to $8.12 across providers. It matters because realtime voice and video are becoming a cheap, always-on interface for agents, not a demo feature.",
+      "signal": "",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "A quote from Maciej Cegłowski",
+      "source": "Simon Willison",
+      "category": "opinion",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "summary": "Simon Willison highlights Maciej Cegłowski's sharp divide at an AI summit: people who wrote code or massaged data with AI help were persuaded AI is transformative, while text-only humanities and social-science participants were far more dismissive. It matters because it explains why AI debates talk past each other: hands-on agent work changes judgement in ways reading about it does not.",
+      "signal": "",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "walidboulanouar/freefall",
+      "source": "GitHub",
+      "category": "build",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "summary": "Freefall is an open-source voice and screen agent for Mac, with Windows and Linux in preview, working with OpenAI, Anthropic, Gemini, OpenRouter or local models. It streams screen and voice, acts while you talk, and routes quick judgements to a fast model. It matters because model-agnostic computer use is racing proprietary desktop agents, with every layer inspectable and swappable.",
+      "signal": "GitHub · 34639 stars · created 2026-12-15",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "lymvista/DeskDive",
+      "source": "GitHub",
+      "category": "build",
+      "url": "https://github.com/lymvista/DeskDive",
+      "summary": "DeskDive is a native Rust desktop-control tool for Linux, macOS and Windows in one 10 to 14 MB binary, giving any model low-latency screen observation and pointer or keyboard control. Physical input pauses execution, and risky actions wait for local confirmation external MCP clients cannot bypass. It matters because desktop agents need exactly this human takeover and approval design.",
+      "signal": "GitHub · 4162 stars · created 2026-12-15",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "future-agi/omega",
+      "source": "GitHub",
+      "category": "build",
+      "url": "https://github.com/future-agi/omega",
+      "summary": "Omega is a TypeScript framework, with a Python client, for long-running proactive agent teams rather than single request-and-response prompts. It targets work spanning hours or days that must survive crashes, remember across sessions and coordinate specialists toward goals. It matters for agent builders because persistence, memory and team orchestration are becoming the hard problems after basic tool use.",
+      "signal": "GitHub · 2350 stars · created 2026-12-10",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "source": "Hugging Face",
+      "category": "build",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "summary": "FEAL benchmarks whether laboratory agents notice failed measurements, maintain an evidence-grounded state, and stop safely instead of reporting false results. Across 12 models, 90 experiment families and 2,317 instances per model, the best system passed every instance in only 15 of 90 tasks. It matters because agents operating real equipment need failure detection and safe stopping, not just clever hypotheses.",
+      "signal": "HF daily papers · 52 upvotes",
+      "date": "2026-12-15"
+    }
+  ]
+}
