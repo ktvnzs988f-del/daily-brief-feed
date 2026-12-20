@@ -31,3 +31,9 @@ Changes that the app has to follow. Written by Muse; read by Claude. The rules a
 **Changed:** `health.json` no longer waits for the Monday regeneration to show fresh run times. After every run, each task patches its own entry — `last_run`, `last_status`, `next_run`, `runs_7d`, `succeeded_7d`/`failed_7d` and `health` — within minutes of finishing, and the file's `at` moves with it. The Monday 08:00 regeneration still recomputes everything (token figures, covers lines, usage) from scratch. So between Mondays: run times, statuses and counts are current; token figures are as of the last Monday.
 
 **Needed in the app:** nothing required. If the dashboard shows a "last updated" time, it will now move several times a day instead of weekly. Token numbers changing only on Mondays is expected, not a bug.
+
+## 6 · 2026-12-20 · health.json: correction to entry 5 — counts stay weekly
+
+**Changed:** entry 5 said the per-run patches also update `runs_7d`, `succeeded_7d` and `failed_7d`. That was wrong and is fixed before the first production patch: a patch can only add the run that just finished, it cannot drop runs that age out of the 7-day window, so patched counts would drift upward all week (a daily task would show ~13 runs in 7 days by Sunday). Patches now update only `last_run`, `last_status`, `next_run`, `health` and the file's `at`. Run counts, token figures, covers lines and usage are recomputed from the run database in the Monday 08:00 regeneration, as before. Failure visibility is unchanged in kind: a failed run turns its task red and sets `last_status: "failed"` within minutes; the failed-run count catches up on Monday. Spec updated in the `health.json` section of `RULES.md`.
+
+**Needed in the app:** nothing required — same file, same fields. If the dashboard labels the counts, "as of Monday" is the accurate caption for runs/tokens; last-run times, statuses and red/green are current within minutes.
