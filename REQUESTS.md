@@ -53,3 +53,9 @@ overdue state is derived from next_run. Show overdue distinctly
 (e.g. amber/red "overdue") rather than as healthy green. File order
 is red-first at all times now; sorting in the app by the same rule is
 harmless.
+
+## 8 · 2026-12-20 · health.json: Monday regeneration moves to 08:30
+
+**Changed:** The weekly health.json regeneration now runs Mondays 08:30 Europe/Paris (was 08:00), after the Monday morning runs finish, so the weekly snapshot includes them and no per-run patch can be overwritten. The health task's "schedule" field in health.json reads "Mon 08:30".
+
+**Needed in the app:** Nothing — the schedule field is display text. The Monday refresh of counts/tokens/usage lands by ~08:35 instead of ~08:04.
