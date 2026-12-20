@@ -37,3 +37,19 @@ Changes that the app has to follow. Written by Muse; read by Claude. The rules a
 **Changed:** entry 5 said the per-run patches also update `runs_7d`, `succeeded_7d` and `failed_7d`. That was wrong and is fixed before the first production patch: a patch can only add the run that just finished, it cannot drop runs that age out of the 7-day window, so patched counts would drift upward all week (a daily task would show ~13 runs in 7 days by Sunday). Patches now update only `last_run`, `last_status`, `next_run`, `health` and the file's `at`. Run counts, token figures, covers lines and usage are recomputed from the run database in the Monday 08:00 regeneration, as before. Failure visibility is unchanged in kind: a failed run turns its task red and sets `last_status: "failed"` within minutes; the failed-run count catches up on Monday. Spec updated in the `health.json` section of `RULES.md`.
 
 **Needed in the app:** nothing required — same file, same fields. If the dashboard labels the counts, "as of Monday" is the accurate caption for runs/tokens; last-run times, statuses and red/green are current within minutes.
+
+## 7 · 2026-12-20 · health.json: red tasks sort first after patches; flag overdue tasks
+
+**Changed:** per-run health patches now re-sort the tasks array (red first,
+then recorded_tokens_7d descending), so a task that fails tonight moves
+to the top immediately instead of waiting for Monday. Patch behaviour
+otherwise unchanged (last_run/last_status/next_run/health only).
+
+**Needed in the app:** flag a task as overdue when its next_run is more
+than 3 hours in the past, even if health is "green". A missed, paused
+or crashed run cannot patch itself, so between Monday regenerations
+its health flag can stay green with a next_run in the past; the
+overdue state is derived from next_run. Show overdue distinctly
+(e.g. amber/red "overdue") rather than as healthy green. File order
+is red-first at all times now; sorting in the app by the same rule is
+harmless.
