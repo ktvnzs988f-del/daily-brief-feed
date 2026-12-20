@@ -1,6 +1,15 @@
 {
-  "at": "2026-12-19T21:49:34Z",
+  "at": "2026-12-20T05:59:43Z",
   "releases": [
+    {
+      "artist": "Najwa Karam",
+      "title": "Shou Ma Sar",
+      "type": "Album",
+      "day": "2026-12-20",
+      "note": "23rd album; 8 songs incl. Shta'tellak, Tak Tak",
+      "url": "https://music.apple.com/lb/album/shtatellak/6807077771",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/4a/af/1b4aaf32-9263-d670-c784-17092db60831/1241596.jpg/100x100bb.jpg"
+    },
     {
       "artist": "Assi Al Helani",
       "title": "DALOONA",
@@ -13,11 +22,11 @@
     {
       "artist": "Bessan Ismail",
       "title": "Sadouni",
-      "type": "Song",
+      "type": "Single",
       "day": "2026-12-19",
       "note": "Words: Fouad Jned, Amer Lawand; music: Fouad Jned",
-      "url": "https://www.youtube.com/watch?v=H2xENQAZHRo",
-      "image": ""
+      "url": "https://music.apple.com/lb/album/sadouni-%D8%B5%D8%A7%D8%AF%D9%88%D9%86%D9%8A/6848750889?i=6848750896",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/34/68/2b34689b-6d6f-4030-285d-28c2b4427a20/5283024064790_Cover.jpg/100x100bb.jpg"
     },
     {
       "artist": "Bilel Tacchini",
@@ -47,15 +56,5 @@
       "image": "https://linkstorage.linkfire.com/medialinks/images/97e8c083-3814-4405-80ac-405cd828f15d/artwork-440x440.jpg"
     }
   ],
-  "upcoming": [
-    {
-      "artist": "Najwa Karam",
-      "title": "Shou Ma Sar",
-      "type": "Album",
-      "day": "2026-12-20",
-      "note": "23rd album; 8 songs incl. Shta'tellak, Tak Tak",
-      "url": "https://music.apple.com/lb/album/shtatellak/6807077771",
-      "image": ""
-    }
-  ]
+  "upcoming": []
 }
