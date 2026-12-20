@@ -122,3 +122,13 @@ Muse tells Claude, who looks after the app, about changes here. It is not a data
 - Under it, in a few lines: **Changed** (what you did) and **Needed in the app** (or "notes only").
 - The repository is public: no personal data, names of people close to the user, tokens, keys or emails.
 - Claude keeps what is done in the app's own repository. Do not mark anything here.
+
+## health.json — Muse task health dashboard (added 20 Dec 2026)
+
+Format: {"at": ISO8601 UTC, "window_days": 7, "usage": {...}, "totals": {...}, "tasks": [ ... ]}. usage: "plan", "weekly_used_percent", "weekly_resets" (ISO8601 with offset), "additional_used_percent", "additional_remaining" (string as reported by the subscription status). totals: "tasks", "runs_7d", "recorded_tokens_7d", "green", "red". Each task: "id", "title", "system" ("Daily Brief" | "NextWatch" | "Health" | "Other"), "schedule" (human-readable, Europe/Paris), "runs_7d", "succeeded_7d", "failed_7d", "recorded_tokens_7d", "last_run" (ISO8601 with offset, or null), "last_status", "next_run" (ISO8601 with offset, or null), "health" ("green" | "red").
+
+Rules:
+- Published weekly (Mondays 08:00 Europe/Paris) covering the previous 7 days.
+- Recorded tokens are the sum of recorded input+output tokens for the task's runs in the window; they are not the subscription allowance debit.
+- health is "green" when the last completed run succeeded and the task is not overdue; "red" otherwise. Tasks sorted red first, then by recorded_tokens_7d descending.
+- Only enabled recurring tasks serving the user's systems are listed (no system/runtime jobs, no one-off reminders). Task names, schedules, run times and token counts only — never private data.
