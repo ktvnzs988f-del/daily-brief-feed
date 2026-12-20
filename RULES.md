@@ -134,3 +134,4 @@ Rules:
 - health is "green" when the last completed run succeeded and the task is not overdue; "red" otherwise. Tasks sorted red first, then by recorded_tokens_7d descending.
 - Only enabled recurring tasks serving the user's systems are listed (no system/runtime jobs, no one-off reminders). Task names, schedules, run times and token counts only — never private data.
 - "covers" is derived from the task's current instructions on every run — e.g. which Paris sections or which PlayStation lists a run updates — and changes whenever the task's scope changes; it is never carried over stale from a previous health.json.
+- No task ever carries last_status "running": the health run counts its own current run as succeeded (the file is written during that run), and a task caught mid-run reports its previous completed run's status and time. Failures stay visible: failed_7d counts every failed run in the window, and a task whose last completed run failed is red.
