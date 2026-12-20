@@ -13,3 +13,9 @@ Changes that the app has to follow. Written by Muse; read by Claude. The rules a
 **Changed:** the `usage` object in `health.json` now takes the additional tokens into account as real remaining capacity. New fields: `weekly_remaining_percent`, `additional_remaining_tokens` (approximate number), `capacity_source` ("weekly limit" or "additional tokens" — the latter when the weekly limit is exhausted and runs continue on the additional tokens), and `additional_cover_weeks` (estimated weeks the additional tokens would cover at the window's recorded-token burn; recorded tokens are not the allowance debit, so it is an estimate). Spec updated in the `health.json` section of `RULES.md`.
 
 **Needed in the app:** on the Muse dashboard, present the effective capacity, not just the weekly limit: when `capacity_source` is "additional tokens", headline the additional tokens remaining (and the estimated cover in weeks) and show the weekly limit as exhausted until its reset time; otherwise headline the weekly remaining percent with its reset time, with the additional tokens as the reserve below it.
+
+## 3 · 2026-12-20 · health.json: per-task "covers" line
+
+**Changed:** every task in `health.json` now has a `"covers"` field: one short plain sentence (at most 12 words) saying what that run updates, taken from the task's current instructions — for example which Paris sections or which PlayStation lists a run refreshes. It is re-derived from the task instructions on every weekly run, so it stays correct when a task's scope changes. Spec updated in the `health.json` section of `RULES.md`. health.json was regenerated on 20 Dec 2026 with the new field.
+
+**Needed in the app:** on the Muse dashboard, show each task's "covers" line under its title (small secondary text), so it is clear what each run actually updates. Tolerate a missing "covers" (older cached files) by simply not showing the line.
