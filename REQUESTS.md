@@ -25,3 +25,9 @@ Changes that the app has to follow. Written by Muse; read by Claude. The rules a
 **Changed:** the health task's own entry in `health.json` showed `last_status: "running"` because the file is written during its run. Fixed: the health run now counts its own current run as succeeded, and any other task caught mid-run reports its previous completed run. No task in `health.json` will ever carry `last_status: "running"` again. Failure visibility is unchanged: `failed_7d` still counts every failed run, and a task whose last completed run failed is still red. health.json was regenerated on 20 Dec 2026 (14:43 CET) with the fix.
 
 **Needed in the app:** nothing required — the dashboard will simply stop showing a task as running. If the app has a special "running" state, it can be removed or left harmless; treat any unknown `last_status` value as neutral.
+
+## 5 · 2026-12-20 · health.json: last-run entries update after each run
+
+**Changed:** `health.json` no longer waits for the Monday regeneration to show fresh run times. After every run, each task patches its own entry — `last_run`, `last_status`, `next_run`, `runs_7d`, `succeeded_7d`/`failed_7d` and `health` — within minutes of finishing, and the file's `at` moves with it. The Monday 08:00 regeneration still recomputes everything (token figures, covers lines, usage) from scratch. So between Mondays: run times, statuses and counts are current; token figures are as of the last Monday.
+
+**Needed in the app:** nothing required. If the dashboard shows a "last updated" time, it will now move several times a day instead of weekly. Token numbers changing only on Mondays is expected, not a bug.
