@@ -77,7 +77,7 @@ Never build or guess a post link: use only one you have actually seen.
 
 - `items`: events and suggestions that have left `paris.json`, newest first. Each item keeps the fields it had in `paris.json` and adds `section` (`alerts`, `upcoming` or `suggestion`) and `archived` (`YYYY-MM-DD`, the day it left `paris.json`). Archived items preserve `pick` and `dormant` exactly as they were in `paris.json` (alerts-origin items keep their `dormant` value). For-you history means `pick`: `true` or `dormant`: `true`; Events history means section `alerts` with `pick`: `false` and `dormant` not `true`.
 - The same field rules as `paris.json` apply to each item. No duplicates: one entry per event, keyed by its title, day and venue; keep the newest copy.
-- At most 200 items and none archived more than 90 days ago. When an item leaves `paris.json`, it is added here; nothing is invented for this file.
+- At most 80 items and none archived more than 30 days ago. When an item leaves `paris.json`, it is added here; nothing is invented for this file.
 
 ## playstation.json
 

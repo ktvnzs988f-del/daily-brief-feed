@@ -197,9 +197,9 @@ def paris_history(data, today, report, past):
     if not isinstance(found, list):
         report.fix.append("`items` is missing or is not a list")
         return
-    if len(found) > 200:
-        report.fix.append(f"`items` has {len(found)}; at most 200")
-    oldest = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=90)).strftime("%Y-%m-%d")
+    if len(found) > 80:
+        report.fix.append(f"`items` has {len(found)}; at most 80")
+    oldest = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=30)).strftime("%Y-%m-%d")
     seen, order = set(), []
     for item in found:
         if not isinstance(item, dict) or not text(item.get("title")):
@@ -217,7 +217,7 @@ def paris_history(data, today, report, past):
         else:
             order.append(archived)
             if archived < oldest:
-                report.fix.append(f"{title}: archived more than 90 days ago")
+                report.fix.append(f"{title}: archived more than 30 days ago")
             elif archived > today:
                 report.fix.append(f"{title}: archived is in the future")
         mark = (plain(text(item["title"])) or text(item["title"]), text(item.get("day")), plain(text(item.get("venue"))))
