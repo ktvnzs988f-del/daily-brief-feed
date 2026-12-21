@@ -71,3 +71,9 @@ harmless.
 **Changed** New daily file `onthisday.json`, published every day at 07:00 Europe/Paris: the five most important things that happened on this day in history. Format: `{"at", "date": "MM-DD", "items": [{"year", "title", "category" (World/France/Lebanon/Science/Culture), "details" (40–70 words), "url"}]}` — exactly 5 items, most important first. The task is included in health.json like the other Daily Brief tasks (per-run health patch; counts on the Monday regeneration).
 
 **Needed in the app** Add an "On this day" section to the Life tab, next to the Holidays section: show the five items (year, title, category, details), tap opens the source url. Show the standard "Next update" line (daily 07:00) and keep yesterday's file readable offline; an empty or missing file shows the next-update line only, never a broken section.
+
+## 11 · 2026-12-21 · "Explain simply" on AI and Insights cards
+
+**Changed** Every `ai.json` post and every `insights.json` item now carries a `simple` field: exactly two plain-language sentences (25–45 words) — what changed in everyday words, then why it matters to a working software engineer (or an honest "nothing to act on"). Tonight's files are backfilled (8 AI posts, 9 insights items), and all three tasks (AI 07:49, AI 21:00, Insights 07:49) write it on every run from tomorrow.
+
+**Needed in the app** Add an "Explain simply" button on AI and Insights cards: tap flips the card (or expands a section) to show the `simple` text; the full `details`/`summary` stays one tap away. If `simple` is missing or empty (older saved items), hide the button rather than showing a blank.
