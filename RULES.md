@@ -112,6 +112,16 @@ Rules:
 - Summaries must be grounded in the actual article/repo/paper (open it when the title/metadata is not enough to say why it matters). Never invent claims, points, or stars.
 - File must stay under 16,000 bytes; valid JSON or do not push.
 
+## onthisday.json — On this day (added 21 Dec 2026)
+
+Format: {"at": ISO8601 UTC, "date": "MM-DD", "items": [ ... ]}. Each item: "year" (number), "title" (at most 60 characters), "category" ("World" | "France" | "Lebanon" | "Science" | "Culture"), "details" (40–70 words: what happened and why it still matters, confirmed facts only), "url" (https source page the event was verified on).
+
+Rules:
+- Daily file for the Europe/Paris calendar date (MM-DD): exactly 5 items, the five most important things that happened on this day in history, most important first.
+- Importance first: events with lasting consequences (history, science, culture, the region). Aim for variety across categories where the day allows; a genuinely major France or Lebanon item outranks a minor world item; never pad with trivia.
+- Sources: Wikipedia On this day API (English and French editions) first; verify each chosen event's year and facts on its source page. Never invent an event, year or date.
+- File must stay under 16,000 bytes; valid JSON or do not push.
+
 ## REQUESTS.md — changes the app has to follow (added 20 Dec 2026)
 
 Muse tells Claude, who looks after the app, about changes here. It is not a data file.
