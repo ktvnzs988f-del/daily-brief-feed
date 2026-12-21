@@ -50,7 +50,7 @@ Never build or guess a post link: use only one you have actually seen.
 
 ## ai.json
 
-`posts`: at most 100, and it may be empty. Each has `day`, `who`, `title`, `note`, `details`, `url`. The `url` is the post itself on `https://x.com/`.
+`posts`: at most 100, and it may be empty. Each has `day`, `who`, `title`, `note`, `details`, `simple`, `url`. The `url` is the post itself on `https://x.com/`. `simple` (added 21 Dec 2026): exactly two plain-language sentences, 25–45 words — what changed in everyday words, then why it matters to a working software engineer (or an honest "nothing to act on"); written from the verified facts in `details`, no new claims.
 
 ## music.json
 
@@ -100,7 +100,7 @@ Never build or guess a post link: use only one you have actually seen.
 
 ## insights.json — AI community insights (added 20 Dec 2026, 2-week trial)
 
-Format: {"at": ISO8601 UTC, "items": [ ... ]}. Each item: "title", "source" (e.g. "Hacker News", "Latent Space", "GitHub"), "category" ("reaction" | "opinion" | "build"), "url" (direct https link to the article/repo/paper), "summary" (40-60 words: why it matters, not just what it is), "signal" (short evidence string such as "HN · 778 pts · 794 comments" or "GitHub · 2.3K stars · created 10 Dec", or ""), "date" (YYYY-MM-DD, publication/creation date).
+Format: {"at": ISO8601 UTC, "items": [ ... ]}. Each item: "title", "source" (e.g. "Hacker News", "Latent Space", "GitHub"), "category" ("reaction" | "opinion" | "build"), "url" (direct https link to the article/repo/paper), "summary" (40-60 words: why it matters, not just what it is), "signal" (short evidence string such as "HN · 778 pts · 794 comments" or "GitHub · 2.3K stars · created 10 Dec", or ""), "date" (YYYY-MM-DD, publication/creation date), "simple" (added 21 Dec 2026: exactly two plain-language sentences, 25–45 words — what this is in everyday words, then why it matters to a working software engineer; opinion items marked as the author's argument; leak/rumor items start "Unconfirmed:").
 
 Rules:
 - Daily file, new-only: include only items not included in any previous insights.json (track seen URLs in the run cache). First run may look back 72 hours (reaction) / 7 days (opinion).
