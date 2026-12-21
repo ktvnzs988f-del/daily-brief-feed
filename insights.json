@@ -8,7 +8,8 @@
       "url": "https://github.com/LEXUGE/robotic",
       "summary": "A small repository for blocking known Anthropic source networks became a flashpoint in the backlash against Anthropic's research safeguards, drawing hundreds of comments split between boycott calls and pushback from people who want AI crawlers to find their content. Its README is now removed. It matters because crawler blocking is turning into protest infrastructure.",
       "signal": "HN · 1513 pts · 615 comments",
-      "date": "2026-12-20"
+      "date": "2026-12-20",
+      "simple": "Some developers are blocking Anthropic's bots from their websites in protest over its research safeguards. It is a sign of growing tension between AI companies and the open web, worth knowing if you run a site."
     },
     {
       "title": "Goodbye, Anthropic",
@@ -17,7 +18,8 @@
       "url": "https://verne.sh/goodbye-anthropic/",
       "summary": "A heavy Claude user who says he spent $5,945.90 since March 2024 cancelled every Claude Ultra subscription, exported his data and deleted the app over Anthropic's latest announcement, calling its behaviour controlling. He concedes Fable is unmatched for front-end design. It matters because even maximum-paying loyalists now frame leaving as a values decision, not a price one.",
       "signal": "HN · 1064 pts · 507 comments",
-      "date": "2026-12-20"
+      "date": "2026-12-20",
+      "simple": "A heavy Claude user cancelled everything after spending about $5,946, angry at Anthropic's latest announcement. It shows how quickly trust can break when an AI company changes the rules on its users."
     },
     {
       "title": "Don't pay Claude API rates",
@@ -26,7 +28,8 @@
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "summary": "Using Artificial Analysis cost-per-task data, this analysis argues Anthropic's API is not priced as a platform: only Fable 5.2 sits on the cost-intelligence frontier, and only for the top score, while OpenAI leads from $0.25 to $25 per task because Claude uses far more tokens. It matters because per-task cost, not token price, decides real budgets.",
       "signal": "HN · 971 pts · 438 comments",
-      "date": "2026-12-15"
+      "date": "2026-12-15",
+      "simple": "An analysis argues Claude's API is overpriced for most tasks compared with OpenAI's models. If you ever pay for AI APIs yourself, compare cost per finished task, not just the headline price."
     },
     {
       "title": "I got a live feed of everyone's Gemini chat titles",
@@ -35,7 +38,8 @@
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "summary": "A researcher found Gemini's Punctual update feed marked per-user notifications public, so a signed-out client could stream other people's generated chat titles and stable user identifiers while tasks ran, though not prompts or replies. Google marked it fixed on 19 November. It matters because notification plumbing, not chat access itself, can leak what users are working on.",
       "signal": "HN · 636 pts · 174 comments",
-      "date": "2026-12-19"
+      "date": "2026-12-19",
+      "simple": "A researcher found a Gemini bug that exposed other people's chat titles to anyone, though not the chats themselves. It is a reminder that even big AI products ship privacy mistakes; check what your tools share."
     },
     {
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
@@ -44,7 +48,8 @@
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "summary": "Reading six months of Anthropic announcements together, this essay argues laws, embedded auditors and FlashProve cryptographic proofs form one system for deciding who may build advanced AI, with provable safety checks and government power to stop releases. It matters because compliance Anthropic already has could become a legal moat, shifting regulation from models to access to intelligence.",
       "signal": "HN · 501 pts · 172 comments",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "simple": "This essay argues Anthropic's safety rules, laws and cryptographic proofs add up to one system deciding who may build advanced AI. It is an opinion piece about power in AI, useful for understanding the debate, not a fact."
     },
     {
       "title": "Bndrwe/bob",
@@ -53,7 +58,8 @@
       "url": "https://github.com/Bndrwe/bob",
       "summary": "Bob is a 1.15 MB, dependency-free 3D modelling, lighting and path-tracing engine built for agents: an agent writes a short script, reads compact per-part checks on solidity, holes and volume, fixes its own mistakes, and exports GLB, STL or OBJ, including through MCP. It matters because agent-native tools with machine-readable feedback let models iterate without a human GUI.",
       "signal": "GitHub · 2534 stars · created 2026-12-18",
-      "date": "2026-12-18"
+      "date": "2026-12-18",
+      "simple": "Bob is a tiny 3D engine built for AI agents: the agent writes a script, checks its own model's solidity and holes, and fixes its mistakes. It shows agents starting to use tools designed for them, not for humans."
     },
     {
       "title": "erkamyaman/sleepytoken",
@@ -62,7 +68,8 @@
       "url": "https://github.com/erkamyaman/sleepytoken",
       "summary": "sleepytoken spends AI subscription usage that would expire unused: it mines your notes, TODOs and agent sessions for recurring ideas, has an agent pick and spec tonight's work, then runs coding agents in parallel overnight, handing tasks over at rate limits. It matters because expiring token windows are becoming schedulable compute, with a morning report instead of lost allowance.",
       "signal": "GitHub · 2371 stars · created 2026-12-08",
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "simple": "This tool spends your unused AI subscription allowance overnight: it mines your notes for ideas and runs coding agents while you sleep. If your AI plan resets monthly, it turns wasted allowance into finished work."
     },
     {
       "title": "stencil-hq/tern",
@@ -71,7 +78,8 @@
       "url": "https://github.com/stencil-hq/tern",
       "summary": "Tern is a Rust-native multiplexing terminal whose sessions survive window closes and reboots, follow you across desktop, phone and browser, and host agent chats from Claude Code, Codex, Copilot and other ACP agents beside your shell, with native diagrams, diffs and web pages. It matters because persistent, agent-aware workspaces are becoming the terminal's job, not the editor's alone.",
       "signal": "GitHub · 1976 stars · created 2026-12-08",
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "simple": "Tern is a terminal whose sessions survive reboots and follow you across computer, phone and browser, with AI agent chats built in. If you work from several devices, your sessions and agents stay in one place."
     },
     {
       "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
@@ -80,7 +88,8 @@
       "url": "https://huggingface.co/papers/2612.29491",
       "summary": "Web2LongTraj mines 317 million natural web records into 1.15 million audited agent trajectories, then stretches and stitches them into 10.6 billion long-horizon training tokens without building new task environments. Mid-training Olmo-3 models improved tool calling, memory and coding benchmarks. It matters because real web problem-solving records could relieve the scarcity of long-horizon agent training data.",
       "signal": "HF daily papers · 20 upvotes",
-      "date": "2026-12-17"
+      "date": "2026-12-17",
+      "simple": "Researchers turned 317 million web records into training data that teaches agents to handle long, multi-step tasks. It matters because long-task reliability is the main thing agents still lack."
     }
   ]
 }
