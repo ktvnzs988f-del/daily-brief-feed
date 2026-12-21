@@ -65,3 +65,9 @@ harmless.
 **Changed** insights.json gains a new reaction source: TestingCatalog (@testingcatalog on X), at most 3 items per day inside the existing reaction cap, with source "TestingCatalog". Format unchanged. Dedupe strengthened: items are matched against ai.json by topic, one item per story across sources, and seen URLs (including X status URLs) never repeat. Leaks/rumors from this source are labelled "Unconfirmed:" at the start of the summary.
 
 **Needed in the app** notes only — no format change; the app may show the new source name as-is.
+
+## 10 · 2026-12-21 · New file: onthisday.json (Life tab, next to Holidays)
+
+**Changed** New daily file `onthisday.json`, published every day at 07:00 Europe/Paris: the five most important things that happened on this day in history. Format: `{"at", "date": "MM-DD", "items": [{"year", "title", "category" (World/France/Lebanon/Science/Culture), "details" (40–70 words), "url"}]}` — exactly 5 items, most important first. The task is included in health.json like the other Daily Brief tasks (per-run health patch; counts on the Monday regeneration).
+
+**Needed in the app** Add an "On this day" section to the Life tab, next to the Holidays section: show the five items (year, title, category, details), tap opens the source url. Show the standard "Next update" line (daily 07:00) and keep yesterday's file readable offline; an empty or missing file shows the next-update line only, never a broken section.
