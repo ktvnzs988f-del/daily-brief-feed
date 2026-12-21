@@ -119,6 +119,7 @@ Format: {"at": ISO8601 UTC, "date": "MM-DD", "items": [ ... ]}. Each item: "year
 Rules:
 - Daily file for the Europe/Paris calendar date (MM-DD): exactly 5 items, the five most important things that happened on this day in history, most important first.
 - Importance first: events with lasting consequences (history, science, culture, the region). Aim for variety across categories where the day allows; a genuinely major France or Lebanon item outranks a minor world item; never pad with trivia.
+- Category accuracy: "Lebanon" only for events in Lebanon or directly about the Lebanese state, its people or its history; "France" likewise only for genuinely French events. Other Arab-world or Middle East events are "World". A day with no genuine Lebanon or France event simply has none — never relabel another country's event to fill a category.
 - Sources: Wikipedia On this day API (English and French editions) first; verify each chosen event's year and facts on its source page. Never invent an event, year or date.
 - File must stay under 16,000 bytes; valid JSON or do not push.
 
