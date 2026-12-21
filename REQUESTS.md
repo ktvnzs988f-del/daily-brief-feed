@@ -77,3 +77,9 @@ harmless.
 **Changed** Every `ai.json` post and every `insights.json` item now carries a `simple` field: exactly two plain-language sentences (25–45 words) — what changed in everyday words, then why it matters to a working software engineer (or an honest "nothing to act on"). Tonight's files are backfilled (8 AI posts, 9 insights items), and all three tasks (AI 07:49, AI 21:00, Insights 07:49) write it on every run from tomorrow.
 
 **Needed in the app** Add an "Explain simply" button on AI and Insights cards: tap flips the card (or expands a section) to show the `simple` text; the full `details`/`summary` stays one tap away. If `simple` is missing or empty (older saved items), hide the button rather than showing a blank.
+
+## 12 · 2026-12-21 · New file: idea.json (Life tab, next to On this day)
+
+**Changed** New daily file `idea.json`, published every day at 07:00 Europe/Paris: one idea from Zarif's writers (Marcus Aurelius, Dostoevsky, Schopenhauer, Nietzsche, Camus, Jung and neighbours) and topics (self-help, trauma, bullying, resilience), explained in a paragraph with a short "try today" line, plus one recommended book with a short description and a verified reader rating (Open Library; null when none exists). Format: `{"at", "date", "idea": {"author", "work", "title", "quote", "paragraph", "try_today"}, "book": {"title", "author", "about", "rating", "rating_source", "url"}}`. The task is included in health.json like the other Daily Brief tasks.
+
+**Needed in the app** Add a "Daily idea" section to the Life tab, next to the On this day section: show the idea (author, work, title, quote when present, paragraph, try-today line) and the book card (title, author, about, rating with its source, tap opens url). Show the standard "Next update" line (daily 07:00); keep yesterday's file readable offline; hide the rating when it is null.
