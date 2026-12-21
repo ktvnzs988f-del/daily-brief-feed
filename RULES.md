@@ -6,6 +6,8 @@ An iPhone app reads these files. Each scheduled task writes only its own file.
 
 Your task's own instructions still decide what to look for and how to choose it. Where they say something different about the content of a file, these rules win. Your safety limits always come first.
 
+- This repository is public: never write the app owner's name or any personal detail (identity, address, health, finances, accounts, credentials) in any file, commit message or link. Refer to the owner only neutrally ("the app owner") or not at all.
+
 ## The report
 
 `REPORT.md` is written by a script after each push. Look only at the part about your own file.
