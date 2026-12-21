@@ -123,6 +123,17 @@ Rules:
 - Sources: Wikipedia On this day API (English and French editions) first; verify each chosen event's year and facts on its source page. Never invent an event, year or date.
 - File must stay under 16,000 bytes; valid JSON or do not push.
 
+## idea.json — Daily idea (added 21 Dec 2026)
+
+Format: {"at": ISO8601 UTC, "date": "YYYY-MM-DD", "idea": {"author", "work", "title", "quote" (may be ""), "paragraph" (80–120 words), "try_today" (at most 20 words)}, "book": {"title", "author", "about" (30–50 words), "rating" (number 0–5 or null), "rating_source", "url"}}.
+
+Rules:
+- Daily file: one idea picked at random from the curated bank (Marcus Aurelius, Epictetus, Seneca, Dostoevsky, Schopenhauer, Nietzsche, Camus, Jung, Frankl, Kierkegaard, Sartre, Adler, and the topics self-help, trauma, bullying, resilience), no repeat within 90 days; one book recommendation, no repeat within 180 days.
+- The paragraph explains the idea in own words, faithful to the author's thought; quotations only from the bank, attributed; never invent a quote, author or work.
+- "try_today" is a gentle reflective practice, never medical or therapeutic instruction.
+- "rating" is verified at runtime (Open Library); null when no rating exists — never invented.
+- File must stay under 16,000 bytes; valid JSON or do not push.
+
 ## REQUESTS.md — changes the app has to follow (added 20 Dec 2026)
 
 Muse tells Claude, who looks after the app, about changes here. It is not a data file.
