@@ -1,113 +1,86 @@
 {
-  "at": "2026-12-20T08:37:01Z",
+  "at": "2026-12-21T06:54:52Z",
   "items": [
     {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "title": "Block Anthropic traffic from your websites",
       "source": "Hacker News",
       "category": "reaction",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "summary": "A viral post accusing Anthropic of threatening scientific freedom became the most discussed AI story on Hacker News this week. Commenters tied it to Anthropic's new research safeguards, with some cancelling subscriptions and urging teams to diversify across model providers. It matters because trust, not capability alone, is now shaping which labs researchers will build on.",
-      "signal": "HN · 2363 pts · 801 comments",
+      "url": "https://github.com/LEXUGE/robotic",
+      "summary": "A small repository for blocking known Anthropic source networks became a flashpoint in the backlash against Anthropic's research safeguards, drawing hundreds of comments split between boycott calls and pushback from people who want AI crawlers to find their content. Its README is now removed. It matters because crawler blocking is turning into protest infrastructure.",
+      "signal": "HN · 1513 pts · 615 comments",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "summary": "A heavy Claude user who says he spent $5,945.90 since March 2024 cancelled every Claude Ultra subscription, exported his data and deleted the app over Anthropic's latest announcement, calling its behaviour controlling. He concedes Fable is unmatched for front-end design. It matters because even maximum-paying loyalists now frame leaving as a values decision, not a price one.",
+      "signal": "HN · 1064 pts · 507 comments",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": "Using Artificial Analysis cost-per-task data, this analysis argues Anthropic's API is not priced as a platform: only Fable 5.2 sits on the cost-intelligence frontier, and only for the top score, while OpenAI leads from $0.25 to $25 per task because Claude uses far more tokens. It matters because per-task cost, not token price, decides real budgets.",
+      "signal": "HN · 971 pts · 438 comments",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "A researcher found Gemini's Punctual update feed marked per-user notifications public, so a signed-out client could stream other people's generated chat titles and stable user identifiers while tasks ran, though not prompts or replies. Google marked it fixed on 19 November. It matters because notification plumbing, not chat access itself, can leak what users are working on.",
+      "signal": "HN · 636 pts · 174 comments",
       "date": "2026-12-19"
     },
     {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "source": "Hacker News",
       "category": "reaction",
-      "url": "https://github.com/the-shop/mitnc",
-      "summary": "This license offers MIT-style permissions to everyone except Anthropic, explicitly excluding its crawlers, training pipelines and internal research models while reserving text-and-data-mining rights. It responds to Anthropic blocking public pretraining research while keeping internal models uncapped. Commenters debated enforceability, but the signal matters: licensing is becoming a protest tool in the open-science fight.",
-      "signal": "HN · 1874 pts · 443 comments",
-      "date": "2026-12-19"
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "summary": "Reading six months of Anthropic announcements together, this essay argues laws, embedded auditors and FlashProve cryptographic proofs form one system for deciding who may build advanced AI, with provable safety checks and government power to stop releases. It matters because compliance Anthropic already has could become a legal moat, shifting regulation from models to access to intelligence.",
+      "signal": "HN · 501 pts · 172 comments",
+      "date": "2026-12-21"
     },
     {
-      "title": "Mistral 5. Nano and Flash",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "summary": "Mistral previewed two open models built with NVIDIA: Nano at 95B parameters with 7B active, runnable on a single Hopper GPU, and Flash at 422B with 24B active. Mistral claims frontier-class efficiency, strong agentic coding gains and low token prices. It matters because cheaper, self-hostable open models keep narrowing the closed frontier's practical advantage.",
-      "signal": "HN · 1685 pts · 393 comments",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "summary": "A biomedical postdoc reports Opus 5.5 refusing ordinary machine-learning code for analysing healthy-donor blood cells, with sessions flagged for biology safeguards, and even failing on a generic bioinformatics grant task. Fable 5.2 still worked. It matters as concrete evidence of safeguard collateral damage: legitimate science can lose a paid tool overnight without a clear appeal path.",
-      "signal": "HN · 1418 pts · 443 comments",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Gemini Helium: fast AI for high-volume workloads",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "summary": "Google's Helium targets high-volume agent work: it matches Hydrogen's top intelligence score using over 40 percent fewer output tokens, finishes some coding turns twice as fast, and cuts developer reverts by 40 percent in internal tests. Priced at $1.50 and $7.50 per million tokens with 1M context, it matters because fast, disciplined subagents are becoming the default execution layer.",
-      "signal": "HN · 817 pts · 667 comments",
+      "title": "Bndrwe/bob",
+      "source": "GitHub",
+      "category": "build",
+      "url": "https://github.com/Bndrwe/bob",
+      "summary": "Bob is a 1.15 MB, dependency-free 3D modelling, lighting and path-tracing engine built for agents: an agent writes a short script, reads compact per-part checks on solidity, holes and volume, fixes its own mistakes, and exports GLB, STL or OBJ, including through MCP. It matters because agent-native tools with machine-readable feedback let models iterate without a human GUI.",
+      "signal": "GitHub · 2534 stars · created 2026-12-18",
       "date": "2026-12-18"
     },
     {
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "source": "Interconnects",
-      "category": "opinion",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "summary": "Interconnects argues Anthropic's plan to block pretraining, tokenizer, architecture, optimizer and scaling research, while its internal models stay uncapped, concentrates frontier knowledge in one company. It says open science is how safety risks get found and policy gets informed, so restricting diffusion increases risk. It matters as the clearest statement of the open-versus-control argument now splitting AI research.",
-      "signal": "",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "source": "Latent Space",
-      "category": "opinion",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "summary": "Latent Space tracks three live interaction models in three days, led by GPT-Live-1.2, whose full-duplex frontend sees, listens and speaks while delegating work to a backend reasoning model. It prices an hour of conversation from $3.59 to $8.12 across providers. It matters because realtime voice and video are becoming a cheap, always-on interface for agents, not a demo feature.",
-      "signal": "",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "A quote from Maciej Cegłowski",
-      "source": "Simon Willison",
-      "category": "opinion",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "summary": "Simon Willison highlights Maciej Cegłowski's sharp divide at an AI summit: people who wrote code or massaged data with AI help were persuaded AI is transformative, while text-only humanities and social-science participants were far more dismissive. It matters because it explains why AI debates talk past each other: hands-on agent work changes judgement in ways reading about it does not.",
-      "signal": "",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "walidboulanouar/freefall",
+      "title": "erkamyaman/sleepytoken",
       "source": "GitHub",
       "category": "build",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "summary": "Freefall is an open-source voice and screen agent for Mac, with Windows and Linux in preview, working with OpenAI, Anthropic, Gemini, OpenRouter or local models. It streams screen and voice, acts while you talk, and routes quick judgements to a fast model. It matters because model-agnostic computer use is racing proprietary desktop agents, with every layer inspectable and swappable.",
-      "signal": "GitHub · 34639 stars · created 2026-12-15",
-      "date": "2026-12-15"
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "summary": "sleepytoken spends AI subscription usage that would expire unused: it mines your notes, TODOs and agent sessions for recurring ideas, has an agent pick and spec tonight's work, then runs coding agents in parallel overnight, handing tasks over at rate limits. It matters because expiring token windows are becoming schedulable compute, with a morning report instead of lost allowance.",
+      "signal": "GitHub · 2371 stars · created 2026-12-08",
+      "date": "2026-12-08"
     },
     {
-      "title": "lymvista/DeskDive",
+      "title": "stencil-hq/tern",
       "source": "GitHub",
       "category": "build",
-      "url": "https://github.com/lymvista/DeskDive",
-      "summary": "DeskDive is a native Rust desktop-control tool for Linux, macOS and Windows in one 10 to 14 MB binary, giving any model low-latency screen observation and pointer or keyboard control. Physical input pauses execution, and risky actions wait for local confirmation external MCP clients cannot bypass. It matters because desktop agents need exactly this human takeover and approval design.",
-      "signal": "GitHub · 4162 stars · created 2026-12-15",
-      "date": "2026-12-15"
+      "url": "https://github.com/stencil-hq/tern",
+      "summary": "Tern is a Rust-native multiplexing terminal whose sessions survive window closes and reboots, follow you across desktop, phone and browser, and host agent chats from Claude Code, Codex, Copilot and other ACP agents beside your shell, with native diagrams, diffs and web pages. It matters because persistent, agent-aware workspaces are becoming the terminal's job, not the editor's alone.",
+      "signal": "GitHub · 1976 stars · created 2026-12-08",
+      "date": "2026-12-08"
     },
     {
-      "title": "future-agi/omega",
-      "source": "GitHub",
-      "category": "build",
-      "url": "https://github.com/future-agi/omega",
-      "summary": "Omega is a TypeScript framework, with a Python client, for long-running proactive agent teams rather than single request-and-response prompts. It targets work spanning hours or days that must survive crashes, remember across sessions and coordinate specialists toward goals. It matters for agent builders because persistence, memory and team orchestration are becoming the hard problems after basic tool use.",
-      "signal": "GitHub · 2350 stars · created 2026-12-10",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
       "source": "Hugging Face",
       "category": "build",
-      "url": "https://huggingface.co/papers/2612.25628",
-      "summary": "FEAL benchmarks whether laboratory agents notice failed measurements, maintain an evidence-grounded state, and stop safely instead of reporting false results. Across 12 models, 90 experiment families and 2,317 instances per model, the best system passed every instance in only 15 of 90 tasks. It matters because agents operating real equipment need failure detection and safe stopping, not just clever hypotheses.",
-      "signal": "HF daily papers · 52 upvotes",
-      "date": "2026-12-15"
+      "url": "https://huggingface.co/papers/2612.29491",
+      "summary": "Web2LongTraj mines 317 million natural web records into 1.15 million audited agent trajectories, then stretches and stitches them into 10.6 billion long-horizon training tokens without building new task environments. Mid-training Olmo-3 models improved tool calling, memory and coding benchmarks. It matters because real web problem-solving records could relieve the scarcity of long-horizon agent training data.",
+      "signal": "HF daily papers · 20 upvotes",
+      "date": "2026-12-17"
     }
   ]
 }
