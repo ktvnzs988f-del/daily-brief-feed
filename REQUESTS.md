@@ -59,3 +59,9 @@ harmless.
 **Changed:** The weekly health.json regeneration now runs Mondays 08:30 Europe/Paris (was 08:00), after the Monday morning runs finish, so the weekly snapshot includes them and no per-run patch can be overwritten. The health task's "schedule" field in health.json reads "Mon 08:30".
 
 **Needed in the app:** Nothing — the schedule field is display text. The Monday refresh of counts/tokens/usage lands by ~08:35 instead of ~08:04.
+
+## 9 · 2026-12-21 · TestingCatalog added to insights sources
+
+**Changed** insights.json gains a new reaction source: TestingCatalog (@testingcatalog on X), at most 3 items per day inside the existing reaction cap, with source "TestingCatalog". Format unchanged. Dedupe strengthened: items are matched against ai.json by topic, one item per story across sources, and seen URLs (including X status URLs) never repeat. Leaks/rumors from this source are labelled "Unconfirmed:" at the start of the summary.
+
+**Needed in the app** notes only — no format change; the app may show the new source name as-is.
