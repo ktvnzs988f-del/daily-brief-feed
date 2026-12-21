@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T05:59:43Z",
+  "at": "2026-12-21T06:05:58Z",
   "releases": [
     {
       "artist": "Najwa Karam",
@@ -11,13 +11,13 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/4a/af/1b4aaf32-9263-d670-c784-17092db60831/1241596.jpg/100x100bb.jpg"
     },
     {
-      "artist": "Assi Al Helani",
-      "title": "DALOONA",
+      "artist": "Hussain Al Jassmi",
+      "title": "Raei Alawalah",
       "type": "Single",
-      "day": "2026-12-19",
-      "note": "with Karl Husein; arr. Charbel Aoun",
-      "url": "https://www.youtube.com/watch?v=My1mNx-LV4w",
-      "image": ""
+      "day": "2026-12-20",
+      "note": "Words: Dhiyab Al Mazrouei; music: Fayez Al Saeed",
+      "url": "https://music.apple.com/lb/album/raei-alawalah/6849864126?i=6849864127",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/e2/0b/aee20bc3-6b5c-411e-8d7f-7a67911879bb/1247262.jpg/100x100bb.jpg"
     },
     {
       "artist": "Bessan Ismail",
@@ -27,33 +27,6 @@
       "note": "Words: Fouad Jned, Amer Lawand; music: Fouad Jned",
       "url": "https://music.apple.com/lb/album/sadouni-%D8%B5%D8%A7%D8%AF%D9%88%D9%86%D9%8A/6848750889?i=6848750896",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/34/68/2b34689b-6d6f-4030-285d-28c2b4427a20/5283024064790_Cover.jpg/100x100bb.jpg"
-    },
-    {
-      "artist": "Bilel Tacchini",
-      "title": "Rani Kima Rani",
-      "type": "Single",
-      "day": "2026-12-18",
-      "note": "",
-      "url": "https://open.spotify.com/album/5ZmLU3DfBnTdTFfgTCaYxb",
-      "image": "https://i.scdn.co/image/ab67616d0000b273007982e0ffc1eea9f9362e4f"
-    },
-    {
-      "artist": "Chaama",
-      "title": "Jit N3oum",
-      "type": "Single",
-      "day": "2026-12-18",
-      "note": "with Fourat",
-      "url": "https://open.spotify.com/album/0fc5moiic4bU4hsHYGnMo7",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735b2989ed56b78e63ba93078c"
-    },
-    {
-      "artist": "Joseph Attieh",
-      "title": "Hdiyet Hobbak (Christmas Version)",
-      "type": "Single",
-      "day": "2026-12-18",
-      "note": "New Christmas version; arr. Jamil Toufic",
-      "url": "https://www.youtube.com/watch?v=tzPP_6J20gk",
-      "image": "https://linkstorage.linkfire.com/medialinks/images/97e8c083-3814-4405-80ac-405cd828f15d/artwork-440x440.jpg"
     }
   ],
   "upcoming": []
