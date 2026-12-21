@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-21T21:50:50Z",
+  "date": "12-21",
+  "items": [
+    {
+      "year": 1991,
+      "title": "Soviet republics sign Alma-Ata Protocol",
+      "category": "World",
+      "details": "Leaders of eleven Soviet republics signed the Alma-Ata Protocol in Kazakhstan, bringing their newly independent states into the Commonwealth of Independent States. Days later the Soviet Union was formally dissolved, ending the Cold War. The settlement redrew Eurasia's map, made Russia the USSR's successor state, and still shapes Europe's security and borders today.",
+      "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+    },
+    {
+      "year": 1968,
+      "title": "Apollo 8 launches toward the Moon",
+      "category": "Science",
+      "details": "Apollo 8 lifted off from Florida carrying Frank Borman, Jim Lovell and William Anders, the first crew to leave Earth orbit for another world. They circled the Moon ten times, photographed Earthrise, and broadcast to Earth on Christmas Eve. The flight proved a lunar landing was within reach, clearing the way for Apollo 11 seven months later.",
+      "url": "https://en.wikipedia.org/wiki/Apollo_8"
+    },
+    {
+      "year": 1958,
+      "title": "De Gaulle elected president of France",
+      "category": "France",
+      "details": "Charles de Gaulle was elected president by an electoral college, becoming the first head of state of France's Fifth Republic, whose constitution voters had approved that autumn. He took office the following January. The strong presidency created then still defines French politics, from cohabitation to the president's central role in foreign and defence policy.",
+      "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+    },
+    {
+      "year": 1995,
+      "title": "Israeli troops withdraw from Bethlehem",
+      "category": "Lebanon",
+      "details": "Israeli troops withdrew from Bethlehem under the Oslo II interim agreement, and Palestinian administration took control of the city days later, just before Christmas. It was a landmark step in the Israeli-Palestinian peace process, extending Palestinian self-rule in the West Bank. Bethlehem remains an Area A city, though the wider conflict endures.",
+      "url": "https://en.wikipedia.org/wiki/Bethlehem"
+    },
+    {
+      "year": 1937,
+      "title": "Snow White premieres in Los Angeles",
+      "category": "Culture",
+      "details": "Walt Disney's Snow White and the Seven Dwarfs premiered at Los Angeles' Carthay Circle Theatre, becoming the first full-length cel-animated feature film. Doubters had called it Disney's Folly, yet it became a major hit and the highest-grossing animated film for decades. It launched the golden age of animation and built the template for Disney's empire.",
+      "url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)"
+    }
+  ]
+}
