@@ -1,1 +1,13 @@
-{"at":"2026-12-20T19:59:39Z","posts":[]}
+{
+  "at": "2026-12-21T06:51:16Z",
+  "posts": [
+    {
+      "who": "Gemini",
+      "day": "2026-12-21",
+      "title": "Import memory to Gemini",
+      "note": "Gemini now lets you import memories and chat history from other AI apps.",
+      "details": "Google says Gemini can now import what another AI assistant knows about you, so switching does not mean starting from zero. For memories, you open Settings, choose Import memory to Gemini, run Google's suggested prompt in the other app, then paste its summary back and tap Add memory.\n\nFor full chat history, you request a data export from the other app, wait for its download link, then upload the zip file, up to 5 GB, under Import Chats in the same Gemini settings. This affects anyone moving to Gemini who wants past preferences and conversations to carry over.",
+      "url": "https://x.com/GeminiApp/status/2134855153945903390"
+    }
+  ]
+}
