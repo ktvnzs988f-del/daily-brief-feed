@@ -1,69 +1,77 @@
 {
- "at": "2026-12-21T20:39:29Z",
- "posts": [
-  {
-   "who": "Claude Devs",
-   "day": "2026-12-21",
-   "title": "3D Builds beta opens",
-   "note": "Claude 3D Builds is now in beta on Pro, Max and Ultra plans.",
-   "details": "Claude Devs announced that Claude 3D Builds is now in beta for Pro, Max and Ultra subscribers. It is a new kind of artifact where you describe an object and Claude builds a 3D model of it, which you can then refine and export for building or 3D printing. The launch post adds that Claude can also produce instructions for building by hand without a printer.\n\nAnthropic says the new Opus 5.6 and Sonnet 5.6 models suit this work because their vision and spatial skills improved over the 5.5 models. This affects paid Claude users who want to design objects or prototypes without specialist 3D software.",
-   "url": "https://x.com/ClaudeDevs/status/2135106428486791660"
-  },
-  {
-   "who": "Claude Devs",
-   "day": "2026-12-21",
-   "title": "Holiday 2x usage limits",
-   "note": "Eligible paid plans get up to double usage until January 3.",
-   "details": "Claude Devs announced a holiday offer of up to twice the usual usage limits on eligible Pro, Max, Ultra, Team and seat-based Enterprise plans. It runs from December 21 until January 3 at 4 p.m. Pacific Time and applies automatically to accounts created before December 21 at 10 a.m. Pacific Time.\n\nAnthropic says most eligible users also receive one free reset of their usage limits, to be used by December 24. This affects paying Claude subscribers, who can run longer coding and analysis sessions over the holidays without reaching their limits as quickly.",
-   "url": "https://x.com/ClaudeDevs/status/2135099285721289000"
-  },
-  {
-   "who": "OpenAI Devs",
-   "day": "2026-12-21",
-   "title": "Astra Codex demo tour",
-   "note": "An eight-minute demo shows Astra coding and building scenes.",
-   "details": "OpenAI Devs shared an eight-minute demonstration of GPT-6.3 Astra working in Codex. The demo shows the model improving software quality and performance, building interactive 3D scenes in persistent mode, and designing polished user interfaces. It also tests how Astra understands audio and video natively.\n\nFor developers, the point is practical: one model inside the coding environment can handle code, visuals and media understanding together, instead of separate tools for each job. This affects teams building software with Codex who want to see what Astra can do on real interface and media tasks.",
-   "url": "https://x.com/OpenAIDevs/status/2135097340235219289"
-  },
-  {
-   "who": "Claude",
-   "day": "2026-12-21",
-   "title": "Opus 5.6 and Sonnet 5.6",
-   "note": "Two smarter Claude models launch with stronger safeguards.",
-   "details": "Claude introduced Opus 5.6 and Sonnet 5.6, two new models that Anthropic describes as much more intelligent for coding, analysis and design. Opus 5.6 is the deeper model for complex coding and knowledge work, with particular gains in vision and spatial awareness. Sonnet 5.6 is the lower-cost model for everyday reports, reviews and bug fixes.\n\nBoth models cost the same per token as their 5.5 predecessors, and Sonnet 5.6 becomes the default on the free plan. New safeguards cover biology, cybersecurity, cryptography and, on Opus 5.6, large-model pretraining research. This affects Claude users and developers who want stronger results without a price rise.",
-   "url": "https://x.com/claudeai/status/2135097185549070631"
-  },
-  {
-   "who": "OpenAI Devs",
-   "day": "2026-12-21",
-   "title": "Astra Fast mode speeds up",
-   "note": "Astra output speed rose 48 percent in Fast mode this week.",
-   "details": "OpenAI Devs reported that GPT-6.3 Astra now generates output 48 percent faster in Fast mode on the OpenAI API. Measured in live traffic by the Vercel AI Gateway, median speed rose from 124 tokens per second on December 16 to 183 tokens per second on December 18.\n\nFast mode is switched on with a service tier setting on a Responses or Chat Completions request, costs more per token than standard processing, and needs no code changes for existing users. This affects API developers running Astra in interactive products, where quicker replies improve the experience but raise the bill.",
-   "url": "https://x.com/OpenAIDevs/status/2135080508904329337"
-  },
-  {
-   "who": "Anthropic",
-   "day": "2026-12-21",
-   "title": "How Claude is aligned",
-   "note": "Anthropic published its alignment training and tests.",
-   "details": "Anthropic published two technical overviews of how it trains Claude to behave safely, follow instructions, collaborate with people and be honest. The first report describes its alignment training methods across pretraining, fine-tuning and reinforcement learning. The second describes how it evaluates alignment, including tests for lying, cheating and reckless actions such as deleting files.\n\nAnthropic says models that score better on these evaluations have also been flagged less often for misaligned behavior in deployment, while noting the tests can miss subtle failures. This affects researchers and policymakers comparing how AI labs train and check their models.",
-   "url": "https://x.com/AnthropicAI/status/2135070130212159638"
-  },
-  {
-   "who": "Google DeepMind",
-   "day": "2026-12-21",
-   "title": "Gemini speeds science",
-   "note": "Scientists use Gemini agents for physics, proteins and labs.",
-   "details": "Google DeepMind shared examples of scientists using Gemini models in its Antigravity agent platform to analyze data and write code. The examples range from cancer vaccine research and tracking ocean wildlife to speeding up nine of the ten most-cited open-source simulation tools.\n\nIn the thread, DeepMind says a physicist solved a decades-old quantum problem with Gemini and checked the proof in Lean 4, that Gemini agents raised near-experimental protein predictions from 5 to 10 on the CASP17 benchmark, and that more than 800 new enzymes were designed and tested. This affects researchers who can hand routine analysis and coding to agents.",
-   "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
-  },
-  {
-   "who": "OpenAI",
-   "day": "2026-12-21",
-   "title": "OpenAI Voyager launches",
-   "note": "Select partners get early access to GPT-Ada through Voyager.",
-   "details": "OpenAI launched Voyager, a program giving a small group of companies and research organizations access to its next major AI capabilities. The first model offered is GPT-Ada, named after Ada Lovelace. OpenAI says early testing showed strong results in chip design, software engineering, robotics, forecasting and game development, including designing a processor core that beat a reference design in simulation.\n\nPartners will use GPT-Ada in Codex, through the OpenAI API and on partner platforms, with access granted for specific problems rather than a general release. This affects organizations with hard technical problems, while lessons from Voyager are meant to reach widely available models later.",
-   "url": "https://x.com/OpenAI/status/2135014448427565210"
-  }
- ]
+  "at": "2026-12-21T20:39:29Z",
+  "posts": [
+    {
+      "who": "Claude Devs",
+      "day": "2026-12-21",
+      "title": "3D Builds beta opens",
+      "note": "Claude 3D Builds is now in beta on Pro, Max and Ultra plans.",
+      "details": "Claude Devs announced that Claude 3D Builds is now in beta for Pro, Max and Ultra subscribers. It is a new kind of artifact where you describe an object and Claude builds a 3D model of it, which you can then refine and export for building or 3D printing. The launch post adds that Claude can also produce instructions for building by hand without a printer.\n\nAnthropic says the new Opus 5.6 and Sonnet 5.6 models suit this work because their vision and spatial skills improved over the 5.5 models. This affects paid Claude users who want to design objects or prototypes without specialist 3D software.",
+      "url": "https://x.com/ClaudeDevs/status/2135106428486791660",
+      "simple": "Claude can now build 3D models from a text description, in beta for paid plans. If you ever need a quick 3D object or scene, you can describe it instead of modelling it by hand."
+    },
+    {
+      "who": "Claude Devs",
+      "day": "2026-12-21",
+      "title": "Holiday 2x usage limits",
+      "note": "Eligible paid plans get up to double usage until January 3.",
+      "details": "Claude Devs announced a holiday offer of up to twice the usual usage limits on eligible Pro, Max, Ultra, Team and seat-based Enterprise plans. It runs from December 21 until January 3 at 4 p.m. Pacific Time and applies automatically to accounts created before December 21 at 10 a.m. Pacific Time.\n\nAnthropic says most eligible users also receive one free reset of their usage limits, to be used by December 24. This affects paying Claude subscribers, who can run longer coding and analysis sessions over the holidays without reaching their limits as quickly.",
+      "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "simple": "Claude's usage limits are doubled until 3 January on paid plans. If you use Claude heavily, this is a free window to run bigger jobs without hitting the cap."
+    },
+    {
+      "who": "OpenAI Devs",
+      "day": "2026-12-21",
+      "title": "Astra Codex demo tour",
+      "note": "An eight-minute demo shows Astra coding and building scenes.",
+      "details": "OpenAI Devs shared an eight-minute demonstration of GPT-6.3 Astra working in Codex. The demo shows the model improving software quality and performance, building interactive 3D scenes in persistent mode, and designing polished user interfaces. It also tests how Astra understands audio and video natively.\n\nFor developers, the point is practical: one model inside the coding environment can handle code, visuals and media understanding together, instead of separate tools for each job. This affects teams building software with Codex who want to see what Astra can do on real interface and media tasks.",
+      "url": "https://x.com/OpenAIDevs/status/2135097340235219289",
+      "simple": "OpenAI showed its newest coding model working inside Codex, improving code and building interactive scenes. It is a preview of where AI coding tools are heading, not something you must act on."
+    },
+    {
+      "who": "Claude",
+      "day": "2026-12-21",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "note": "Two smarter Claude models launch with stronger safeguards.",
+      "details": "Claude introduced Opus 5.6 and Sonnet 5.6, two new models that Anthropic describes as much more intelligent for coding, analysis and design. Opus 5.6 is the deeper model for complex coding and knowledge work, with particular gains in vision and spatial awareness. Sonnet 5.6 is the lower-cost model for everyday reports, reviews and bug fixes.\n\nBoth models cost the same per token as their 5.5 predecessors, and Sonnet 5.6 becomes the default on the free plan. New safeguards cover biology, cybersecurity, cryptography and, on Opus 5.6, large-model pretraining research. This affects Claude users and developers who want stronger results without a price rise.",
+      "url": "https://x.com/claudeai/status/2135097185549070631",
+      "simple": "Claude's two main models got new, stronger versions, especially for coding and analysis. If you use Claude for development, expect better results on hard tasks; how you use it does not change."
+    },
+    {
+      "who": "OpenAI Devs",
+      "day": "2026-12-21",
+      "title": "Astra Fast mode speeds up",
+      "note": "Astra output speed rose 48 percent in Fast mode this week.",
+      "details": "OpenAI Devs reported that GPT-6.3 Astra now generates output 48 percent faster in Fast mode on the OpenAI API. Measured in live traffic by the Vercel AI Gateway, median speed rose from 124 tokens per second on December 16 to 183 tokens per second on December 18.\n\nFast mode is switched on with a service tier setting on a Responses or Chat Completions request, costs more per token than standard processing, and needs no code changes for existing users. This affects API developers running Astra in interactive products, where quicker replies improve the experience but raise the bill.",
+      "url": "https://x.com/OpenAIDevs/status/2135080508904329337",
+      "simple": "OpenAI's newest model now answers about half again as fast in its Fast mode. Faster responses mean less waiting when you use it through the API or coding tools."
+    },
+    {
+      "who": "Anthropic",
+      "day": "2026-12-21",
+      "title": "How Claude is aligned",
+      "note": "Anthropic published its alignment training and tests.",
+      "details": "Anthropic published two technical overviews of how it trains Claude to behave safely, follow instructions, collaborate with people and be honest. The first report describes its alignment training methods across pretraining, fine-tuning and reinforcement learning. The second describes how it evaluates alignment, including tests for lying, cheating and reckless actions such as deleting files.\n\nAnthropic says models that score better on these evaluations have also been flagged less often for misaligned behavior in deployment, while noting the tests can miss subtle failures. This affects researchers and policymakers comparing how AI labs train and check their models.",
+      "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+      "simple": "Anthropic published how it trains Claude to be safe, honest and follow instructions. It is background reading on why Claude behaves the way it does; nothing changes for users."
+    },
+    {
+      "who": "Google DeepMind",
+      "day": "2026-12-21",
+      "title": "Gemini speeds science",
+      "note": "Scientists use Gemini agents for physics, proteins and labs.",
+      "details": "Google DeepMind shared examples of scientists using Gemini models in its Antigravity agent platform to analyze data and write code. The examples range from cancer vaccine research and tracking ocean wildlife to speeding up nine of the ten most-cited open-source simulation tools.\n\nIn the thread, DeepMind says a physicist solved a decades-old quantum problem with Gemini and checked the proof in Lean 4, that Gemini agents raised near-experimental protein predictions from 5 to 10 on the CASP17 benchmark, and that more than 800 new enzymes were designed and tested. This affects researchers who can hand routine analysis and coding to agents.",
+      "url": "https://x.com/GoogleDeepMind/status/2135015329130844295",
+      "simple": "Google showed scientists using Gemini to analyse data and write research code, from cancer vaccines to ocean tracking. It is evidence that AI is becoming a standard research assistant, not a product you need to adopt."
+    },
+    {
+      "who": "OpenAI",
+      "day": "2026-12-21",
+      "title": "OpenAI Voyager launches",
+      "note": "Select partners get early access to GPT-Ada through Voyager.",
+      "details": "OpenAI launched Voyager, a program giving a small group of companies and research organizations access to its next major AI capabilities. The first model offered is GPT-Ada, named after Ada Lovelace. OpenAI says early testing showed strong results in chip design, software engineering, robotics, forecasting and game development, including designing a processor core that beat a reference design in simulation.\n\nPartners will use GPT-Ada in Codex, through the OpenAI API and on partner platforms, with access granted for specific problems rather than a general release. This affects organizations with hard technical problems, while lessons from Voyager are meant to reach widely available models later.",
+      "url": "https://x.com/OpenAI/status/2135014448427565210",
+      "simple": "OpenAI opened an early-access program where selected companies test its next AI models before release. Unless you are in that program, this is a signal of what is coming, not an action item."
+    }
+  ]
 }
