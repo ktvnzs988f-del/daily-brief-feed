@@ -105,10 +105,10 @@ Format: {"at": ISO8601 UTC, "items": [ ... ]}. Each item: "title", "source" (e.g
 Rules:
 - Daily file, new-only: include only items not included in any previous insights.json (track seen URLs in the run cache). First run may look back 72 hours (reaction) / 7 days (opinion).
 - Cap 12 items (aim 8-12): reaction at most 5, opinion at most 4, build at most 4. Fewer is fine on quiet days; never pad.
-- Reaction sources: Hacker News stories about AI/LLMs/agents/MCP with at least 100 points (80+ allowed only if fewer than 3 reaction items qualify), published in the last 48 hours. Prefer stories with substantive discussion (comments count in signal).
+- Reaction sources: Hacker News stories about AI/LLMs/agents/MCP with at least 100 points (80+ allowed only if fewer than 3 reaction items qualify), published in the last 48 hours. Prefer stories with substantive discussion (comments count in signal). Plus TestingCatalog (@testingcatalog on X, added 21 Dec 2026): at most 3 items per day inside the reaction cap, source "TestingCatalog", original posts from the last 48 hours only; its daily roundup post is not itself an item (a notable bullet may become one only when no individual post and no ai.json item covers it); leaks/rumors only when notable, with the summary starting "Unconfirmed:".
 - Opinion sources (new posts only, AI-relevant): Simon Willison (simonwillison.net), Latent Space, Interconnects, One Useful Thing, Import AI, AI Snake Oil. At most 1 item per source per day.
 - Build sources: GitHub repositories on MCP/agent topics created in the last 14 days with at least 200 stars (top by stars, at most 3); Hugging Face daily papers (top by upvotes, AI-relevant only, at most 2).
-- Dedupe against ai.json: if an item is only the official announcement already covered there, skip it; a community reaction to that announcement is welcome.
+- Dedupe against ai.json: if an item only reports an announcement already covered there (matched by topic — same company + product/feature — not just by link), skip it; a genuine community reaction or new analysis of that announcement is welcome. One item per story inside insights.json: when two sources cover the same story, keep one and drop the other. Seen URLs (including TestingCatalog status URLs) are never repeated.
 - Summaries must be grounded in the actual article/repo/paper (open it when the title/metadata is not enough to say why it matters). Never invent claims, points, or stars.
 - File must stay under 16,000 bytes; valid JSON or do not push.
 
