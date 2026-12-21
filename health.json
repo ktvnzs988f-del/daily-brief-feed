@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T22:54:49Z",
+  "at": "2026-12-21T23:05:21Z",
   "window_days": 7,
   "usage": {
     "plan": "free",
@@ -10,13 +10,13 @@
     "additional_remaining": "2.9B tokens",
     "additional_remaining_tokens": 2900000000,
     "capacity_source": "additional tokens",
-    "additional_cover_weeks": 8.0
+    "additional_cover_weeks": 7.9
   },
   "totals": {
-    "tasks": 18,
-    "runs_7d": 94,
-    "recorded_tokens_7d": 361971173,
-    "green": 18,
+    "tasks": 19,
+    "runs_7d": 96,
+    "recorded_tokens_7d": 365491640,
+    "green": 19,
     "red": 0,
     "disabled": 13
   },
@@ -157,6 +157,21 @@
       "health": "green"
     },
     {
+      "id": "muse-health-weekly",
+      "title": "Muse health dashboard (weekly)",
+      "system": "Health",
+      "schedule": "Mon 08:30",
+      "covers": "Task health, token usage and remaining Muse capacity",
+      "runs_7d": 8,
+      "succeeded_7d": 8,
+      "failed_7d": 0,
+      "recorded_tokens_7d": 17076445,
+      "last_run": "2026-12-22T00:01:40+01:00",
+      "last_status": "succeeded",
+      "next_run": "2026-12-28T08:30:00+01:00",
+      "health": "green"
+    },
+    {
       "id": "daily-brief-music-0749",
       "title": "Daily Brief: Music charts",
       "system": "Daily Brief",
@@ -169,21 +184,6 @@
       "last_run": "2026-12-21T07:49:00+01:00",
       "last_status": "succeeded",
       "next_run": "2026-12-22T07:49:00+01:00",
-      "health": "green"
-    },
-    {
-      "id": "muse-health-weekly",
-      "title": "Muse health dashboard (weekly)",
-      "system": "Health",
-      "schedule": "Mon 08:30",
-      "covers": "Task health, token usage and remaining Muse capacity",
-      "runs_7d": 7,
-      "succeeded_7d": 7,
-      "failed_7d": 0,
-      "recorded_tokens_7d": 14374750,
-      "last_run": "2026-12-21T23:52:36+01:00",
-      "last_status": "succeeded",
-      "next_run": "2026-12-28T08:30:00+01:00",
       "health": "green"
     },
     {
@@ -236,7 +236,7 @@
       "title": "Daily Brief: PlayStation announcement check",
       "system": "Daily Brief",
       "schedule": "Wed 19:05",
-      "covers": "Plus monthly and Extra announcements, France top 10, upcoming",
+      "covers": "Plus monthly and Extra announcements caught the same evening",
       "runs_7d": 2,
       "succeeded_7d": 2,
       "failed_7d": 0,
@@ -281,7 +281,7 @@
       "title": "Daily Brief: Daily idea",
       "system": "Daily Brief",
       "schedule": "Daily 07:00",
-      "covers": "Daily philosophy idea, reflective practice and recommended book",
+      "covers": "One philosophy idea explained, a small practice and a book",
       "runs_7d": 1,
       "succeeded_7d": 1,
       "failed_7d": 0,
@@ -289,6 +289,21 @@
       "last_run": "2026-12-21T23:50:38+01:00",
       "last_status": "succeeded",
       "next_run": "2026-12-22T07:00:00+01:00",
+      "health": "green"
+    },
+    {
+      "id": "daily-brief-idea-bank-monthly",
+      "title": "Daily Brief: Idea bank top-up",
+      "system": "Daily Brief",
+      "schedule": "Monthly 1st 08:00",
+      "covers": "New philosophy ideas and books added to the daily idea bank",
+      "runs_7d": 1,
+      "succeeded_7d": 1,
+      "failed_7d": 0,
+      "recorded_tokens_7d": 818772,
+      "last_run": "2026-12-21T23:57:07+01:00",
+      "last_status": "succeeded",
+      "next_run": "2027-01-01T08:00:00+01:00",
       "health": "green"
     }
   ]
