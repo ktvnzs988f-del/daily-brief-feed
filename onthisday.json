@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-21T22:05:02Z",
-  "date": "12-21",
+  "at": "2026-12-22T05:58:02Z",
+  "date": "12-22",
   "items": [
     {
-      "year": 1991,
-      "title": "Soviet republics sign Alma-Ata Protocol",
+      "year": 1978,
+      "title": "China begins reform and opening up",
       "category": "World",
-      "details": "Leaders of eleven Soviet republics signed the Alma-Ata Protocol in Kazakhstan, bringing their newly independent states into the Commonwealth of Independent States. Days later the Soviet Union was formally dissolved, ending the Cold War. The settlement redrew Eurasia's map, made Russia the USSR's successor state, and still shapes Europe's security and borders today.",
-      "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+      "details": "The Communist Party's Third Plenum ended in Beijing, repudiating Cultural Revolution policies and backing Deng Xiaoping's economic reforms. The decision opened China to markets, foreign investment and private enterprise after decades of central planning. It set in motion growth that transformed China into an economic superpower and reshaped global trade, manufacturing and geopolitics.",
+      "url": "https://en.wikipedia.org/wiki/Third_plenary_session_of_the_11th_Central_Committee_of_the_Chinese_Communist_Party"
     },
     {
-      "year": 1968,
-      "title": "Apollo 8 launches toward the Moon",
-      "category": "Science",
-      "details": "Apollo 8 lifted off from Florida carrying Frank Borman, Jim Lovell and William Anders, the first crew to leave Earth orbit for another world. They circled the Moon ten times, photographed Earthrise, and broadcast to Earth on Christmas Eve. The flight proved a lunar landing was within reach, clearing the way for Apollo 11 seven months later.",
-      "url": "https://en.wikipedia.org/wiki/Apollo_8"
-    },
-    {
-      "year": 1958,
-      "title": "De Gaulle elected president of France",
+      "year": 1894,
+      "title": "Alfred Dreyfus wrongly convicted of treason",
       "category": "France",
-      "details": "Charles de Gaulle was elected president by an electoral college, becoming the first head of state of France's Fifth Republic, whose constitution voters had approved that autumn. He took office the following January. The strong presidency created then still defines French politics, from cohabitation to the president's central role in foreign and defence policy.",
-      "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+      "details": "A French military court unanimously convicted Captain Alfred Dreyfus, a Jewish artillery officer, of passing secrets to Germany, on flawed evidence. Sent to Devil's Island, he became the centre of a scandal that divided France over antisemitism, justice and the army's honour, until his full rehabilitation in 1906. The affair still warns against prejudice in institutions.",
+      "url": "https://en.wikipedia.org/wiki/Dreyfus_affair"
     },
     {
-      "year": 1995,
-      "title": "Israeli troops withdraw from Bethlehem",
+      "year": 1989,
+      "title": "Brandenburg Gate reopens in Berlin",
       "category": "World",
-      "details": "Israeli troops withdrew from Bethlehem under the Oslo II interim agreement, and Palestinian administration took control of the city days later, just before Christmas. It was a landmark step in the Israeli-Palestinian peace process, extending Palestinian self-rule in the West Bank. Bethlehem remains an Area A city, though the wider conflict endures.",
-      "url": "https://en.wikipedia.org/wiki/Bethlehem"
+      "details": "The Brandenburg Gate border crossing reopened, with West German Chancellor Helmut Kohl walking through to meet East German Prime Minister Hans Modrow. Closed by the Berlin Wall for nearly three decades, the gate became a symbol of a divided city reuniting. Less than a year later, Germany was formally reunified, ending the Cold War division of Europe.",
+      "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
     },
     {
-      "year": 1937,
-      "title": "Snow White premieres in Los Angeles",
+      "year": 1971,
+      "title": "Doctors Without Borders founded in Paris",
+      "category": "France",
+      "details": "French doctors and journalists merged two relief groups in Paris to create Médecins Sans Frontières, known in English as Doctors Without Borders. Built to deliver emergency medical care regardless of borders or politics, it grew into a global humanitarian organisation active in conflict zones and epidemics, receiving the Nobel Peace Prize in 1999.",
+      "url": "https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res"
+    },
+    {
+      "year": 1808,
+      "title": "Beethoven's Fifth Symphony premieres",
       "category": "Culture",
-      "details": "Walt Disney's Snow White and the Seven Dwarfs premiered at Los Angeles' Carthay Circle Theatre, becoming the first full-length cel-animated feature film. Doubters had called it Disney's Folly, yet it became a major hit and the highest-grossing animated film for decades. It launched the golden age of animation and built the template for Disney's empire.",
-      "url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)"
+      "details": "Beethoven conducted the premiere of his Fifth Symphony at Vienna's Theater an der Wien, in a marathon concert of his new works that also introduced the Sixth Symphony. Its famous four-note opening became one of the most recognisable motifs in classical music. The symphony remains a cornerstone of concert halls and a symbol of struggle turning to triumph.",
+      "url": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)"
     }
   ]
 }
