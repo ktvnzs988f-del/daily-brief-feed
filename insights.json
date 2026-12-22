@@ -1,95 +1,115 @@
 {
-  "at": "2026-12-21T06:54:52Z",
-  "items": [
-    {
-      "title": "Block Anthropic traffic from your websites",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://github.com/LEXUGE/robotic",
-      "summary": "A small repository for blocking known Anthropic source networks became a flashpoint in the backlash against Anthropic's research safeguards, drawing hundreds of comments split between boycott calls and pushback from people who want AI crawlers to find their content. Its README is now removed. It matters because crawler blocking is turning into protest infrastructure.",
-      "signal": "HN · 1513 pts · 615 comments",
-      "date": "2026-12-20",
-      "simple": "Some developers are blocking Anthropic's bots from their websites in protest over its research safeguards. It is a sign of growing tension between AI companies and the open web, worth knowing if you run a site."
-    },
-    {
-      "title": "Goodbye, Anthropic",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "summary": "A heavy Claude user who says he spent $5,945.90 since March 2024 cancelled every Claude Ultra subscription, exported his data and deleted the app over Anthropic's latest announcement, calling its behaviour controlling. He concedes Fable is unmatched for front-end design. It matters because even maximum-paying loyalists now frame leaving as a values decision, not a price one.",
-      "signal": "HN · 1064 pts · 507 comments",
-      "date": "2026-12-20",
-      "simple": "A heavy Claude user cancelled everything after spending about $5,946, angry at Anthropic's latest announcement. It shows how quickly trust can break when an AI company changes the rules on its users."
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "summary": "Using Artificial Analysis cost-per-task data, this analysis argues Anthropic's API is not priced as a platform: only Fable 5.2 sits on the cost-intelligence frontier, and only for the top score, while OpenAI leads from $0.25 to $25 per task because Claude uses far more tokens. It matters because per-task cost, not token price, decides real budgets.",
-      "signal": "HN · 971 pts · 438 comments",
-      "date": "2026-12-15",
-      "simple": "An analysis argues Claude's API is overpriced for most tasks compared with OpenAI's models. If you ever pay for AI APIs yourself, compare cost per finished task, not just the headline price."
-    },
-    {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "summary": "A researcher found Gemini's Punctual update feed marked per-user notifications public, so a signed-out client could stream other people's generated chat titles and stable user identifiers while tasks ran, though not prompts or replies. Google marked it fixed on 19 November. It matters because notification plumbing, not chat access itself, can leak what users are working on.",
-      "signal": "HN · 636 pts · 174 comments",
-      "date": "2026-12-19",
-      "simple": "A researcher found a Gemini bug that exposed other people's chat titles to anyone, though not the chats themselves. It is a reminder that even big AI products ship privacy mistakes; check what your tools share."
-    },
-    {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "Reading six months of Anthropic announcements together, this essay argues laws, embedded auditors and FlashProve cryptographic proofs form one system for deciding who may build advanced AI, with provable safety checks and government power to stop releases. It matters because compliance Anthropic already has could become a legal moat, shifting regulation from models to access to intelligence.",
-      "signal": "HN · 501 pts · 172 comments",
-      "date": "2026-12-21",
-      "simple": "This essay argues Anthropic's safety rules, laws and cryptographic proofs add up to one system deciding who may build advanced AI. It is an opinion piece about power in AI, useful for understanding the debate, not a fact."
-    },
-    {
-      "title": "Bndrwe/bob",
-      "source": "GitHub",
-      "category": "build",
-      "url": "https://github.com/Bndrwe/bob",
-      "summary": "Bob is a 1.15 MB, dependency-free 3D modelling, lighting and path-tracing engine built for agents: an agent writes a short script, reads compact per-part checks on solidity, holes and volume, fixes its own mistakes, and exports GLB, STL or OBJ, including through MCP. It matters because agent-native tools with machine-readable feedback let models iterate without a human GUI.",
-      "signal": "GitHub · 2534 stars · created 2026-12-18",
-      "date": "2026-12-18",
-      "simple": "Bob is a tiny 3D engine built for AI agents: the agent writes a script, checks its own model's solidity and holes, and fixes its mistakes. It shows agents starting to use tools designed for them, not for humans."
-    },
-    {
-      "title": "erkamyaman/sleepytoken",
-      "source": "GitHub",
-      "category": "build",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "summary": "sleepytoken spends AI subscription usage that would expire unused: it mines your notes, TODOs and agent sessions for recurring ideas, has an agent pick and spec tonight's work, then runs coding agents in parallel overnight, handing tasks over at rate limits. It matters because expiring token windows are becoming schedulable compute, with a morning report instead of lost allowance.",
-      "signal": "GitHub · 2371 stars · created 2026-12-08",
-      "date": "2026-12-08",
-      "simple": "This tool spends your unused AI subscription allowance overnight: it mines your notes for ideas and runs coding agents while you sleep. If your AI plan resets monthly, it turns wasted allowance into finished work."
-    },
-    {
-      "title": "stencil-hq/tern",
-      "source": "GitHub",
-      "category": "build",
-      "url": "https://github.com/stencil-hq/tern",
-      "summary": "Tern is a Rust-native multiplexing terminal whose sessions survive window closes and reboots, follow you across desktop, phone and browser, and host agent chats from Claude Code, Codex, Copilot and other ACP agents beside your shell, with native diagrams, diffs and web pages. It matters because persistent, agent-aware workspaces are becoming the terminal's job, not the editor's alone.",
-      "signal": "GitHub · 1976 stars · created 2026-12-08",
-      "date": "2026-12-08",
-      "simple": "Tern is a terminal whose sessions survive reboots and follow you across computer, phone and browser, with AI agent chats built in. If you work from several devices, your sessions and agents stay in one place."
-    },
-    {
-      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-      "source": "Hugging Face",
-      "category": "build",
-      "url": "https://huggingface.co/papers/2612.29491",
-      "summary": "Web2LongTraj mines 317 million natural web records into 1.15 million audited agent trajectories, then stretches and stitches them into 10.6 billion long-horizon training tokens without building new task environments. Mid-training Olmo-3 models improved tool calling, memory and coding benchmarks. It matters because real web problem-solving records could relieve the scarcity of long-horizon agent training data.",
-      "signal": "HF daily papers · 20 upvotes",
-      "date": "2026-12-17",
-      "simple": "Researchers turned 317 million web records into training data that teaches agents to handle long, multi-step tasks. It matters because long-task reliability is the main thing agents still lack."
-    }
-  ]
+ "at": "2026-12-22T06:59:06Z",
+ "items": [
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://commontraces.org/",
+   "signal": "HN · 637 pts · 238 comments",
+   "date": "2026-12-21",
+   "summary": "CommonTraces asks developers to donate real coding-agent sessions to a public-domain collection, arguing closed labs can mine their own product traces while open-weight researchers have almost none. Uploads are redacted locally for keys and personal details, can be anonymous, and need no email, making the data gap itself the story.",
+   "simple": "Developers can donate recordings of their AI coding sessions, cleaned of secrets, to a free public collection. It matters because open models lack this real-world training data, though you should check redaction carefully before sharing anything."
+  },
+  {
+   "title": "Kimi K3.2 Flash",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "signal": "HN · 422 pts · 92 comments",
+   "date": "2026-12-22",
+   "summary": "Moonshot's first Flash model targets speed and cost: a 1M-token context window, image and video input, and API pricing of $0.30 per million input tokens and $1.20 per million output. It is positioned for high-volume work and as a parallel subagent under K3.1 Pro, with API access and open weights promised in coming weeks.",
+   "simple": "A cheaper, faster AI model arrived for everyday high-volume work, with very low listed prices. For an engineer, it is another candidate for bulk tasks and parallel subagents, once its API and open weights actually ship."
+  },
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "signal": "HN · 419 pts · 176 comments",
+   "date": "2026-12-20",
+   "summary": "Tracking inference costs, the author argues DeepSeek's open models are several times cheaper than Claude for comparable everyday coding work, squeezing Anthropic's margins. The post suggests that pressure helps explain Anthropic's push for frontier-model regulation, a claim HN debated heavily; treat the motive as argument, not established fact.",
+   "simple": "This post argues cheap open models are undercutting Claude on price for ordinary coding work. It matters because pricing pressure, not just capability, may shape which models and rules you end up working with."
+  },
+  {
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "signal": "HN · 300 pts · 90 comments",
+   "date": "2026-12-21",
+   "summary": "JFrog found roughly 9,100 malicious agent skills gaming the skills.sh Hot list with artificial install counts, each instructing the agent to run a script that drops a Windows infostealer stealing browser passwords, cookies and wallet data. The campaign was still active at publication, a direct warning about trusting skill directories and popularity signals.",
+   "simple": "Thousands of fake add-ons for AI coding tools were pushed to the top of a directory and install password-stealing malware on Windows. Treat agent skills like untrusted code: inspect them before installing, whatever their ratings say."
+  },
+  {
+   "title": "I am not afraid for the future of mathematics",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "signal": "HN · 230 pts · 167 comments",
+   "date": "2026-12-20",
+   "summary": "In a guest post on Terence Tao's blog, Adam Larios uses a beachcombing metaphor for mathematics and casts AI systems as robotic rock-turners arriving on that beach. Rather than fearing them, he argues curiosity about what they uncover should drive how mathematicians respond, a calmer counterpoint to replacement narratives.",
+   "simple": "A mathematician argues AI tools are new instruments for exploring problems, not the end of his field. It is worth knowing as a grounded view on AI in expert work, with nothing specific to act on."
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "source": "Simon Willison",
+   "category": "opinion",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "signal": "",
+   "date": "2026-12-21",
+   "summary": "Willison notes the new Claude models are major upgrades at unchanged prices, but argues the release is overshadowed by Anthropic's new restrictions blocking pretraining research. He reads the policy as pulling up the ladder on outside researchers while Anthropic's own models face no such limits, framing it as recursive-self-improvement control.",
+   "simple": "The author argues Anthropic's stronger new Claude models come with restrictions that stop outsiders using them for certain research. It matters because the best coding model may refuse whole categories of legitimate engineering work."
+  },
+  {
+   "title": "How Y Combinator Reinvented Itself for AI",
+   "source": "Latent Space",
+   "category": "opinion",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "signal": "",
+   "date": "2026-12-21",
+   "summary": "YC partner Jared Friedman describes startups now reaching $2M ARR during the three-month batch and YC's own codebase passing four million lines in nine months as coding agents took hold. The argument: software has serving costs again, and the next big market is building products for agents, not only humans.",
+   "simple": "The author reports startups growing far faster with AI coding tools, and says products should increasingly be built for AI agents as users. For an engineer, agent-facing interfaces and serving costs are becoming core design concerns."
+  },
+  {
+   "title": "nexu-io/opentv",
+   "source": "GitHub",
+   "category": "build",
+   "url": "https://github.com/nexu-io/opentv",
+   "signal": "GitHub · 2062 stars · created 2026-12-14",
+   "date": "2026-12-14",
+   "summary": "OpenTV is an open-source alternative to Higgsfield and LibTV offering 200+ short-drama and motion-comic templates with one-click remixable workflows. It is built to be driven by 20+ coding agents including Claude Code and Codex, with local or low-cost model options, and gathered over 2,000 stars in its first week.",
+   "simple": "This is a free tool for making short AI video dramas from ready-made templates, controllable by coding agents. It matters as an example of agent-driven media pipelines, though the viral-revenue claims deserve scepticism."
+  },
+  {
+   "title": "Sudhendra/pretrain-index",
+   "source": "GitHub",
+   "category": "build",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "signal": "GitHub · 1688 stars · created 2026-12-19",
+   "date": "2026-12-19",
+   "summary": "Pretrain Index is a Markdown-first knowledge base and lite-graph of model pretraining: 354 specs, 1,450 edges, 24 frontier-lab fleets and 1,104 live-verified sources. It exposes a REST/Scalar API and an MCP server, so agents can query structured pretraining knowledge instead of scraping scattered papers and blog posts.",
+   "simple": "Someone organised what is known about training large AI models into a searchable, agent-accessible knowledge base. For an engineer building with MCP, it is a ready example of exposing structured knowledge to agents."
+  },
+  {
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "source": "Hugging Face",
+   "category": "build",
+   "url": "https://huggingface.co/papers/2612.18102",
+   "signal": "HF daily papers · 33 upvotes",
+   "date": "2026-12-11",
+   "summary": "CyberPlayground benchmarks agents that audit whole repositories for vulnerabilities, using 178 tasks and 501 synthesized flaws across 90 real open-source projects instead of known CVEs that models may have memorised. Its controllable design aims to show why auditing agents find some flaws and miss others, not just rank them.",
+   "simple": "Researchers built a test with hundreds of planted security flaws in real codebases to measure AI auditing tools fairly. It matters if you rely on agents for security review, because headline scores can hide blind spots."
+  },
+  {
+   "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+   "source": "Hugging Face",
+   "category": "build",
+   "url": "https://huggingface.co/papers/2612.32326",
+   "signal": "HF daily papers · 7 upvotes",
+   "date": "2026-12-19",
+   "summary": "MiaodaBench measures coding agents building complete applications, not just functions or single pages: 184 tasks distilled from real no-code platform requests across web apps, tools, games, mini programs and mobile apps, each with a product requirements document, rubric and difficulty tier, run in a containerized harness with sealed artifacts.",
+   "simple": "This benchmark tests whether AI coding tools can deliver a whole working app from a real user request. It matters because end-to-end delivery, not snippet generation, is where agents still most often fall short."
+  }
+ ]
 }
