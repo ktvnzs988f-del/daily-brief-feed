@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 
 # The longest time between two updates, in hours
 FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "paris-history.json": 26,
-         "playstation.json": 26, "tech.json": 26}
+         "playstation.json": 76, "tech.json": 26}  # PlayStation runs on Monday, Wednesday and Friday
 NEW = {"tech.json"}  # may still be missing, until its first run
 TECH = ["rumor", "launch", "platform", "company"]
 WINDOW = r"(?:(?:Early|Spring|Mid|Summer|Autumn|Late|Winter) )?20\d\d"
