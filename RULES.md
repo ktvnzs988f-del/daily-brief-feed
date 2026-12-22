@@ -23,11 +23,11 @@ Names and links in the report are copied from the data files. They are never ins
 - Days are `"YYYY-MM-DD"`, times are `"HH:MM"` in Paris. What is not known is `""`. Never guess.
 - Every `url` starts with `https://` and opens the page about that item, not a home page.
 - Every item has a `title`. No item is in a list twice.
-- Only what is public, and only what a trustworthy source confirms: no rumours, no leaks.
+- Only what is public, and only what a trustworthy source confirms: no rumours, no leaks. The one exception is a `rumor` in `tech.json`, by the rules of that file.
 - If a source cannot be reached, keep what the file had. Do not empty a list because of a failure.
 - If the push is refused because the branch moved, read it again and retry.
 
-## Details, for news.json and ai.json
+## Details, for news.json, ai.json and tech.json
 
 Every item of `items` and every post of `posts` also has `details`. It is required. The app shows it when the item is tapped.
 
@@ -36,6 +36,7 @@ Every item of `items` and every post of `posts` also has `details`. It is requir
 - Only confirmed facts. What is still unknown is said to be unknown.
 - News: what happened, the background, and why it matters.
 - AI: what was announced, what it means in simple terms, and who it affects.
+- Tech: what is new, what it changes for people who use it, and what is still open.
 - `title` and `note` stay as they are now.
 
 ## news.json
@@ -56,7 +57,7 @@ Never build or guess a post link: use only one you have actually seen.
 
 ## tech.json — Apple rumors and major tech (added 22 Dec 2026)
 
-Published nightly at 21:00 Europe/Paris. `posts`: at most 10, most important first, new only since the previous file's `at` (first run: last 24 hours); it may be empty. Each has `title`, `details` (60–120 words), `url`, `source`, `kind` (`rumor` | `launch` | `platform` | `company`), `simple` (exactly two plain sentences, 25–45 words, as in ai.json).
+Published nightly at 21:00 Europe/Paris. `posts`: at most 10, most important first, new only since the previous file's `at` (first run: last 24 hours); it may be empty. Each has `day` (the day the story was published, `YYYY-MM-DD` in Paris), `title` (at most 45 characters, with "Rumored: " counted), `note` (one plain sentence of at most 80 characters, the short line under the title on the card; not the title again), `details` (60–120 words), `url` (the article itself), `source` (the outlet's name, like "MacRumors"), `kind` (`rumor` | `launch` | `platform` | `company`), `simple` (exactly two plain sentences, 25–45 words, as in ai.json).
 
 Sources are the RSS feeds of MacRumors, 9to5Mac, TechCrunch, Bloomberg Technology and The Verge. Keep only: (1) Apple rumors/speculation with a named source, analyst or supply-chain basis, (2) major product launches, (3) OS/platform/security changes affecting Apple or big-tech devices, (4) significant company or regulatory moves. Exclude deals, how-tos, podcasts, accessory reviews, listicles, minor app updates and celebrity fluff. Dedupe by topic against ai.json (AI launches stay there) and news.json, and never repeat a seen URL.
 

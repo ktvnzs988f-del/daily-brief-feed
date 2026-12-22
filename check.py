@@ -18,7 +18,9 @@ from zoneinfo import ZoneInfo
 
 # The longest time between two updates, in hours
 FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "paris-history.json": 26,
-         "playstation.json": 26}
+         "playstation.json": 26, "tech.json": 26}
+NEW = {"tech.json"}  # may still be missing, until its first run
+TECH = ["rumor", "launch", "platform", "company"]
 WINDOW = r"(?:(?:Early|Spring|Mid|Summer|Autumn|Late|Winter) )?20\d\d"
 MOST = 40  # games in `upcoming`
 STATUS = ["Announced", "On sale", "Selling fast", "Sold out"]
@@ -128,6 +130,23 @@ def ai(data, today, report, past):
             report.fix.append(f"{name(post['title'])}: the url is not on https://x.com/")
         if not text(post.get("details")):
             report.fix.append(f"{name(post['title'])} (`posts`): no details")
+
+
+def tech(data, today, report, past):
+    found = items(data, "posts", report, ["day", "kind", "source", "note", "details", "simple", "url"], empty=True)
+    days(found, "posts", "day", report)
+    if len(found) > 10:
+        report.fix.append(f"`posts` has {len(found)} stories; at most 10")
+    for post in found:
+        title, kind = f"{name(post['title'])} (`posts`)", text(post.get("kind"))
+        if kind and kind not in TECH:
+            report.fix.append(f"{title}: kind must be one of {', '.join(TECH)}")
+        if (kind == "rumor") != text(post["title"]).startswith("Rumored: "):
+            report.fix.append(f"{title}: a rumor, and only a rumor, has a title that starts with \"Rumored: \"")
+        if kind == "rumor" and text(post.get("simple")) and not text(post["simple"]).startswith("Unconfirmed:"):
+            report.fix.append(f"{title}: `simple` of a rumor starts with \"Unconfirmed:\"")
+        if is_day(text(post.get("day"))) and text(post["day"]) > today:
+            report.fix.append(f"{title}: day is in the future")
 
 
 def music(data, today, report, past):
@@ -297,7 +316,7 @@ def top(found, report, past):
             report.check.append(f"`top_games`: {len(new)} of {len(found)} games are new since commit {commit}. Is it still the ranking of the French PlayStation Store?")
 
 
-CHECKS = {"news.json": news, "ai.json": ai, "music.json": music, "paris.json": paris, "paris-history.json": paris_history, "playstation.json": playstation}
+CHECKS = {"news.json": news, "ai.json": ai, "tech.json": tech, "music.json": music, "paris.json": paris, "paris-history.json": paris_history, "playstation.json": playstation}
 
 
 def git(*args):
@@ -341,6 +360,8 @@ def is_dead(url):
 
 def check(file, now, daily, before):
     report = Report()
+    if file in NEW and not Path(file).exists() and not git("log", "-1", "--format=%H", "--", file).strip():
+        return report
     try:
         data = json.loads(Path(file).read_text(encoding="utf-8"))
         if not isinstance(data, dict):
