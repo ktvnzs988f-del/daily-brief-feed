@@ -54,6 +54,14 @@ Never build or guess a post link: use only one you have actually seen.
 
 `posts`: at most 100, and it may be empty. Each has `day`, `who`, `title`, `note`, `details`, `simple`, `url`. The `url` is the post itself on `https://x.com/`. `simple` (added 21 Dec 2026): exactly two plain-language sentences, 25–45 words — what changed in everyday words, then why it matters to a working software engineer (or an honest "nothing to act on"); written from the verified facts in `details`, no new claims.
 
+## tech.json — Apple rumors and major tech (added 22 Dec 2026)
+
+Published nightly at 21:00 Europe/Paris. `posts`: at most 10, most important first, new only since the previous file's `at` (first run: last 24 hours); it may be empty. Each has `title`, `details` (60–120 words), `url`, `source`, `kind` (`rumor` | `launch` | `platform` | `company`), `simple` (exactly two plain sentences, 25–45 words, as in ai.json).
+
+Sources are the RSS feeds of MacRumors, 9to5Mac, TechCrunch, Bloomberg Technology and The Verge. Keep only: (1) Apple rumors/speculation with a named source, analyst or supply-chain basis, (2) major product launches, (3) OS/platform/security changes affecting Apple or big-tech devices, (4) significant company or regulatory moves. Exclude deals, how-tos, podcasts, accessory reviews, listicles, minor app updates and celebrity fluff. Dedupe by topic against ai.json (AI launches stay there) and news.json, and never repeat a seen URL.
+
+Rumors are titled "Rumored: …" with the source named in `details` ("per leaker X via MacRumors"), never stated as fact; their `simple` starts "Unconfirmed:".
+
 ## music.json
 
 `charts`: each has `category`, `source` and `songs`. Each song has `rank`, `title`, `artist`. Ranks go 1, 2, 3… without a gap.
