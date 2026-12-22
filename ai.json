@@ -1,113 +1,95 @@
 {
-  "at": "2026-12-22T06:59:44Z",
+  "at": "2026-12-22T20:09:40Z",
   "posts": [
     {
       "day": "2026-12-22",
-      "who": "Anthropic",
-      "title": "AI speed limit pilot",
-      "note": "Anthropic held a new model back from capabilities work for 14 days.",
-      "details": "Anthropic shared results from a pilot in which a new internal frontier model could be used for safety and other work for 14 days, but not for building more capable models. The aim was to slow recursive self-improvement, where each model helps create a stronger successor faster than people can check it.\n\nAnthropic estimates only 0.3 percent of the model's usage went to the paused capabilities work, against about 12 percent for its previous frontier model. It is sharing the lessons with other labs and policymakers considering similar waiting periods.",
-      "simple": "Anthropic deliberately waited two weeks before letting its newest model help build even newer models, to keep safety checks ahead. For an engineer this is a policy signal about how AI development may be paced, with nothing to act on.",
-      "url": "https://x.com/AnthropicAI/status/2135163825662177436"
+      "who": "ChatGPT",
+      "title": "Skydive live visualizer",
+      "note": "Skydive in ChatGPT makes a live music visualizer you can edit.",
+      "details": "ChatGPT showed Skydive creating a live visualizer from one song and one video in a single take. The visualizer can be edited in the moment, while it is playing, rather than being rendered once and left fixed.\n\nThe post is a short demonstration rather than a detailed launch note, so availability and limits are not stated here. It affects creators and musicians who want reactive visuals for a track without building a separate graphics tool or editing timeline.",
+      "simple": "ChatGPT can now turn a song into a moving visual display that you can tweak while it plays. For an engineer it is a creative demo to watch, with nothing you need to change in your own work.",
+      "url": "https://x.com/ChatGPT/status/2135457865817039297"
     },
     {
-      "day": "2026-12-21",
-      "who": "Muse",
-      "title": "Muse handles shift swaps",
-      "note": "Team Muses can work out scheduling after a last-minute shift change.",
-      "details": "Muse gave a workplace example of Muse Network, its new feature that lets different people's Muses coordinate with each other. In this case, a team's Muses work out scheduling together, so a last-minute shift change does not slow the business down.\n\nThe post is one of several examples published as Muse Network starts rolling out. It shows the feature aimed at teams as well as households, with coordination happening between assistants instead of through a chain of messages between people.",
-      "simple": "Muse showed team members' assistants sorting out a shift change between themselves. If your team ever uses Muse, scheduling swaps could happen with far less back-and-forth messaging.",
-      "url": "https://x.com/Muse/status/2135149566185890270"
+      "day": "2026-12-22",
+      "who": "OpenAI Devs",
+      "title": "Community worlds gallery",
+      "note": "OpenAI Devs shared worlds its community built in 72 hours.",
+      "details": "OpenAI Devs wrapped up its 72-hour worlds challenge, thanking the community for taking part and sharing some of the worlds people submitted. The thread that follows shows selected submissions and links to a gallery of all community entries.\n\nThe challenge invited people to build worlds with GPT-6.3 Astra, so the roundup is a showcase of what users made with the model in three days. It affects developers and creators looking for examples of interactive, model-built environments.",
+      "simple": "OpenAI showed off virtual worlds people built with its newest model during a three-day challenge. For an engineer it is a useful gallery of what the model can build, with nothing to act on.",
+      "url": "https://x.com/OpenAIDevs/status/2135457848683299304"
     },
     {
-      "day": "2026-12-21",
-      "who": "Claude",
-      "title": "Opus 5.6 letter race",
-      "note": "Early experiments show 26 letters learning to cross a room and race.",
-      "details": "Claude shared early experiments made with Claude Opus 5.6 and Claude Sonnet 5.6, the models launched the same day. In the example shown, 26 letters teach themselves to cross a room inside a physics simulation and then race each other, built by Tyler Nishida with Opus 5.6.\n\nThe thread is a showcase rather than a new feature: it demonstrates the stronger vision, spatial awareness and coding ability Anthropic claims for the new models. It affects developers and creators judging what the models can build in interactive, visual projects.",
-      "simple": "Claude showed a playful demo where letters learn to walk and race in a simulated room, built with its newest model. It is a sign of stronger visual and coding skills, not something you need to act on.",
-      "url": "https://x.com/claudeai/status/2135145195868155910"
-    },
-    {
-      "day": "2026-12-21",
-      "who": "Muse",
-      "title": "Muse plans date night",
-      "note": "Partners' Muses can settle date night details together.",
-      "details": "Muse gave a household example of Muse Network, the feature that connects people's Muses so they can coordinate. Here, one person's Muse teams up with their partner's Muse to settle date night details, from timing to reservations.\n\nThe example was published as Muse Network starts rolling out. It illustrates the intended use for couples and families: routine planning handled between assistants, with each person choosing who to connect with and what gets shared.",
-      "simple": "Muse showed two partners' assistants arranging a date night between themselves, including timing and reservations. It hints at less planning chat for couples, though there is nothing you need to set up yet.",
-      "url": "https://x.com/Muse/status/2135134466599199001"
-    },
-    {
-      "day": "2026-12-21",
-      "who": "Claude Devs",
-      "title": "Thinking summaries change",
-      "note": "API thinking summaries now arrive per finished block, not streamed.",
-      "details": "Claude Devs announced an API change for Opus 5.6 and Sonnet 5.6: thinking summaries now arrive when each thinking block finishes instead of streaming gradually. The response text itself still streams as before.\n\nDevelopers can show titles or token counts, in beta, so users can see that Claude is working while a block completes. This affects anyone building on the Claude API with the new models who displays thinking progress in their interface, since the timing of those updates has changed.",
-      "simple": "When apps use the newest Claude models, the short summaries of Claude's thinking now appear in finished chunks instead of streaming word by word. If you build on the Claude API, check how your interface shows progress.",
-      "url": "https://x.com/ClaudeDevs/status/2135133028045173113"
-    },
-    {
-      "day": "2026-12-21",
-      "who": "Muse",
-      "title": "Muse catches pickup clash",
-      "note": "Muse Network can spot a school pickup conflict and line up a fix.",
-      "details": "Muse gave a family example of Muse Network, which lets connected people's Muses coordinate plans. In this case, the Muses catch a conflict over who is on school pickup and line up a fix with a partner's Muse, with no back-and-forth required.\n\nThe post appeared as Muse Network starts rolling out. It is aimed at households juggling shared responsibilities, showing how coordination between assistants could replace reminder messages between people.",
-      "simple": "Muse showed assistants spotting a clash over school pickup and arranging a fix between themselves. For families, that means fewer reminder messages, though it is only an example for now.",
-      "url": "https://x.com/Muse/status/2135121884278583752"
-    },
-    {
-      "day": "2026-12-21",
-      "who": "Muse",
-      "title": "Shared spaces launch",
-      "note": "Spaces you create in Muse can now be shared with people you choose.",
-      "details": "Muse introduced shared spaces, a place for plans people make together. From weekend trips to grocery lists, the spaces a user creates in Muse can now be shared with friends, family and colleagues, so everyone can keep track of the details and update plans together.\n\nThe feature is starting to roll out today, alongside Muse Network. It affects Muse users who plan with others, turning personal planners, lists and trackers into shared ones instead of passing plans back and forth.",
-      "simple": "You can now share the planners and lists you make in Muse with friends, family or colleagues, so everyone updates the same plan. If you plan trips or shopping with others, this replaces passing lists back and forth.",
-      "url": "https://x.com/Muse/status/2135118114207547806"
-    },
-    {
-      "day": "2026-12-21",
-      "who": "Claude Devs",
-      "title": "Guide to Opus 5.6 jobs",
-      "note": "A guide compares Opus 5.5 and 5.6 on the same prompts side by side.",
-      "details": "Claude Devs published a guide to getting the most out of Opus 5.6. The advice is that you can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.\n\nThe guide runs the same prompts on Opus 5.5 and 5.6 side by side and shares what Anthropic learned from the comparison. It affects developers and power users deciding how to structure large tasks for the new model, and how much verification to build into their prompts.",
-      "simple": "Anthropic published a guide showing the new Claude model handling bigger jobs when given the full problem and a way to check itself. If you give Claude large coding tasks, framing them this way should get better results.",
-      "url": "https://x.com/ClaudeDevs/status/2135116570699657491"
-    },
-    {
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "who": "OpenAI",
-      "title": "GPT-6.2 Cyber launches",
-      "note": "OpenAI's best model for exploits, patches and red teaming arrives.",
-      "details": "OpenAI introduced GPT-6.2 Cyber, which it calls its best model for finding exploits, writing patches and red teaming those fixes before release. It is available to select Daybreak Red customers, including through Amazon Bedrock, while the Daybreak Blue alpha expands for GPT-6 Astra and GPT-6.1 Sol with fewer cybersecurity refusals.\n\nOpenAI says the model can analyze and patch compiled software and firmware, not just source code. This affects security teams and maintainers who need to find and fix vulnerabilities as fast as they are reported.",
-      "simple": "OpenAI released a specialist model that finds security holes, writes fixes and tests them, for approved security teams. For a working engineer it means stronger automated help with vulnerabilities, though access is limited for now.",
-      "url": "https://x.com/OpenAI/status/2135114759423078503"
+      "title": "Safety cases required",
+      "note": "Every OpenAI inference research job now needs a safety case.",
+      "details": "OpenAI said every research job involving inference must now be covered by an approved safety case, an evidence-based argument for how risk is controlled for new workloads and capabilities. Its update explains how the process has evolved and shares a redacted safety case from its most recent frontier reinforcement learning training run.\n\nOpenAI says it is sharing this to invite discussion and help develop shared best practices and technical safeguards. It affects researchers and safety teams at other labs, and anyone judging how frontier training runs are governed.",
+      "simple": "OpenAI now requires a written safety argument, checked before work starts, for research using its models. For an engineer it is a sign of how big labs govern risky work, with nothing to act on.",
+      "url": "https://x.com/OpenAI/status/2135455971493441626"
     },
     {
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "who": "Muse",
-      "title": "Muse Network launches",
-      "note": "Your Muse can now coordinate with the Muses of people close to you.",
-      "details": "Muse introduced Muse Network, which connects a user's Muse with the Muses of the people closest to them. The connected Muses can coordinate plans, manage household to-dos and share everyday updates, while each person chooses who to connect with and what gets shared.\n\nThe feature is starting to roll out today, together with shared spaces. It affects Muse users who plan with partners, family or colleagues, moving routine coordination from message threads to the assistants themselves.",
-      "simple": "Your Muse can now work with the Muses of people you choose, coordinating plans and household tasks between assistants. If it reaches you, everyday planning with family or colleagues could need far fewer messages.",
-      "url": "https://x.com/Muse/status/2135114649427116080"
+      "title": "Group trips via Muse",
+      "note": "Friends' Muses can coordinate dates, tickets and details.",
+      "details": "Muse gave a group-trip example of Muse Network, which lets a user's Muse coordinate with friends' Muses. In this case the Muses handle dates, tickets and details, so the group spends the trip together instead of coordinating in a group chat.\n\nThe post follows the Muse Network rollout announced the previous evening. It shows the feature aimed at friends planning together, with routine coordination handled between assistants rather than through long message threads.",
+      "simple": "Muse showed friends' assistants sorting out trip dates, tickets and details between themselves. If your group uses Muse, planning could need far fewer group-chat messages, though this is only an example.",
+      "url": "https://x.com/Muse/status/2135450304833560744"
     },
     {
-      "day": "2026-12-21",
-      "who": "Muse",
-      "title": "Spaces for things together",
-      "note": "Shared spaces cover trips, meals and projects planned with others.",
-      "details": "Muse described shared spaces as being for the things people do together: the trip they are planning, the meals they are figuring out and the projects they are working on. Spaces created in Muse can now be shared with the people the user chooses.\n\nThe post accompanied the rollout of shared spaces and Muse Network. It frames the feature around everyday joint planning, where one shared planner, list or tracker replaces separate copies held by each person.",
-      "simple": "Muse framed shared spaces around trips, meals and projects you plan with other people, all in one shared place. It is the same launch as the shared spaces announcement, shown through everyday examples.",
-      "url": "https://x.com/Muse/status/2135110680948928753"
+      "day": "2026-12-22",
+      "who": "Claude Devs",
+      "title": "OSS Scanner results",
+      "note": "Nearly 600 projects patched over 21,000 issues in two months.",
+      "details": "Claude Devs reported results from OSS Scanner, its free security scans and suggested patches for critical open source projects, launched two months ago. Maintainers of nearly 600 projects have since patched over 21,000 issues, including more than 4,000 rated high or critical.\n\nThe post links to Anthropic's account of what it has learned from running the scanner. It affects open source maintainers and security teams, who can see both the scale of findings and how suggested patches are being taken up.",
+      "simple": "Anthropic's free security scanner helped maintainers of nearly 600 open source projects fix over 21,000 flaws in two months. If you maintain open source, it is worth checking whether your project can use it.",
+      "url": "https://x.com/ClaudeDevs/status/2135437432845750523"
     },
     {
-      "day": "2026-12-21",
+      "day": "2026-12-22",
+      "who": "Anthropic",
+      "title": "Claude and dark matter",
+      "note": "A guest post on using Claude to search for the axion.",
+      "details": "Anthropic published a guest post by Prof. Ben Safdi describing work with Claude across theory, computation and experimental design to look for the axion, a candidate for dark matter. Dark matter makes up most of the matter in the universe, yet its nature is still unknown.\n\nThe post is a research story rather than a product launch: it shows Claude used as a working tool in physics, from calculations to designing experiments. It affects scientists and engineers interested in how AI models are being used in real research workflows.",
+      "simple": "A physicist described using Claude for the theory, computing and experiment design in a search for a possible dark matter particle. For an engineer it shows AI helping with serious research code and design, with nothing to act on.",
+      "url": "https://x.com/AnthropicAI/status/2135433803820892562"
+    },
+    {
+      "day": "2026-12-22",
+      "who": "Claude",
+      "title": "Claude saves site logins",
+      "note": "Claude can sign in to saved sites, with your approval each time.",
+      "details": "Claude announced that users can now save logins for the sites they use with Claude. When a task needs one, Claude can sign in and keep going, and by default the user approves each sign-in.\n\nThe feature is rolling out in beta on Pro, Max and Ultra plans in the US, and works on Mac and iOS, in Claude and Claude Duet. It affects people who delegate web tasks to Claude, since sign-in steps no longer have to stop the task.",
+      "simple": "You can save website logins for Claude, and it will ask your approval before signing in to finish a task. For an engineer delegating web work, that removes a common stopping point, if you trust it.",
+      "url": "https://x.com/claudeai/status/2135407515081064800"
+    },
+    {
+      "day": "2026-12-22",
       "who": "Muse",
-      "title": "Less passing plans around",
-      "note": "Muse Network and shared spaces start rolling out today.",
-      "details": "Muse announced that Muse Network and shared spaces are starting to roll out today. Muse Network lets people's Muses coordinate with each other, while shared spaces gives them planners, lists and trackers to use together.\n\nThe message, less passing plans back and forth and more making them happen, sums up both features in one post. It affects Muse users who coordinate with family, friends or colleagues, and it was followed by separate launch posts for each feature the same evening.",
-      "simple": "Muse announced two linked features: assistants that coordinate with each other, and planners and lists you can share. Together they aim to cut the messages needed to organise things with other people.",
-      "url": "https://x.com/Muse/status/2135109266755444743"
+      "title": "Instacart checkout in Muse",
+      "note": "Review and check out an Instacart order without leaving Muse.",
+      "details": "Muse announced that users can now review an Instacart order and check out without leaving Muse. The post frames it around long grocery lists: building the list may take a while, but checkout does not have to.\n\nThis adds shopping and payment completion inside Muse for Instacart orders, rather than handing the user off to another app at the end. It affects Muse users who order groceries, and shows Muse connecting to outside services to finish real tasks.",
+      "simple": "You can now check an Instacart grocery order and pay for it inside Muse, without switching apps. For an engineer it shows assistants finishing real purchases, though there is nothing you must set up.",
+      "url": "https://x.com/Muse/status/2135389912715370580"
+    },
+    {
+      "day": "2026-12-22",
+      "who": "Google DeepMind",
+      "title": "Security oversight agent",
+      "note": "A built-in defense inspects agent actions before they run.",
+      "details": "Google DeepMind shared an early assessment of its security oversight agent, a built-in defense to help autonomous AI work independently while keeping safety at the center. Working alongside existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run, without slowing routine work.\n\nDeepMind says it already protects tens of millions of live internal developer actions, with initial rollout in Google Antigravity Auto mode and Gemini app code execution. It affects developers building agents that run commands or access links.",
+      "simple": "Google built a guard that checks what an AI agent is about to do before it runs, using fixed rules plus selective AI judgment. If you build agents, this is a practical pattern for safer automation.",
+      "url": "https://x.com/GoogleDeepMind/status/2135379373309960493"
+    },
+    {
+      "day": "2026-12-22",
+      "who": "ChatGPT",
+      "title": "ChatGPT gift cards in US",
+      "note": "Send a gift card toward a Plus or Pro subscription in the US.",
+      "details": "ChatGPT announced that people in the US can now send a ChatGPT gift card toward a Plus or Pro subscription. The post pitches it as a last-minute holiday gift, with the recipient getting subscription credit rather than a physical present.\n\nIt is a small consumer and payments update rather than a model or product capability change. It affects US users who want to gift ChatGPT access, and anyone watching how subscription products are sold.",
+      "simple": "People in the US can now gift credit toward a paid ChatGPT subscription. For a working engineer there is nothing to act on, beyond a possible easy gift for someone who uses ChatGPT.",
+      "url": "https://x.com/ChatGPT/status/2135179943328043466"
     }
   ]
 }
