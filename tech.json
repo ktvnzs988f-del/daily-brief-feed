@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-22T19:58:15Z",
+  "posts": [
+    {
+      "day": "2026-12-22",
+      "title": "FTC sues Roblox over child safety",
+      "note": "Regulators allege parental controls were misrepresented.",
+      "details": "The US Federal Trade Commission, joined by Pennsylvania and Utah, has sued Roblox and chief executive David Baszucki in federal court in Utah. The complaint alleges the company misled parents about controls meant to limit who children can interact with or switch chat off, and says text chat is unfiltered in many places. It also criticises voice chat safeguards for younger teens. Roblox says it disagrees with the claims, pointing to its privacy certification and age checks before chatting. The case adds to state lawsuits over child safety on the platform.",
+      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "source": "TechCrunch",
+      "kind": "company",
+      "simple": "US regulators are suing Roblox, saying its safety controls for children were not as strong as parents were told. Roblox disputes this, and the case could force clearer controls or changes to how children chat."
+    },
+    {
+      "day": "2026-12-22",
+      "title": "iOS 26 security updates appear ended",
+      "note": "iPhone users may need iOS 27 for new security fixes.",
+      "details": "Apple appears to have stopped issuing security updates for iPhones still running iOS 26, according to MacRumors. Apple released iOS 27.3.1 for iPhone 11 and later and iOS 18.7.13 for older models, both fixing a flaw that could let an attacker intercept network traffic, but for a second week there was no matching iOS 26 release. The last listed iOS 26 update arrived on November 9. Older iPads that cannot run iPadOS 27 still received the fix. Apple has not confirmed the change, so whether iOS 26 is fully finished remains open.",
+      "url": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/",
+      "source": "MacRumors",
+      "kind": "platform",
+      "simple": "Apple seems to have stopped security fixes for iPhones still on iOS 26, while newer and older systems got one. If your iPhone can update to iOS 27, staying on iOS 26 may leave known holes unpatched."
+    },
+    {
+      "day": "2026-12-22",
+      "title": "Apple posts App Store violation notice",
+      "note": "South Korea ordered Apple to publish the corrective notice.",
+      "details": "Apple has posted a government-mandated statement on its South Korean website saying its App Store practices violated the country's Telecommunications Business Act. The Korea Media and Communications Commission issued a corrective order on December 19, finding Apple abused its bargaining power by imposing a specific payment method, unfairly delaying app reviews, and discriminating between domestic and foreign developers in commissions charged. The notice sits prominently on Apple's Korean App Store page and was also published as a standalone story. What further changes Apple must make in Korea is not yet clear.",
+      "url": "https://www.macrumors.com/2026/12/22/apple-app-store-violations-on-website/",
+      "source": "MacRumors",
+      "kind": "company",
+      "simple": "South Korea made Apple publish a notice admitting App Store rule breaches over payments, app reviews and developer fees. It is a public rebuke, though what Apple must change next is still unclear."
+    },
+    {
+      "day": "2026-12-22",
+      "title": "Rumored: iPhone 18 drops camera plateau",
+      "note": "A leaker says separate lenses would be cheaper to build.",
+      "details": "Dummy models of the iPhone 18 seen last week show two rear lenses protruding separately from the back, with no raised camera plateau, per leaker Fixed Focus Digital via 9to5Mac. The leaker suggests the change is a cost-cutting measure: a plateau requires the glass back to be sculpted into a three-dimensional curve, while separate lenses need only two cutouts in a flat glass panel, which is cheaper to manufacture. Neither leaks nor dummy models are reliable proof of Apple's plans, and Apple has said nothing, so the design remains unconfirmed.",
+      "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
+      "source": "9to5Mac",
+      "kind": "rumor",
+      "simple": "Unconfirmed: the next iPhone may drop the raised camera area and use two separate lenses to save manufacturing cost. Nothing is official, so there is nothing to act on yet."
+    },
+    {
+      "day": "2026-12-22",
+      "title": "AT&T breach to cost $371 million",
+      "note": "The settlement includes $177 million for customers.",
+      "details": "AT&T's 2024 data breach, in which hackers obtained personal data for almost all of the carrier's customers, is set to cost the company $371 million in total. The stolen records included phone numbers and logs of who contacted whom by call or text over six months in 2022, plus cell site identifiers for some records that can indicate location. Following a Federal Communications Commission investigation, AT&T agreed to invest $120 million in cybersecurity improvements and pay $74 million in settlements to federal and state governments, alongside $177 million in customer compensation.",
+      "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
+      "source": "9to5Mac",
+      "kind": "company",
+      "simple": "AT&T will pay heavily for a 2024 hack that exposed nearly all customers' phone records, including money for customers and security upgrades. It underlines how sensitive call records are, even without message contents."
+    },
+    {
+      "day": "2026-12-22",
+      "title": "Arc browser shuts down today",
+      "note": "Accounts are being deactivated; data deleted within 30 days.",
+      "details": "The Browser Company is shutting down its Arc web browser for Mac and Windows today to focus on its AI-powered successor, Dia, according to MacRumors. The company says all Arc accounts will be deactivated today and associated personal data deleted within 30 days. Arc Search for iPhone will continue to work, although it lost tab syncing and AI features last month. Arc built a loyal following for its sidebar tabs and workspaces, so its closure pushes those users to export what they need and move to another browser.",
+      "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
+      "source": "MacRumors",
+      "kind": "company",
+      "simple": "The Arc browser on Mac and Windows is closing today, with accounts switched off and personal data deleted within a month. Anyone still using Arc needs to move their tabs and bookmarks elsewhere now."
+    },
+    {
+      "day": "2026-12-22",
+      "title": "Uber and WeRide test in London",
+      "note": "Self-driving vehicles will begin mapping and testing there.",
+      "details": "Uber says Chinese autonomous vehicle developer WeRide will begin mapping and testing self-driving vehicles in London, expanding their multi-city partnership. WeRide is expected to bring its GXR autonomous vehicles to the city in the coming weeks as part of the UK government's self-driving vehicle trials. London does not yet have a commercial robotaxi service, and several rivals, including Waymo, Wayve, Baidu and Pony.ai, are also testing there. Uber and WeRide already run robotaxi services in Abu Dhabi and Dubai and plan more cities by 2030.",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "source": "TechCrunch",
+      "kind": "company",
+      "simple": "Uber's partner WeRide will start testing self-driving cars in London, joining several rivals already there. London has no commercial robotaxi service yet, so this is groundwork rather than rides you can book."
+    },
+    {
+      "day": "2026-12-22",
+      "title": "SAP in talks to buy Pigment",
+      "note": "The French startup was valued at $2.3 billion in October.",
+      "details": "SAP is in exclusive talks to acquire Pigment, a French startup developing artificial intelligence software for enterprises, according to Bloomberg. Pigment was valued at $2.3 billion in an October financing round, and the deal would be the biggest under SAP chief executive Klein. No agreement has been announced, and the price and terms are unknown, so the talks could still fall through. If completed, the acquisition would deepen SAP's push into AI tools for business planning and finance teams.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
+      "source": "Bloomberg Technology",
+      "kind": "company",
+      "simple": "German software giant SAP is reportedly negotiating to buy French startup Pigment, which makes AI planning software for companies. No deal is signed yet, so nothing changes for customers today."
+    },
+    {
+      "day": "2026-12-21",
+      "title": "SpaceX recovers whole Starship",
+      "note": "Both parts were recovered in one mission for the first time.",
+      "details": "SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission, according to Bloomberg. Recovering the booster and the spacecraft together is central to SpaceX's goal of rapidly reusing the full system rather than discarding hardware after each flight. The test marks a major step toward cheaper, more frequent heavy-lift launches, although regular commercial operations and crewed missions still depend on further testing and regulatory approval.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch",
+      "source": "Bloomberg Technology",
+      "kind": "launch",
+      "simple": "SpaceX recovered both halves of its giant Starship rocket in one test for the first time. Reusing the whole rocket could make future launches much cheaper, though regular flights still need more testing."
+    }
+  ]
+}
