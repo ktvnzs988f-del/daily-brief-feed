@@ -1,125 +1,125 @@
 {
-  "at": "2026-12-23T13:43:01Z",
+  "at": "2026-12-23T19:58:29Z",
   "items": [
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "Ukraine toll rises to 19",
+      "note": "Red Cross offices hit in Kyiv hours before Christmas truce.",
+      "details": "Russian missile and drone attacks killed at least 19 people across Ukraine by Wednesday afternoon, up from 14 reported earlier, hours before a 48-hour Christmas ceasefire was due to begin at 21:00 GMT. Five people died when a missile hit a road in Kyiv, nine were killed in Zaporizhzhia, and a drone struck the clearly marked Kyiv offices of the International Committee of the Red Cross, injuring one staff member.\n\nPresident Volodymyr Zelenskiy said Russia fired 76 missiles and more than 240 drones overnight, hitting energy, water and heating facilities. The Kremlin said it would observe the truce if Kyiv did, making the coming hours a test of the holiday ceasefires.",
+      "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta"
+    },
     {
       "kind": "Breaking",
       "day": "2026-12-23",
-      "title": "Israel hits Bekaa site",
-      "note": "Missile site near Janta struck to stop Hezbollah rebuilding.",
-      "details": "Israeli warplanes struck components of a Hezbollah military site near Janta in Lebanon's Bekaa Valley on Wednesday, the Israeli military said, after its intelligence detected activity by the group's operatives there. Lebanon's state news agency reported two raids on the al-Shaara area, with no casualties mentioned.\n\nIsrael said the underground site was previously used to produce missiles and strategic weapons and has been struck repeatedly during the war. The strike, deep inside Lebanon on the same day as mass protests in Beirut, shows the ceasefire remains fragile while Hezbollah refuses to disarm.",
-      "url": "https://www.jfeed.com/middleeast/idf-strikes-hezbollah-site-janta-bekaa"
-    },
-    {
-      "kind": "World",
-      "day": "2026-12-23",
-      "title": "Russia toll rises to 14",
-      "note": "New missile volley fired hours before Christmas ceasefire.",
-      "details": "Russia launched missiles and drones at Kyiv and other Ukrainian cities on Wednesday, hours before a Christmas ceasefire, after overnight attacks killed at least 14 people and injured dozens, Reuters reported. Nine people were killed in Zaporizhzhia, two in Kyiv and three in the Dnipropetrovsk region.\n\nPresident Volodymyr Zelenskiy said about 30 ballistic missiles were fired overnight and another cruise-missile volley followed on Wednesday. The Kremlin said Russia will observe the first 48-hour holiday ceasefire, due at 21:00 GMT, if Kyiv also abides by it.",
-      "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
-    },
-    {
-      "kind": "Politics",
-      "day": "2026-12-23",
-      "title": "Salam vows protest arrests",
-      "note": "Widest Hezbollah roadblocks in weeks; PM orders prosecution.",
-      "details": "Hezbollah supporters blocked roads across Beirut, its Christian suburbs and the Bekaa on Wednesday in what security sources called the widest mobilisation in over three weeks of protests. Prime Minister Nawaf Salam held emergency security and judicial meetings and ordered strict action against rioters and faster prosecution.\n\nThe protests, since 1 December, demand reversal of the decision to send the Dahr al-Baidar explosives case to the Judicial Council and of March's ban on Hezbollah's military activities. The government says it will not reverse course and wants a state monopoly on arms.",
-      "url": "https://www.reuters.com/world/middle-east/hezbollah-steps-up-anti-government-protests-lebanon-2026-12-23/"
-    },
-    {
-      "kind": "World",
-      "day": "2026-12-23",
-      "title": "Finland shoots down drone",
-      "note": "Fighter jets tracked suspected drone before firing near noon.",
-      "details": "Finnish fighter jets shot down a suspected drone that had entered Finland's airspace on Wednesday, the air force said. The F/A-18 Hornets tracked the likely unmanned aircraft for a long time before firing at 11:55 local time over Havukkamaki, about 20 kilometres north-east of Pihtipudas, where risk to civilians was lowest.\n\nAuthorities cordoned off the area to search for wreckage and asked the public to stay away. Where the drone came from, its type and who launched it were not disclosed, and the border guard is investigating a suspected airspace violation.",
-      "url": "https://www.csi.com/news/world/story/0001/20261223/603278f644684531da03dd1a8e61dfe6"
-    },
-    {
-      "kind": "Incident",
-      "day": "2026-12-23",
-      "title": "Nigeria gunmen kill 25",
-      "note": "Firewood collectors ambushed in Zamfara; Amnesty says 28 dead.",
-      "details": "Criminal gangs killed at least 25 people and injured six in an attack on firewood collectors in northern Nigeria's Zamfara state, police told AFP on Wednesday. The victims were ambushed in the bush near Kunchin Kalgo village in Tsafe district on Sunday; 24 died on the spot and one later in hospital.\n\nAmnesty International put the toll higher, at 28 killed and 11 injured, and many people were still unaccounted for. Zamfara has suffered years of bandit raids and kidnappings, and violence is rising ahead of national elections next month.",
-      "url": "https://www.nampa.org/text/23097193"
-    },
-    {
-      "kind": "World",
-      "day": "2026-12-23",
-      "title": "Pakistan: 19 militants dead",
-      "note": "Islamabad disputes Kabul's claim that 12 civilians were killed.",
-      "details": "Pakistan said its airstrikes in Afghanistan's Paktika province killed 19 militants, including wanted commanders, and destroyed weapons and ammunition at hideouts of the Pakistani Taliban and allies. Information Minister Attaullah Tarar said the targets were hit with precision and precautions taken to avoid civilian harm.\n\nAfghan officials gave a sharply different account: 12 civilians, mostly women and children, killed in homes in Barmal district and about 20 wounded. Neither toll has been independently verified. It was Pakistan's second strike inside Afghanistan this month, deepening tensions.",
-      "url": "https://thediplomaticinsight.com/pakistan-carries-out-airstrikes-against-militant-hideouts-afghanistan-kills-19/"
+      "title": "Three tankers hit off Basra",
+      "note": "Drone attacks set one ablaze; Qatar condemns LNG ship strike.",
+      "details": "Three oil tankers were hit in drone attacks south of Iraq's Basra port on Wednesday, security and port sources said, in an escalation of strikes on shipping in Iraqi waters. One vessel caught fire, another had minor damage, and no casualties were reported. Separately, Qatar condemned Iran for targeting the jointly owned liquefied natural gas tanker Al Shamal in the Gulf, calling it a hostile act and a threat to energy supplies.\n\nThe attacks come as Iraq's prime minister tries to curb Iran-backed armed groups, days after Tehran blamed Washington for killing Revolutionary Guards members in Iraq. More tanker strikes risk Iraqi oil exports and Gulf shipping.",
+      "url": "https://www.annahar.com/arab-world/arabian-levant/377845/استهداف-ناقلات-النفط-قبالة-مينا-البصرة-لجنة-تحقيق-الهجمات-من-خارج-العراق"
     },
     {
       "kind": "France",
       "day": "2026-12-23",
-      "title": "French media cyberattack",
-      "note": "About 40 outlets' subscriber data at risk via provider Opper.",
-      "details": "A wave of cyberattacks has hit numerous French media outlets in recent days, at times making sites inaccessible or disrupting operations, Le Monde reported on Wednesday. Subscription provider Opper said about 40 of its French clients were affected, putting subscriber information at risk at titles including Charlie Hebdo, L'Humanite, Le Point and L'Express.\n\nL'Humanite said subscription and billing data was copied without authorisation and reset reader passwords. The incidents appear separate from the press-card commission breach that leaked thousands of journalists' personal data, raising fresh fears of scams and doxing.",
-      "url": "https://www.lemonde.fr/en/pixels/article/2026/12/23/cyberattacks-hit-numerous-french-media-outlets_6810916_13.html"
-    },
-    {
-      "kind": "World",
-      "day": "2026-12-23",
-      "title": "Kuwait foils ISIS plot",
-      "note": "Citizen trained to make explosives for attacks on worship sites.",
-      "details": "Kuwait's interior ministry said on Wednesday it had foiled a terrorist plot targeting religious occasions of one sect in the country and arrested a Kuwaiti citizen accused of belonging to Islamic State. State security detained him after close monitoring, before he could carry out the plan, the ministry said.\n\nInvestigations showed he had received training in making explosives to carry out attacks, it added, without naming him or the targeted sect or occasions. He was referred for investigation. Kuwait said its security is a red line and pre-emptive operations will continue.",
-      "url": "https://www.annahar.com/arab-world/arabian-gulf/377780/الكويت-تكشف-تفاصيل-مخطط-إرهابي-لاستهداف-مناسبات-دينية-لأحد-المذاهب"
-    },
-    {
-      "kind": "Economy",
-      "day": "2026-12-23",
-      "title": "North airport first flight",
-      "note": "Qlayaat's inaugural commercial service lands in Cairo.",
-      "details": "Lebanon's Rene Mouawad Airport at Qlayaat in the north handled its first commercial flight on Wednesday, an inaugural Mada Airways service to Cairo that arrived the same day, giving Lebanon a second international airport after decades with only Beirut. The round trip carried ministers, lawmakers, officials and journalists.\n\nThe airport received a conditional, phased licence on 17 December, initially for aircraft up to 39 tonnes and one aircraft on the apron at a time. Regular schedules, fares and routes to Istanbul and Amman are planned but still to be proven.",
-      "url": "https://www.arabnews.com/middle-east/lebanon-launches-inaugural-flight-from-countrys-second-airport-3017502"
+      "title": "France moves election up",
+      "note": "Presidential rounds now 11 and 25 April, avoiding May Day.",
+      "details": "France brought its presidential election forward by a week on Wednesday: the first round will be held on 11 April and the runoff on 25 April, the Elysee said, instead of 18 April and 2 May. Candidates, especially on the right, had complained the runoff would fall the day after the 1 May Labour Day holiday, when unions hold street protests.\n\nInterior Minister Laurent Nunez said most political parties backed the change after consultation. More than 30 candidates seek to succeed President Emmanuel Macron, so the new dates also bring forward endorsement and voter-registration deadlines.",
+      "url": "https://www.reuters.com/world/france-moves-presidential-election-rounds-forward-2026-12-23/"
     },
     {
       "kind": "Politics",
       "day": "2026-12-23",
-      "title": "Eisenkot chemical warning",
-      "note": "Iran faces heavy price for non-conventional attack, PM says.",
-      "details": "Israeli Prime Minister Gadi Eisenkot said he warned President Donald Trump that Iran would pay a heavy price for any attack using chemical or other non-conventional weapons, after their first meeting in Florida. He said the two agreed to oppose letting Iran develop chemical weapons, which Tehran denies pursuing.\n\nThe warning adds a new red line to the meeting's outcomes, which included no immediate plan for new military action against Iran and agreement to a dialogue on Syria. How the threat would be enforced was not specified.",
-      "url": "https://www.arabnews.com/middle-east/eisenkot-warns-iran-of-heavy-price-over-chemical-weapons-after-trump-talks-3017469"
+      "title": "15 held over Kola shooting",
+      "note": "Evening protest cuts Qasqas road over the arrests in Beirut.",
+      "details": "Fifteen people are detained over Sunday's Kola shooting in Beirut, in which Hezbollah supporter Hassan Mokdad was killed, a judicial source told An-Nahar on Wednesday, denying any had been released. State Security also announced arresting a suspect on Tuesday. In the evening, youths from Tariq al-Jdideh cut the Qasqas road to protest arrests of local men over the incident, and a scuffle was reported.\n\nThe shooting happened as protesters left a mass Hezbollah rally against referring the Dahr al-Baidar explosives case to the Judicial Council. The arrests, and anger at them, risk turning the standoff sectarian.",
+      "url": "https://www.annahar.com/lebanon/politics/377844/مرجع-قضائي-لـ-النهار-15-موقوفا-في-حادثة-الكولا-وتعليمات-بتوقيف-فنيانوس"
     },
     {
       "kind": "World",
       "day": "2026-12-23",
-      "title": "Iraq team sent to Iran",
-      "note": "Baghdad implies Tehran behind recent tanker attacks.",
-      "details": "Iraq's prime minister has dispatched a team to Iran to investigate recent tanker attacks, indirectly accusing Tehran of responsibility, Arab News reported on Wednesday. Experts attribute the attacks to Iran, and they have affected Iraqi oil exports, the report said.\n\nSending investigators to Iran is an unusual public step that signals Baghdad wants answers while avoiding a direct accusation. The findings, and whether Iran cooperates, could shape Iraq's oil shipments and its delicate balancing between Tehran and Washington.",
-      "url": "https://www.arabnews.com/middle-east/iraq-orders-team-to-iran-implying-blame-for-tanker-attacks-3017512"
-    },
-    {
-      "kind": "Economy",
-      "day": "2026-12-23",
-      "title": "Saudi gives Yemen $60m",
-      "note": "New instalment to support budget and pay salaries.",
-      "details": "Saudi Arabia has provided a new instalment of more than 224 million riyals, about 60 million dollars, to support Yemen's budget and help its government pay salaries, the Saudi Press Agency reported on Wednesday. The money was delivered through the Saudi Development and Reconstruction Program for Yemen.\n\nRiyadh said the support aims to maintain regular government services and economic stability. Yemen's government has struggled to pay public salaries amid war and a divided economy, making outside budget support essential to basic state functions.",
-      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-provides-60m-to-support-yemens-budget-and-salaries-3017518"
-    },
-    {
-      "kind": "World",
-      "day": "2026-12-23",
-      "title": "Turkey, Saudi eye joint jets",
-      "note": "Co-production of Kaan fighters and drones under discussion.",
-      "details": "Turkey and Saudi Arabia are seeking to jointly produce warplanes and other military equipment, Turkey's defence industry agency said after a Saudi minister visited the maker of the Kaan fighter jet in Ankara. Agency chief Haluk Gorgun said cooperation should strengthen both countries' industrial and technological capacities.\n\nA Turkish defence source told AFP talks focused on the fifth-generation Kaan and on Anka drones made by Turkish Aerospace. No deal was announced; the visit explored joint production possibilities, a step that could deepen Gulf-Turkish defence ties.",
-      "url": "https://www.annahar.com/arab-world/arabian-gulf/377760/تركيا-والسعودية-تسعيان-إلى-إنتاج-مشترك-لمقاتلات-ومسيرات"
+      "title": "Five killed in Gaza strikes",
+      "note": "Health ministry toll since Eisenkot took office reaches 49.",
+      "details": "Israeli strikes killed five people in Gaza on Wednesday, Gaza's health ministry said, bringing deaths since Prime Minister Gadi Eisenkot took office on 10 December to at least 49, including at least six children and four women. A ministry engineer was among Wednesday's dead, a day after a nurse was killed, which the ministry called a systematic pattern against medical staff.\n\nIsrael's military said it struck militants in several operations and did not immediately comment on the health ministry's allegations. The ministry says more than 1,800 Palestinians have been killed since the 2025 ceasefire, underlining how fragile it remains.",
+      "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/"
     },
     {
       "kind": "Politics",
       "day": "2026-12-23",
-      "title": "Aoun signs military grant",
-      "note": "25 million lira for every serving soldier and security member.",
-      "details": "President Joseph Aoun signed decree 4589 on Wednesday transferring budget reserve funds to the army, internal security forces, general security, state security, customs and parliament to cover a one-off grant of 25 million Lebanese pounds for every serving member of the military and security services.\n\nFinance Minister Yassine Jaber had announced the holiday grant in recognition of their sacrifices in difficult conditions. The finance ministry on Tuesday transferred public-sector and military salaries and retiree pensions to the central bank ahead of the holidays.",
-      "url": "https://www.annahar.com/lebanon/377754/لبنان--عون-يوقع-مرسوما-لصرف-منحة-25-مليون-ليرة-للعسكريين"
+      "title": "Trump weighs striking Iran",
+      "note": "Nothing urgent, he tells Israeli TV after Eisenkot talks.",
+      "details": "President Donald Trump said on Wednesday he is considering attacking Iran but sees no need for urgent action, telling Israel's Channel 12: I am considering it, but nothing is urgent and nothing will happen quickly. He praised his first meeting with Israeli Prime Minister Gadi Eisenkot as excellent and said Eisenkot matched his predecessor Benjamin Netanyahu on Iran.\n\nIsraeli officials said Iran dominated the talks in detail, and the two leaders agreed chemical weapons in Iran are a red line. Trump said Iran must not have weapons of mass destruction and called its regime dying, leaving further strikes possible but not imminent.",
+      "url": "https://www.annahar.com/international/united-states/377860/ترمب-يدرس-ضرب-إيران-على-ماذا-اتفق-مع-يزنكوت"
+    },
+    {
+      "kind": "Incident",
+      "day": "2026-12-23",
+      "title": "Peru landslide kills 54",
+      "note": "Sixty still missing after El Nino rains bury road vehicles.",
+      "details": "The death toll from a mud and rock avalanche on a road in south-eastern Peru rose to 54 on Wednesday, with 60 people still missing, officials said. The disaster struck on Monday night at San Gaban in Puno region, about 1,400 kilometres south-east of Lima, after heavy rain linked to the El Nino climate phenomenon buried and overturned vehicles in a riverbed.\n\nIt followed another mudslide days earlier in Huancavelica that killed 25 people. Rescuers and relatives are searching the mud and rocks, and officials called the situation very critical, warning the river had swept bodies away.",
+      "url": "https://www.arabnews.com/world/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino-3017557"
     },
     {
       "kind": "World",
       "day": "2026-12-23",
-      "title": "Ancient mosaic found",
-      "note": "2,400-year-old floor uncovered where Aristotle taught Alexander.",
-      "details": "Archaeologists in Greece have uncovered a huge mosaic, about 150 square metres, at Mieza in ancient Macedonia, where Aristotle taught the teenage Alexander the Great. Greece's culture ministry announced the find, at the royal educational and athletic complex near Naousa, at the end of this year's excavation season.\n\nDated to the mid-fourth century BC, the mosaic is made of thousands of small pebbles forming a rich garden of plant and geometric designs around a large white flower. It is among the finest artworks found from the classical Greek era.",
-      "url": "https://www.annahar.com/culture/377757/اكتشاف-فسيفسا-نادرة-عمرها-2400-عام-في-اليونان-حيث-علم-أرسطو-الإسكندر-الأكبر"
+      "title": "Brazil raids foil attack plot",
+      "note": "Network allegedly planned violence at Lula inauguration.",
+      "details": "Brazilian police launched raids across eight states on Wednesday against a network suspected of planning violent attacks on government institutions in Brasilia around President Luiz Inacio Lula da Silva's inauguration on 5 January. Police said intercepted messages showed suspects intended to travel to the capital, recruit participants and plan violence, and a homemade explosive device with gunpowder and nails was seized in Sao Paulo state.\n\nThe operation comes nearly four years after supporters of former president Jair Bolsonaro stormed government buildings after Lula's previous inauguration. Bolsonaro was later sentenced to 27 years for plotting a coup.",
+      "url": "https://www.arabnews.com/world/brazil-police-raid-network-suspected-of-planning-violent-attacks-during-lulas-inauguration-3017571"
+    },
+    {
+      "kind": "Politics",
+      "day": "2026-12-23",
+      "title": "Hasina plans Saturday return",
+      "note": "Exiled ex-PM to cross from India despite death sentence.",
+      "details": "Bangladesh's former prime minister Sheikh Hasina intends to return home from exile in India on Saturday via the Benapole-Petrapole land border, a political aide told AFP on Wednesday, predicting a historic welcome. Hasina, 79, was sentenced to death in absentia for crimes against humanity over the bloody crackdown during the 2024 uprising that toppled her; the UN says at least 1,400 people were killed.\n\nHer promised return has fuelled political debate and, since November, a wave of deadly political violence. Whether she actually crosses, and how authorities respond, could trigger major unrest.",
+      "url": "https://www.annahar.com/international/asia/377815/الشيخة-حسينة-تعتزم-العودة-إلى-بنغلادش-من-منفاها-في-الهند"
+    },
+    {
+      "kind": "Politics",
+      "day": "2026-12-23",
+      "title": "Pollard to lead UN briefly",
+      "note": "Caretaker chief from 1 January as Council stays divided.",
+      "details": "The United Nations was set on Wednesday to give final approval for senior official Catherine Pollard to run the organisation as caretaker secretary-general from 1 January, while the deeply divided Security Council keeps trying to agree on a permanent successor. The General Assembly was meeting to approve the Council's recommendation that Pollard serve for two months.\n\nAntonio Guterres steps down on 31 December after 10 years in the post. A caretaker arrangement is unusual and signals deadlock over the next UN chief at a moment of multiple wars and humanitarian crises.",
+      "url": "https://www.arabnews.com/world/un-set-to-give-final-approval-to-catherine-pollard-as-caretaker-secretary-general-3017574"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "UN chief warns over Cuba",
+      "note": "Guterres alarmed by rhetoric amid reports of US overthrow plan.",
+      "details": "UN Secretary-General Antonio Guterres is deeply concerned by escalating rhetoric against Cuba amid reports the United States could move to overthrow its government by force, his spokesman said on Wednesday, urging all sides to settle differences peacefully and respect international law. Washington announced military exercises near the island on Tuesday, raising tensions further.\n\nThe US has confronted Cuba since Fidel Castro's 1959 revolution and intensified pressure this year after the arrest of Venezuelan leader Nicolas Maduro, a key Cuban ally. President Miguel Diaz-Canel says Cuba seeks no military confrontation but will defend itself.",
+      "url": "https://www.annahar.com/international/377872/غوتيريش-يعرب-عن-قلقه-إزا-تصاعد-حدة-الخطاب-ضد-كوبا"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "Syria death sentences issued",
+      "note": "Court sentences fugitives in absentia for torture deaths.",
+      "details": "A Damascus criminal court handling transitional justice sentenced Jamal Mohammad Abbas to death in absentia on Wednesday for complicity in torture leading to death, a crime against humanity, Syria's state news agency reported. Two other fugitives, Hussam Abdul Razzaq Makhlouf and Alaa Ali Ibrahim, received life sentences on the same charge; the men are also accused of murder, torture and enforced disappearance.\n\nThe court's accountability office urged anyone with reliable information on the fugitives' whereabouts to inform authorities. The verdicts are a test of whether Syria's new justice process can reach suspects still in hiding.",
+      "url": "https://www.annahar.com/syria-news/377856/سوريا-أحكام-غيابية-بالإعدام-والمؤبد-في-حق-متوارين-عن-الأنظار"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "Taiz hospitals near collapse",
+      "note": "Fuel and medicines days from running out under siege.",
+      "details": "Hospitals in Yemen's besieged city of Taiz could run out of fuel and essential medicines within days, local officials warned on Wednesday, as Houthi forces block supplies. The deputy governor for health said insulin, albumin and surgical anaesthetics were completely depleted, putting about 8,000 diabetes patients and others needing surgery at risk.\n\nUN chief Antonio Guterres said a million people are trapped in Taiz and urged those with power to choose peace. The warning shows how the siege is turning a military standoff into a medical emergency for civilians.",
+      "url": "https://www.arabnews.com/middle-east/taiz-hospitals-days-from-running-out-of-fuel-medicine-officials-warn-as-houthi-siege-tightens-3017575"
+    },
+    {
+      "kind": "Politics",
+      "day": "2026-12-23",
+      "title": "Metn MPs demand road justice",
+      "note": "Eight deputies call roadblocks a red line before Christmas.",
+      "details": "The eight MPs of North Metn met on Wednesday over the road closures in Beirut and the Metn, demanding accountability for those who cut roads. They said they strongly support the army and security forces in imposing state authority and protecting citizens, and called blocking roads, attacking property and endangering people, especially on Christmas Eve, totally unacceptable.\n\nFreedom of expression is protected, they said, but cutting roads, intimidating citizens and disrupting their interests are not legitimate expression and require prosecution. Their statement adds Christian-area pressure on the government to act against the protest roadblocks.",
+      "url": "https://www.annahar.com/lebanon/politics/377821/نواب-المتن-يطالبون-بمحاسبة-المتورطين-بقطع-الطرقات-أمن-المواطنين-وحرية-تنقلهم-خط-أحمر"
+    },
+    {
+      "kind": "Sport",
+      "day": "2026-12-23",
+      "title": "Ansar snatch late win",
+      "note": "Hajj Malik Tall scores twice in 2-1 comeback at Abbassieh.",
+      "details": "Ansar came from behind to beat hosts Riyadi Abbassieh 2-1 on Wednesday in a postponed Lebanese Premier League match at Abbassieh, closing the first half of the season with a valuable win. Baba Cisse put the hosts ahead after 30 minutes, but Senegalese striker Hajj Malik Tall equalised in first-half stoppage time and scored the winner in the seventh minute of added time.\n\nThe brace took Tall to 12 goals, clear at the top of the scorers' chart, and gave Ansar three important points in the title race as the league's first phase ended.",
+      "url": "https://www.annahar.com/sports/football/377841/ترتيب-الدوري-اللبناني-لكرة-القدم-بعد-نهاية-مرحلة-الذهاب"
     }
   ]
 }
