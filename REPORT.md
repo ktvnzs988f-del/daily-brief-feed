@@ -4,7 +4,9 @@ Written by `check.py` after each push. What to do with it is in `RULES.md`.
 
 ## news.json
 
-No problems.
+**Fix**
+
+- Pakistan: 19 militants dead (`items`): the url does not start with https://
 
 ## ai.json
 
