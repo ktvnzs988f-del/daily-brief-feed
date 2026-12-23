@@ -1,95 +1,95 @@
 {
-  "at": "2026-12-22T19:58:15Z",
+  "at": "2026-12-23T19:57:03Z",
   "posts": [
     {
       "day": "2026-12-22",
-      "title": "FTC sues Roblox over child safety",
-      "note": "Regulators allege parental controls were misrepresented.",
-      "details": "The US Federal Trade Commission, joined by Pennsylvania and Utah, has sued Roblox and chief executive David Baszucki in federal court in Utah. The complaint alleges the company misled parents about controls meant to limit who children can interact with or switch chat off, and says text chat is unfiltered in many places. It also criticises voice chat safeguards for younger teens. Roblox says it disagrees with the claims, pointing to its privacy certification and age checks before chatting. The case adds to state lawsuits over child safety on the platform.",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "source": "TechCrunch",
-      "kind": "company",
-      "simple": "US regulators are suing Roblox, saying its safety controls for children were not as strong as parents were told. Roblox disputes this, and the case could force clearer controls or changes to how children chat."
-    },
-    {
-      "day": "2026-12-22",
-      "title": "iOS 26 security updates appear ended",
-      "note": "iPhone users may need iOS 27 for new security fixes.",
-      "details": "Apple appears to have stopped issuing security updates for iPhones still running iOS 26, according to MacRumors. Apple released iOS 27.3.1 for iPhone 11 and later and iOS 18.7.13 for older models, both fixing a flaw that could let an attacker intercept network traffic, but for a second week there was no matching iOS 26 release. The last listed iOS 26 update arrived on November 9. Older iPads that cannot run iPadOS 27 still received the fix. Apple has not confirmed the change, so whether iOS 26 is fully finished remains open.",
-      "url": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/",
-      "source": "MacRumors",
+      "title": "iOS 27.3.1 fixes targeted iPhone flaw",
+      "note": "Apple says the backup flaw may have been used in a sophisticated attack.",
       "kind": "platform",
-      "simple": "Apple seems to have stopped security fixes for iPhones still on iOS 26, while newer and older systems got one. If your iPhone can update to iOS 27, staying on iOS 26 may leave known holes unpatched."
-    },
-    {
-      "day": "2026-12-22",
-      "title": "Apple posts App Store violation notice",
-      "note": "South Korea ordered Apple to publish the corrective notice.",
-      "details": "Apple has posted a government-mandated statement on its South Korean website saying its App Store practices violated the country's Telecommunications Business Act. The Korea Media and Communications Commission issued a corrective order on December 19, finding Apple abused its bargaining power by imposing a specific payment method, unfairly delaying app reviews, and discriminating between domestic and foreign developers in commissions charged. The notice sits prominently on Apple's Korean App Store page and was also published as a standalone story. What further changes Apple must make in Korea is not yet clear.",
-      "url": "https://www.macrumors.com/2026/12/22/apple-app-store-violations-on-website/",
-      "source": "MacRumors",
-      "kind": "company",
-      "simple": "South Korea made Apple publish a notice admitting App Store rule breaches over payments, app reviews and developer fees. It is a public rebuke, though what Apple must change next is still unclear."
-    },
-    {
-      "day": "2026-12-22",
-      "title": "Rumored: iPhone 18 drops camera plateau",
-      "note": "A leaker says separate lenses would be cheaper to build.",
-      "details": "Dummy models of the iPhone 18 seen last week show two rear lenses protruding separately from the back, with no raised camera plateau, per leaker Fixed Focus Digital via 9to5Mac. The leaker suggests the change is a cost-cutting measure: a plateau requires the glass back to be sculpted into a three-dimensional curve, while separate lenses need only two cutouts in a flat glass panel, which is cheaper to manufacture. Neither leaks nor dummy models are reliable proof of Apple's plans, and Apple has said nothing, so the design remains unconfirmed.",
-      "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
       "source": "9to5Mac",
-      "kind": "rumor",
-      "simple": "Unconfirmed: the next iPhone may drop the raised camera area and use two separate lenses to save manufacturing cost. Nothing is official, so there is nothing to act on yet."
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+      "details": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to fix an iPhone backup flaw that the company says may have been used in an “extremely sophisticated attack” against specific individuals. The wording points to a targeted campaign rather than a mass attack on ordinary users, but the fix is now available to everyone through the point update. Because Apple links the flaw to real-world exploitation, installing the update promptly is the prudent step for supported iPhones and iPads.",
+      "simple": "Apple released a small iPhone and iPad update that closes a backup flaw possibly used against specific people. Install it soon, because Apple links the flaw to a real, sophisticated attack."
     },
     {
-      "day": "2026-12-22",
-      "title": "AT&T breach to cost $371 million",
-      "note": "The settlement includes $177 million for customers.",
-      "details": "AT&T's 2024 data breach, in which hackers obtained personal data for almost all of the carrier's customers, is set to cost the company $371 million in total. The stolen records included phone numbers and logs of who contacted whom by call or text over six months in 2022, plus cell site identifiers for some records that can indicate location. Following a Federal Communications Commission investigation, AT&T agreed to invest $120 million in cybersecurity improvements and pay $74 million in settlements to federal and state governments, alongside $177 million in customer compensation.",
-      "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
-      "source": "9to5Mac",
-      "kind": "company",
-      "simple": "AT&T will pay heavily for a 2024 hack that exposed nearly all customers' phone records, including money for customers and security upgrades. It underlines how sensitive call records are, even without message contents."
-    },
-    {
-      "day": "2026-12-22",
-      "title": "Arc browser shuts down today",
-      "note": "Accounts are being deactivated; data deleted within 30 days.",
-      "details": "The Browser Company is shutting down its Arc web browser for Mac and Windows today to focus on its AI-powered successor, Dia, according to MacRumors. The company says all Arc accounts will be deactivated today and associated personal data deleted within 30 days. Arc Search for iPhone will continue to work, although it lost tab syncing and AI features last month. Arc built a loyal following for its sidebar tabs and workspaces, so its closure pushes those users to export what they need and move to another browser.",
-      "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
-      "source": "MacRumors",
-      "kind": "company",
-      "simple": "The Arc browser on Mac and Windows is closing today, with accounts switched off and personal data deleted within a month. Anyone still using Arc needs to move their tabs and bookmarks elsewhere now."
-    },
-    {
-      "day": "2026-12-22",
-      "title": "Uber and WeRide test in London",
-      "note": "Self-driving vehicles will begin mapping and testing there.",
-      "details": "Uber says Chinese autonomous vehicle developer WeRide will begin mapping and testing self-driving vehicles in London, expanding their multi-city partnership. WeRide is expected to bring its GXR autonomous vehicles to the city in the coming weeks as part of the UK government's self-driving vehicle trials. London does not yet have a commercial robotaxi service, and several rivals, including Waymo, Wayve, Baidu and Pony.ai, are also testing there. Uber and WeRide already run robotaxi services in Abu Dhabi and Dubai and plan more cities by 2030.",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "source": "TechCrunch",
-      "kind": "company",
-      "simple": "Uber's partner WeRide will start testing self-driving cars in London, joining several rivals already there. London has no commercial robotaxi service yet, so this is groundwork rather than rides you can book."
-    },
-    {
-      "day": "2026-12-22",
-      "title": "SAP in talks to buy Pigment",
-      "note": "The French startup was valued at $2.3 billion in October.",
-      "details": "SAP is in exclusive talks to acquire Pigment, a French startup developing artificial intelligence software for enterprises, according to Bloomberg. Pigment was valued at $2.3 billion in an October financing round, and the deal would be the biggest under SAP chief executive Klein. No agreement has been announced, and the price and terms are unknown, so the talks could still fall through. If completed, the acquisition would deepen SAP's push into AI tools for business planning and finance teams.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
-      "source": "Bloomberg Technology",
-      "kind": "company",
-      "simple": "German software giant SAP is reportedly negotiating to buy French startup Pigment, which makes AI planning software for companies. No deal is signed yet, so nothing changes for customers today."
-    },
-    {
-      "day": "2026-12-21",
-      "title": "SpaceX recovers whole Starship",
-      "note": "Both parts were recovered in one mission for the first time.",
-      "details": "SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission, according to Bloomberg. Recovering the booster and the spacecraft together is central to SpaceX's goal of rapidly reusing the full system rather than discarding hardware after each flight. The test marks a major step toward cheaper, more frequent heavy-lift launches, although regular commercial operations and crewed missions still depend on further testing and regulatory approval.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch",
-      "source": "Bloomberg Technology",
+      "day": "2026-12-23",
+      "title": "Tesla delivers first private Cybercab",
+      "note": "The two-seat robotaxi has no steering wheel or pedals.",
       "kind": "launch",
-      "simple": "SpaceX recovered both halves of its giant Starship rocket in one test for the first time. Reusing the whole rocket could make future launches much cheaper, though regular flights still need more testing."
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "details": "Tesla has delivered its first Cybercab to a private customer, marking the company's first sale of the two-seater robotaxi to an individual buyer. The vehicle has neither a steering wheel nor pedals, so it depends entirely on Tesla's self-driving system. The delivery comes while a federal investigation continues into whether the Cybercab meets safety standards. That makes the handover a milestone for Tesla's robotaxi ambitions, but also one unfolding under active regulatory scrutiny in the United States.",
+      "simple": "Tesla handed its first steering-wheel-free Cybercab robotaxi to a private buyer, a first for the company. It matters because regulators are still investigating whether the vehicle meets safety standards."
+    },
+    {
+      "day": "2026-12-23",
+      "title": "China weighs rare earth export curbs",
+      "note": "Beijing is reportedly responding to US limits on advanced AI chips.",
+      "kind": "company",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+      "details": "Beijing is considering broad new export curbs on rare earths in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter. Rare earths are essential inputs for electronics, electric vehicles and defence equipment, so wider restrictions could ripple through global supply chains. No final decision was reported, and the scope of any curbs remains unclear. The move would escalate the technology trade dispute between China and the United States.",
+      "simple": "China is reportedly considering tighter rare earth exports after US moves to limit its access to advanced AI chips. Nothing is decided yet, but curbs could affect electronics and electric vehicle supply chains."
+    },
+    {
+      "day": "2026-12-23",
+      "title": "Apple seeks dismissal of OpenAI suit",
+      "note": "Apple says OpenAI has not identified secrets actually shared.",
+      "kind": "company",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/23/apple-asks-to-dismiss-trade-secrets-countersuit/",
+      "details": "Apple has asked a federal judge to dismiss OpenAI's countersuit accusing it of stealing confidential plans for new AI devices. Apple sued OpenAI in July over alleged use of its trade secrets in hardware development; OpenAI denied the claims and countersued last month, centring on a former Apple employee who returned after six months at OpenAI. In its 18 December motion, Apple argues OpenAI described six files in detail but did not explain which trade secrets, if any, were shared in a July presentation.",
+      "simple": "Apple asked a judge to throw out OpenAI's countersuit over alleged stolen AI device secrets. The fight matters because both companies are racing to build new AI hardware."
+    },
+    {
+      "day": "2026-12-23",
+      "title": "Rumored: iPhone 20 Pro redesign cut back",
+      "note": "Glass cracking during assembly reportedly ended the bolder design.",
+      "kind": "rumor",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/",
+      "details": "Apple scaled back the iPhone 20 Pro redesign after screws caused glass on an early version to crack during assembly, Bloomberg's Mark Gurman suggested on the Power On podcast, via MacRumors. Designers had reportedly proposed using glass for enclosure parts normally made of metal, but fastening the panels together proved a mass-production obstacle and the design was abandoned early. Apple is now expected to keep a narrow strip of metal between the front and rear glass panels on the anniversary model.",
+      "simple": "Unconfirmed: Apple may have dropped a bolder all-glass iPhone 20 Pro design because screws cracked the glass during assembly. Nothing to act on now; the anniversary phone is still far from launch."
+    },
+    {
+      "day": "2026-12-23",
+      "title": "Rumored: Camera AirPods as flagship AI",
+      "note": "Low-resolution cameras would help Siri identify nearby objects.",
+      "kind": "rumor",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device/",
+      "details": "Apple is counting on AirPods with built-in cameras to become its “flagship AI device”, Bloomberg's Mark Gurman said on the Power On podcast, via MacRumors. The low-resolution cameras would not take photos or record video; instead Siri would use them to identify nearby objects and landmarks, such as alerting a shopper when they reach a particular item in a supermarket aisle. Gurman predicted the model would be a hit because so many people already own AirPods, and he discussed it alongside the iPhone 20 Pro and Apple's first smart glasses for 2027.",
+      "simple": "Unconfirmed: future AirPods may carry small cameras so Siri can recognise objects around you and help in shops. There is nothing to buy or set up yet; this is one analyst's expectation."
+    },
+    {
+      "day": "2026-12-23",
+      "title": "Rumored: OLED iPad Air in early 2027",
+      "note": "Apple reportedly rejected BOE's split-production plan for panels.",
+      "kind": "rumor",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/23/apple-rejects-boe-ipad-air-plan/",
+      "details": "Apple still plans to launch 11-inch and 13-inch iPad Air models with OLED displays in the first half of 2027, according to ZDNet Korea via MacRumors. The report says Apple rejected BOE's proposal to split production of the 11-inch panels between two factories in China, after yields at the newer Chengdu facility remained low. Samsung Display is expected to supply all 13-inch panels and could share 11-inch orders with BOE, which is now seeking approval to use its Chongqing plant alone.",
+      "simple": "Unconfirmed: the next iPad Air may switch to brighter OLED screens in the first half of 2027. If you can wait to upgrade, the display change could be worth holding out for."
+    },
+    {
+      "day": "2026-12-23",
+      "title": "Rumored: iPhone Duo 2 gets camera plateau",
+      "note": "A prototype reportedly mirrors the iPhone 18 Pro camera layout.",
+      "kind": "rumor",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
+      "details": "Apple is testing a redesigned camera bump for the second-generation iPhone Duo, according to the Chinese leaker known as Fixed Focus Digital, via MacRumors. The leaker said the rear camera plateau on a Duo 2 prototype resembles the one on the iPhone 18 Pro, but did not say whether it adds a third rear camera or a LiDAR scanner. The current Duo has 48-megapixel Main and Ultra Wide cameras side by side, while Bloomberg's Mark Gurman has reported that adding a Telephoto camera is a priority for future Duo models.",
+      "simple": "Unconfirmed: the next iPhone Duo may borrow the iPhone 18 Pro's camera plateau design. It is only a prototype report, so there is nothing to act on today."
+    },
+    {
+      "day": "2026-12-23",
+      "title": "Rumored: Touchscreen MacBook Pro slow",
+      "note": "The OLED touchscreen models reportedly carry a $400 premium.",
+      "kind": "rumor",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/23/touchscreen-macbook-pro-off-to-slow-start/",
+      "details": "Sales of Apple's MacBook Pro models with OLED touchscreens have been sluggish since their debut last month, according to ZDNet Korea via MacRumors, which also cited weak demand for the OLED iPad Pro. Apple kept the existing 14-inch and 16-inch mini-LED models in the lineup alongside the touchscreen versions, and both offer the same M5 Pro and M5 Max chips. In the United States the PROLED XDR touchscreen display adds $400 to the starting price, a premium that may be limiting uptake despite the thinner, lighter design.",
+      "simple": "Unconfirmed: Apple's touchscreen MacBook Pro may be selling slowly, possibly because it costs $400 more than the standard model. Nothing to act on unless you were choosing between the two versions."
     }
   ]
 }
