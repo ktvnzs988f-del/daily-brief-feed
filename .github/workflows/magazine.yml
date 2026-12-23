@@ -1,0 +1,49 @@
+name: Gather the day
+
+# The evening magazine of the app: all that was written today, in days/<day>.json. No AI. Before 20:00 in Paris it does nothing.
+on:
+  push:
+    branches: [main]
+    paths: [news.json, ai.json, insights.json, tech.json, paris.json, music.json, releases.json, playstation.json, magazine.py]
+  schedule: # in case the last push was missed; two hours of UTC, for summer and winter time
+    - cron: "22 19,20 * * *"
+    - cron: "37 19,20 * * *"
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "A day to gather again, YYYY-MM-DD (empty: today)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: magazine
+
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Gather
+        env:
+          DAY: ${{ inputs.day }}
+        run: python3 magazine.py ${DAY:+--day "$DAY"}
+      - name: Save
+        run: |
+          [ -d days ] || exit 0
+          git add days
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Gather the day"
+          for i in 1 2 3 4 5; do
+            git push -q && exit 0
+            sleep $((i * 2))
+            git pull -q --rebase
+          done
+          exit 1
