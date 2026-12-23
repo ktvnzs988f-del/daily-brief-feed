@@ -97,3 +97,7 @@ The feed tasks now run on round times (Europe/Paris), same frequencies: NextWatc
 ## Entry 15 — Health last-run tokens and schedule texts (23 Dec 2026)
 
 health.json tasks now carry "last_run_tokens": recorded input+output tokens of the task's last completed run, as a whole number, or null. A run cannot know its own final total while running, so a just-finished run may briefly show null; it is backfilled by a later patch and recomputed every Monday. Null means not recorded yet, never zero — display it as a dash or hide it, do not show 0. Also, every task's "schedule" text now matches the clean run times from entry 14 (for example paris "Daily 07:15", insights "Daily 08:00"); read display times from "schedule" as before.
+
+## Entry 16 — Health previous-run tokens (23 Dec 2026)
+
+health.json tasks now also carry "previous_run_tokens": recorded input+output tokens of the completed run immediately before the last one, as a whole number, or null if there is no such run or it is not recorded yet. "last_run_tokens" and "previous_run_tokens" always describe two different runs, one right after the other, so the app can show the change between the last two runs. When a run has just finished, last_run_tokens may briefly be null while previous_run_tokens already holds the run before it. Null means none/not recorded yet, never zero — display it as a dash or hide it, do not show 0.
