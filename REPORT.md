@@ -24,9 +24,7 @@ No problems.
 
 ## playstation.json
 
-**Check**
-
-- Cast n Chill is gone from `upcoming`, but it comes out 2026-12-21. Put it back, unless it was cancelled or is not confirmed for PS5 or PS4
+No problems.
 
 ## tech.json
 
