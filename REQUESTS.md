@@ -93,3 +93,7 @@ harmless.
 ## Entry 14 — Clean run schedule (23 Dec 2026)
 
 The feed tasks now run on round times (Europe/Paris), same frequencies: NextWatch 06:30/06:45, releases/onthisday/idea 07:00, paris 07:15, news 07:30/14:30/21:00, ai+music 07:45 (ai also 21:00), insights 08:00, playstation Mon/Wed/Fri 08:00 + Wed 19:00, paris refreshes 10:45/17:45, tech 21:00, health Mondays 08:30. health.json next_run values follow these times. No file formats changed; if the app shows expected update times anywhere, use these.
+
+## Entry 15 — Health last-run tokens and schedule texts (23 Dec 2026)
+
+health.json tasks now carry "last_run_tokens": recorded input+output tokens of the task's last completed run, as a whole number, or null. A run cannot know its own final total while running, so a just-finished run may briefly show null; it is backfilled by a later patch and recomputed every Monday. Null means not recorded yet, never zero — display it as a dash or hide it, do not show 0. Also, every task's "schedule" text now matches the clean run times from entry 14 (for example paris "Daily 07:15", insights "Daily 08:00"); read display times from "schedule" as before.
