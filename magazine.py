@@ -153,11 +153,17 @@ def playstation(before, found):
     out["new"] = [g for g in items(now, "upcoming") if name(g) not in old][:8]
     out["dated"] = [{**g, "was": old[name(g)].get("release") or old[name(g)].get("window") or ""} for g in items(now, "upcoming")
                     if name(g) in old and g.get("release") and g["release"] != old[name(g)].get("release")][:8]
-    plus = {name(g) for key in ("monthly_games", "announced_next", "extra_catalog") for g in items(before, key)}
-    out["plus"] = [{**g, "list": key} for key in ("announced_next", "monthly_games", "extra_catalog") for g in items(now, key) if name(g) not in plus][:12]
-    top, was = items(now, "top_games"), items(before, "top_games")
-    if top and was and name(top[0]) != name(was[0]):
-        out["first"] = {**top[0], "was": was[0]["title"]}
+    # Announced for next month, then again on the day they can be claimed; what joined Extra
+    was = {key: {name(g) for g in items(before, key)} for key in ("monthly_games", "announced_next", "extra_catalog")}
+    known = {"announced_next": was["announced_next"] | was["monthly_games"], "monthly_games": was["monthly_games"], "extra_catalog": was["extra_catalog"]}
+    out["plus"] = [{**g, "list": key} for key in known for g in items(now, key) if name(g) not in known[key]][:24]
+    # The top 10: a new number one, what came in and what rose
+    top, old_top = items(now, "top_games"), items(before, "top_games")
+    if top and old_top:
+        if name(top[0]) != name(old_top[0]):
+            out["first"] = {**top[0], "was": old_top[0]["title"]}
+        ranks = {name(g): n for n, g in enumerate(old_top, 1)}
+        out["chart"] = [{**g, "rank": n, "from": ranks.get(name(g), 0)} for n, g in enumerate(top, 1) if n < ranks.get(name(g), 99)]
     return {k: v for k, v in out.items() if v}
 
 
