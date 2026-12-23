@@ -1,0 +1,617 @@
+{
+ "at": "2026-12-23T23:16:04Z",
+ "day": "2026-12-23",
+ "waiting": [],
+ "news": [
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "Ukraine toll rises to 19",
+   "note": "Red Cross offices hit in Kyiv hours before Christmas truce.",
+   "details": "Russian missile and drone attacks killed at least 19 people across Ukraine by Wednesday afternoon, up from 14 reported earlier, hours before a 48-hour Christmas ceasefire was due to begin at 21:00 GMT. Five people died when a missile hit a road in Kyiv, nine were killed in Zaporizhzhia, and a drone struck the clearly marked Kyiv offices of the International Committee of the Red Cross, injuring one staff member.\n\nPresident Volodymyr Zelenskiy said Russia fired 76 missiles and more than 240 drones overnight, hitting energy, water and heating facilities. The Kremlin said it would observe the truce if Kyiv did, making the coming hours a test of the holiday ceasefires.",
+   "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl?cid=external-feeds_iluminar_meta"
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-23",
+   "title": "Israel hits Bekaa site",
+   "note": "Missile site near Janta struck to stop Hezbollah rebuilding.",
+   "details": "Israeli warplanes struck components of a Hezbollah military site near Janta in Lebanon's Bekaa Valley on Wednesday, the Israeli military said, after its intelligence detected activity by the group's operatives there. Lebanon's state news agency reported two raids on the al-Shaara area, with no casualties mentioned.\n\nIsrael said the underground site was previously used to produce missiles and strategic weapons and has been struck repeatedly during the war. The strike, deep inside Lebanon on the same day as mass protests in Beirut, shows the ceasefire remains fragile while Hezbollah refuses to disarm.",
+   "url": "https://www.jfeed.com/middleeast/idf-strikes-hezbollah-site-janta-bekaa"
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-23",
+   "title": "Three tankers hit off Basra",
+   "note": "Drone attacks set one ablaze; Qatar condemns LNG ship strike.",
+   "details": "Three oil tankers were hit in drone attacks south of Iraq's Basra port on Wednesday, security and port sources said, in an escalation of strikes on shipping in Iraqi waters. One vessel caught fire, another had minor damage, and no casualties were reported. Separately, Qatar condemned Iran for targeting the jointly owned liquefied natural gas tanker Al Shamal in the Gulf, calling it a hostile act and a threat to energy supplies.\n\nThe attacks come as Iraq's prime minister tries to curb Iran-backed armed groups, days after Tehran blamed Washington for killing Revolutionary Guards members in Iraq. More tanker strikes risk Iraqi oil exports and Gulf shipping.",
+   "url": "https://www.annahar.com/arab-world/arabian-levant/377845/استهداف-ناقلات-النفط-قبالة-مينا-البصرة-لجنة-تحقيق-الهجمات-من-خارج-العراق"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-22",
+   "title": "Trump: no Iran plan yet",
+   "note": "Eisenkot agrees Syria dialogue after first Trump meeting.",
+   "details": "After their first face-to-face meeting in Florida, President Donald Trump said he and Israeli Prime Minister Gadi Eisenkot have no immediate plan for new military action against Iran. Eisenkot said the two agreed to a dialogue on Syria, though its structure is undecided, and ruled out an Israeli troop withdrawal before satisfactory security arrangements.\n\nTrump said he believed Israel would return territory to Syria and backed Israel against Hamas if it refuses to disarm. The meeting opens a possible diplomatic path on Iran, Gaza and Syria, but none of the hard terms is settled yet.",
+   "url": "https://www.reuters.com/world/middle-east/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump-2026-12-23/"
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-23",
+   "title": "Hezbollah blocks Beirut roads",
+   "note": "Airport road shut, Christmas tree burned in Martyrs' Square.",
+   "details": "Hezbollah supporters blocked major roads in Beirut and other regions on Wednesday morning, including the airport road, the Ring Bridge and the Tayouneh and Galerie Semaan intersections, with closures also reported in the Bekaa. A Christmas tree in Martyrs' Square was burned at dawn; Hezbollah blamed a fifth column.\n\nThe protests, now in their 23rd day, oppose the cabinet decision to refer the Dahr al-Baidar explosives case to the Judicial Council. The closures hit holiday travel, with travellers seen walking along the airport road.",
+   "url": "https://www.annahar.com/lebanon/377604/قطع-الطرقات-في-عدد-من-المناطق-اللبنانية"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-23",
+   "title": "France moves election up",
+   "note": "Presidential rounds now 11 and 25 April, avoiding May Day.",
+   "details": "France brought its presidential election forward by a week on Wednesday: the first round will be held on 11 April and the runoff on 25 April, the Elysee said, instead of 18 April and 2 May. Candidates, especially on the right, had complained the runoff would fall the day after the 1 May Labour Day holiday, when unions hold street protests.\n\nInterior Minister Laurent Nunez said most political parties backed the change after consultation. More than 30 candidates seek to succeed President Emmanuel Macron, so the new dates also bring forward endorsement and voter-registration deadlines.",
+   "url": "https://www.reuters.com/world/france-moves-presidential-election-rounds-forward-2026-12-23/"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "Salam vows protest arrests",
+   "note": "Widest Hezbollah roadblocks in weeks; PM orders prosecution.",
+   "details": "Hezbollah supporters blocked roads across Beirut, its Christian suburbs and the Bekaa on Wednesday in what security sources called the widest mobilisation in over three weeks of protests. Prime Minister Nawaf Salam held emergency security and judicial meetings and ordered strict action against rioters and faster prosecution.\n\nThe protests, since 1 December, demand reversal of the decision to send the Dahr al-Baidar explosives case to the Judicial Council and of March's ban on Hezbollah's military activities. The government says it will not reverse course and wants a state monopoly on arms.",
+   "url": "https://www.reuters.com/world/middle-east/hezbollah-steps-up-anti-government-protests-lebanon-2026-12-23/"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-22",
+   "title": "Beirut blast: 50+ accused",
+   "note": "Ex-PM Diab among officials accused of murder by judge.",
+   "details": "Judge Tarek Bitar's indictment over the 2020 Beirut port blast accuses more than 50 former officials of murder and other offences, including then-prime minister Hassan Diab, former army chief Jean Kahwaji and former ministers Ali Hassan Khalil, Ghazi Zaiter and Youssef Fenianos. It cites killing with intent where officials foresaw the risk and accepted it.\n\nThe blast killed more than 220 people after 2,750 tonnes of ammonium nitrate were poorly stored at the port. The indictment reportedly rules out a deliberate explosion. Parliament must decide how immune officials can be tried.",
+   "url": "https://www.reuters.com/world/beirut-blast-indictment-accuses-more-than-50-former-officials-murder-2026-12-22/"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "15 held over Kola shooting",
+   "note": "Evening protest cuts Qasqas road over the arrests in Beirut.",
+   "details": "Fifteen people are detained over Sunday's Kola shooting in Beirut, in which Hezbollah supporter Hassan Mokdad was killed, a judicial source told An-Nahar on Wednesday, denying any had been released. State Security also announced arresting a suspect on Tuesday. In the evening, youths from Tariq al-Jdideh cut the Qasqas road to protest arrests of local men over the incident, and a scuffle was reported.\n\nThe shooting happened as protesters left a mass Hezbollah rally against referring the Dahr al-Baidar explosives case to the Judicial Council. The arrests, and anger at them, risk turning the standoff sectarian.",
+   "url": "https://www.annahar.com/lebanon/politics/377844/مرجع-قضائي-لـ-النهار-15-موقوفا-في-حادثة-الكولا-وتعليمات-بتوقيف-فنيانوس"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "Finland shoots down drone",
+   "note": "Fighter jets tracked suspected drone before firing near noon.",
+   "details": "Finnish fighter jets shot down a suspected drone that had entered Finland's airspace on Wednesday, the air force said. The F/A-18 Hornets tracked the likely unmanned aircraft for a long time before firing at 11:55 local time over Havukkamaki, about 20 kilometres north-east of Pihtipudas, where risk to civilians was lowest.\n\nAuthorities cordoned off the area to search for wreckage and asked the public to stay away. Where the drone came from, its type and who launched it were not disclosed, and the border guard is investigating a suspected airspace violation.",
+   "url": "https://www.csi.com/news/world/story/0001/20261223/603278f644684531da03dd1a8e61dfe6"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-22",
+   "title": "Russian strikes kill 10",
+   "note": "Kyiv and Zaporizhzhia hit hours before Christmas truce.",
+   "details": "Russian ballistic missiles hit Kyiv on Tuesday evening, killing at least one person and disrupting power and heating, while a nearly three-hour barrage on Zaporizhzhia killed at least six and wounded nine, including a child, Ukrainian officials said. Three more people were killed in the Dnipropetrovsk region.\n\nThe attacks came less than two days before the first of three agreed holiday ceasefires begins late Wednesday GMT. Both sides have pledged to observe the truces, but the strikes underline how fragile the pause will be.",
+   "url": "https://philippinedailypost.com/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "Five killed in Gaza strikes",
+   "note": "Health ministry toll since Eisenkot took office reaches 49.",
+   "details": "Israeli strikes killed five people in Gaza on Wednesday, Gaza's health ministry said, bringing deaths since Prime Minister Gadi Eisenkot took office on 10 December to at least 49, including at least six children and four women. A ministry engineer was among Wednesday's dead, a day after a nurse was killed, which the ministry called a systematic pattern against medical staff.\n\nIsrael's military said it struck militants in several operations and did not immediately comment on the health ministry's allegations. The ministry says more than 1,800 Palestinians have been killed since the 2025 ceasefire, underlining how fragile it remains.",
+   "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-23",
+   "title": "Nigeria gunmen kill 25",
+   "note": "Firewood collectors ambushed in Zamfara; Amnesty says 28 dead.",
+   "details": "Criminal gangs killed at least 25 people and injured six in an attack on firewood collectors in northern Nigeria's Zamfara state, police told AFP on Wednesday. The victims were ambushed in the bush near Kunchin Kalgo village in Tsafe district on Sunday; 24 died on the spot and one later in hospital.\n\nAmnesty International put the toll higher, at 28 killed and 11 injured, and many people were still unaccounted for. Zamfara has suffered years of bandit raids and kidnappings, and violence is rising ahead of national elections next month.",
+   "url": "https://www.nampa.org/text/23097193"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "Pakistan strikes kill 12",
+   "note": "Taliban say homes hit in Paktika, mostly women and children.",
+   "details": "Pakistan bombed three civilian homes in Afghanistan's Paktika province early Wednesday, killing at least 12 people and injuring about 20, most of them women and children, the Afghan Taliban government said, citing initial reports. Pakistan had not immediately commented, and the toll was not independently verified.\n\nIt was the second Pakistani strike inside Afghanistan this month. Islamabad says Kabul was involved in the 4 December attack on the Reko Diq mine that killed eight, a claim that has sharply raised tensions between the neighbours.",
+   "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+  },
+  {
+   "kind": "Death",
+   "day": "2026-12-22",
+   "title": "Clint Eastwood dies at 96",
+   "note": "Dirty Harry star and Oscar-winning director dies naturally.",
+   "details": "Clint Eastwood, who defined screen machismo as Dirty Harry and in westerns before becoming an Oscar-winning director, has died at 96, his family spokesperson confirmed, saying he died of natural causes. Born in San Francisco in 1930, he moved from acting to directing films that won Academy Awards.\n\nTributes came from actors and directors including Morgan Freeman, Viola Davis and Arnold Schwarzenegger. His death closes one of Hollywood's longest careers, spanning more than seven decades in front of and behind the camera.",
+   "url": "https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "Trump weighs striking Iran",
+   "note": "Nothing urgent, he tells Israeli TV after Eisenkot talks.",
+   "details": "President Donald Trump said on Wednesday he is considering attacking Iran but sees no need for urgent action, telling Israel's Channel 12: I am considering it, but nothing is urgent and nothing will happen quickly. He praised his first meeting with Israeli Prime Minister Gadi Eisenkot as excellent and said Eisenkot matched his predecessor Benjamin Netanyahu on Iran.\n\nIsraeli officials said Iran dominated the talks in detail, and the two leaders agreed chemical weapons in Iran are a red line. Trump said Iran must not have weapons of mass destruction and called its regime dying, leaving further strikes possible but not imminent.",
+   "url": "https://www.annahar.com/international/united-states/377860/ترمب-يدرس-ضرب-إيران-على-ماذا-اتفق-مع-يزنكوت"
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-23",
+   "title": "North airport first flight",
+   "note": "Qlayaat's inaugural commercial service lands in Cairo.",
+   "details": "Lebanon's Rene Mouawad Airport at Qlayaat in the north handled its first commercial flight on Wednesday, an inaugural Mada Airways service to Cairo that arrived the same day, giving Lebanon a second international airport after decades with only Beirut. The round trip carried ministers, lawmakers, officials and journalists.\n\nThe airport received a conditional, phased licence on 17 December, initially for aircraft up to 39 tonnes and one aircraft on the apron at a time. Regular schedules, fares and routes to Istanbul and Amman are planned but still to be proven.",
+   "url": "https://www.arabnews.com/middle-east/lebanon-launches-inaugural-flight-from-countrys-second-airport-3017502"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "Pakistan: 19 militants dead",
+   "note": "Islamabad disputes Kabul's claim that 12 civilians were killed.",
+   "details": "Pakistan said its airstrikes in Afghanistan's Paktika province killed 19 militants, including wanted commanders, and destroyed weapons and ammunition at hideouts of the Pakistani Taliban and allies. Information Minister Attaullah Tarar said the targets were hit with precision and precautions taken to avoid civilian harm.\n\nAfghan officials gave a sharply different account: 12 civilians, mostly women and children, killed in homes in Barmal district and about 20 wounded. Neither toll has been independently verified. It was Pakistan's second strike inside Afghanistan this month, deepening tensions.",
+   "url": "https://thediplomaticinsight.com/pakistan-carries-out-airstrikes-against-militant-hideouts-afghanistan-kills-19/"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-23",
+   "title": "Peru landslide kills 54",
+   "note": "Sixty still missing after El Nino rains bury road vehicles.",
+   "details": "The death toll from a mud and rock avalanche on a road in south-eastern Peru rose to 54 on Wednesday, with 60 people still missing, officials said. The disaster struck on Monday night at San Gaban in Puno region, about 1,400 kilometres south-east of Lima, after heavy rain linked to the El Nino climate phenomenon buried and overturned vehicles in a riverbed.\n\nIt followed another mudslide days earlier in Huancavelica that killed 25 people. Rescuers and relatives are searching the mud and rocks, and officials called the situation very critical, warning the river had swept bodies away.",
+   "url": "https://www.arabnews.com/world/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino-3017557"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-23",
+   "title": "French media cyberattack",
+   "note": "About 40 outlets' subscriber data at risk via provider Opper.",
+   "details": "A wave of cyberattacks has hit numerous French media outlets in recent days, at times making sites inaccessible or disrupting operations, Le Monde reported on Wednesday. Subscription provider Opper said about 40 of its French clients were affected, putting subscriber information at risk at titles including Charlie Hebdo, L'Humanite, Le Point and L'Express.\n\nL'Humanite said subscription and billing data was copied without authorisation and reset reader passwords. The incidents appear separate from the press-card commission breach that leaked thousands of journalists' personal data, raising fresh fears of scams and doxing.",
+   "url": "https://www.lemonde.fr/en/pixels/article/2026/12/23/cyberattacks-hit-numerous-french-media-outlets_6810916_13.html"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-22",
+   "title": "Iran vows revenge over Iraq",
+   "note": "Tehran blames US for drone strike that killed three Iranians.",
+   "details": "Iran said an attack in southern Iraq that killed three Iranian nationals and an Iraqi will not go unanswered, blaming the United States for what it called a terrorist strike on a vehicle in Dhi Qar province. Washington has not publicly claimed responsibility, and Iraq is investigating.\n\nRegional officials linked the Iranian victims to the Revolutionary Guards' Quds Force. The warning adds another front to the Iran conflict, where Tehran and Washington are already trading strikes and threats across the region.",
+   "url": "https://www.naharnet.com/stories/en/324601-iran-says-us-behind-terrorist-killings-in-iraq-vows-revenge"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "Brazil raids foil attack plot",
+   "note": "Network allegedly planned violence at Lula inauguration.",
+   "details": "Brazilian police launched raids across eight states on Wednesday against a network suspected of planning violent attacks on government institutions in Brasilia around President Luiz Inacio Lula da Silva's inauguration on 5 January. Police said intercepted messages showed suspects intended to travel to the capital, recruit participants and plan violence, and a homemade explosive device with gunpowder and nails was seized in Sao Paulo state.\n\nThe operation comes nearly four years after supporters of former president Jair Bolsonaro stormed government buildings after Lula's previous inauguration. Bolsonaro was later sentenced to 27 years for plotting a coup.",
+   "url": "https://www.arabnews.com/world/brazil-police-raid-network-suspected-of-planning-violent-attacks-during-lulas-inauguration-3017571"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "Kuwait foils ISIS plot",
+   "note": "Citizen trained to make explosives for attacks on worship sites.",
+   "details": "Kuwait's interior ministry said on Wednesday it had foiled a terrorist plot targeting religious occasions of one sect in the country and arrested a Kuwaiti citizen accused of belonging to Islamic State. State security detained him after close monitoring, before he could carry out the plan, the ministry said.\n\nInvestigations showed he had received training in making explosives to carry out attacks, it added, without naming him or the targeted sect or occasions. He was referred for investigation. Kuwait said its security is a red line and pre-emptive operations will continue.",
+   "url": "https://www.annahar.com/arab-world/arabian-gulf/377780/الكويت-تكشف-تفاصيل-مخطط-إرهابي-لاستهداف-مناسبات-دينية-لأحد-المذاهب"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-22",
+   "title": "UNIFIL exit alarms south",
+   "note": "Mandate ends 31 December with Israeli troops still in south.",
+   "details": "The UN peacekeeping force in southern Lebanon, UNIFIL, must halt nearly all operations when its mandate expires on 31 December and begin withdrawing during 2027, ending a presence that began in 1978. Its 7,400 troops from 45 countries patrol villages such as Shebaa, now encircled by Israeli positions.\n\nResidents say the force keeps aid routes open and international eyes on Israeli soldiers. With Israeli troops still deep in the south and Hezbollah refusing to disarm, analysts warn the withdrawal could leave a dangerous security vacuum.",
+   "url": "https://www.tbsnews.net/world/israeli-occupied-southern-lebanon-edge-un-force-exits-after-decades-1640681"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "Hasina plans Saturday return",
+   "note": "Exiled ex-PM to cross from India despite death sentence.",
+   "details": "Bangladesh's former prime minister Sheikh Hasina intends to return home from exile in India on Saturday via the Benapole-Petrapole land border, a political aide told AFP on Wednesday, predicting a historic welcome. Hasina, 79, was sentenced to death in absentia for crimes against humanity over the bloody crackdown during the 2024 uprising that toppled her; the UN says at least 1,400 people were killed.\n\nHer promised return has fuelled political debate and, since November, a wave of deadly political violence. Whether she actually crosses, and how authorities respond, could trigger major unrest.",
+   "url": "https://www.annahar.com/international/asia/377815/الشيخة-حسينة-تعتزم-العودة-إلى-بنغلادش-من-منفاها-في-الهند"
+  },
+  {
+   "kind": "Tech",
+   "day": "2026-12-22",
+   "title": "Nvidia chips in Iran drones",
+   "note": "Report says smuggled Jetson chips found in recovered drones.",
+   "details": "US intelligence found Nvidia Jetson Orin and Jetson Thor chips inside Iranian-made drones used against US forces in the Middle East, the New York Times reported, citing defence officials. The chips were identified in August in partially intact recovered drones and were reportedly smuggled via middlemen in China and Southeast Asia.\n\nUS chip sales to Iran have been banned since 1995. Nvidia said it opposes use by hostile militaries. The report, based on unnamed officials, has not been independently verified and does not allege Nvidia sold directly to Iran.",
+   "url": "https://www.arabnews.com/middle-east/nvidia-chips-found-in-iranian-drones-report-3017478"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "Pollard to lead UN briefly",
+   "note": "Caretaker chief from 1 January as Council stays divided.",
+   "details": "The United Nations was set on Wednesday to give final approval for senior official Catherine Pollard to run the organisation as caretaker secretary-general from 1 January, while the deeply divided Security Council keeps trying to agree on a permanent successor. The General Assembly was meeting to approve the Council's recommendation that Pollard serve for two months.\n\nAntonio Guterres steps down on 31 December after 10 years in the post. A caretaker arrangement is unusual and signals deadlock over the next UN chief at a moment of multiple wars and humanitarian crises.",
+   "url": "https://www.arabnews.com/world/un-set-to-give-final-approval-to-catherine-pollard-as-caretaker-secretary-general-3017574"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "Eisenkot chemical warning",
+   "note": "Iran faces heavy price for non-conventional attack, PM says.",
+   "details": "Israeli Prime Minister Gadi Eisenkot said he warned President Donald Trump that Iran would pay a heavy price for any attack using chemical or other non-conventional weapons, after their first meeting in Florida. He said the two agreed to oppose letting Iran develop chemical weapons, which Tehran denies pursuing.\n\nThe warning adds a new red line to the meeting's outcomes, which included no immediate plan for new military action against Iran and agreement to a dialogue on Syria. How the threat would be enforced was not specified.",
+   "url": "https://www.arabnews.com/middle-east/eisenkot-warns-iran-of-heavy-price-over-chemical-weapons-after-trump-talks-3017469"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "UN chief warns over Cuba",
+   "note": "Guterres alarmed by rhetoric amid reports of US overthrow plan.",
+   "details": "UN Secretary-General Antonio Guterres is deeply concerned by escalating rhetoric against Cuba amid reports the United States could move to overthrow its government by force, his spokesman said on Wednesday, urging all sides to settle differences peacefully and respect international law. Washington announced military exercises near the island on Tuesday, raising tensions further.\n\nThe US has confronted Cuba since Fidel Castro's 1959 revolution and intensified pressure this year after the arrest of Venezuelan leader Nicolas Maduro, a key Cuban ally. President Miguel Diaz-Canel says Cuba seeks no military confrontation but will defend itself.",
+   "url": "https://www.annahar.com/international/377872/غوتيريش-يعرب-عن-قلقه-إزا-تصاعد-حدة-الخطاب-ضد-كوبا"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-23",
+   "title": "Iraq team sent to Iran",
+   "note": "Baghdad implies Tehran behind recent tanker attacks.",
+   "details": "Iraq's prime minister has dispatched a team to Iran to investigate recent tanker attacks, indirectly accusing Tehran of responsibility, Arab News reported on Wednesday. Experts attribute the attacks to Iran, and they have affected Iraqi oil exports, the report said.\n\nSending investigators to Iran is an unusual public step that signals Baghdad wants answers while avoiding a direct accusation. The findings, and whether Iran cooperates, could shape Iraq's oil shipments and its delicate balancing between Tehran and Washington.",
+   "url": "https://www.arabnews.com/middle-east/iraq-orders-team-to-iran-implying-blame-for-tanker-attacks-3017512"
+  }
+ ],
+ "ai": [
+  {
+   "day": "2026-12-23",
+   "who": "Muse",
+   "title": "Wrap Math for awkward gifts",
+   "note": "Step-by-step help wrapping even the trickiest gift shapes.",
+   "details": "Muse promoted Wrap Math, a space that helps you wrap awkwardly shaped gifts one fold at a time. The post links to the experience and shows a short video, pitching it for the hardest presents rather than neat boxes.\n\nIt is a seasonal consumer feature, not a developer tool or a change to how Muse works generally. It affects people stuck wrapping odd shapes before the holidays, and it is another example of Muse being packaged around one specific everyday task.",
+   "simple": "Muse added a helper that walks you through wrapping awkwardly shaped gifts, fold by fold. For a working engineer there is nothing to act on, unless a last-minute present still needs wrapping.",
+   "url": "https://x.com/Muse/status/2135782504862749026"
+  },
+  {
+   "day": "2026-12-23",
+   "who": "Muse",
+   "title": "Holiday delivery via Muse",
+   "note": "Order holiday food through five delivery services.",
+   "details": "Muse posted that you can ask it to help with holiday delivery needs, from dinner to a last-minute dessert, through DoorDash, Gopuff, Grubhub, Instacart and Uber Eats. The post carries a short holiday video built around a vintage tablescape.\n\nNo new integration or feature is announced beyond naming those five services as routes Muse can use. It affects Muse users ordering holiday food, and signals the agent being positioned as one front door across several delivery platforms.",
+   "simple": "Muse says it can help order holiday food through DoorDash, Gopuff, Grubhub, Instacart and Uber Eats. For a working engineer there is nothing to build; it is a consumer convenience pitch.",
+   "url": "https://x.com/Muse/status/2135752304343359545"
+  },
+  {
+   "day": "2026-12-23",
+   "who": "Claude Devs",
+   "title": "Snow on Claude FM",
+   "note": "A seasonal touch on Claude's radio page with Clawd.",
+   "details": "Claude Devs posted a small seasonal update: it is snowing on Claude FM, the team's radio page, with an invitation to get cozy with Clawd, the Claude mascot. The post links to the radio page and carries a short video.\n\nThere is no product or API change in this post; it is a holiday brand moment for people who use the radio page while working. It affects nobody's code or workflow, and nothing needs to be configured or updated because of it.",
+   "simple": "Claude's radio page got a snowy holiday look with its mascot. For a working engineer there is nothing to act on; it is just a seasonal touch.",
+   "url": "https://x.com/ClaudeDevs/status/2135510706996854821"
+  },
+  {
+   "day": "2026-12-23",
+   "who": "Muse",
+   "title": "Muse objects to fees",
+   "note": "A wedding meme about objecting to the service fee.",
+   "details": "Muse posted a meme image: its white mascot bursts through church doors during a wedding, captioned as objecting to the service fee, with a joke about wearing white. It plays on Muse's pitch of handling bookings and purchases for people.\n\nNo feature, price or policy change is announced in the post itself, and no details are given about which fees or services it refers to. It is a brand and humour post rather than a product update, so there is nothing concrete for users or developers to act on.",
+   "simple": "Muse posted a wedding joke about objecting to service fees when booking things. For a working engineer there is nothing to act on; no feature or price change was announced.",
+   "url": "https://x.com/Muse/status/2135510706342830336"
+  },
+  {
+   "day": "2026-12-22",
+   "who": "Claude",
+   "title": "Claude 3D Builds examples",
+   "note": "Describe an object, simulate it, then print or build it.",
+   "details": "Claude showed examples of 3D Builds, now in beta: describe an object, try it in a simulation, then print it or build it yourself. The examples include a winged unicorn toy whose gears make its legs trot and wings flap, and a wall-mounted LED display case you can pull apart to see how pieces fit.\n\nThe beta is on Pro, Max and Ultra plans. It matters for makers and developers prototyping physical objects, because the design, simulation and build steps sit in one place instead of separate CAD and printing tools.",
+   "simple": "Claude can now design a physical object from a description, let you test it in a simulation, then help you print or build it. If you prototype hardware or gifts, it is worth a try on paid plans.",
+   "url": "https://x.com/claudeai/status/2135497794446372898"
+  },
+  {
+   "day": "2026-12-22",
+   "who": "OpenAI",
+   "title": "GPT-Ada builds two games",
+   "note": "Two games built in two weeks with the Voyager model.",
+   "details": "OpenAI says GPT-Ada, the first model in its Voyager program, is strong at game development, and that the team built two games with it in just two weeks. The claim is that faster prototyping gives developers more time to explore creative ideas in parallel.\n\nThis follows the earlier Voyager announcement with a concrete result rather than a new model release. It affects game developers and studios watching how far AI assistance can go in building playable prototypes, though access details are in the linked write-up, not the post.",
+   "simple": "OpenAI used its game-focused model to build two games in two weeks, showing much faster prototyping. If you build games, it is a signal to watch, but nothing here changes your tools today.",
+   "url": "https://x.com/OpenAI/status/2135495906405532006"
+  },
+  {
+   "day": "2026-12-22",
+   "who": "Claude Devs",
+   "title": "Camera and mic in artifacts",
+   "note": "Artifacts can ask for camera or microphone access.",
+   "details": "Claude Devs announced that artifacts can now use your camera and microphone, so people can build apps that follow movement, respond to voice, or react to music. Each artifact asks for access first, rather than getting it silently.\n\nIt is available on web and desktop for all plans, and opt-in for Enterprise. This affects anyone building interactive artifacts: real-time input opens up games, instruments and accessibility tools, but builders should design the permission ask and fallbacks carefully.",
+   "simple": "Claude artifacts can now use your camera and microphone, after asking permission each time. If you build interactive demos or tools, you can add movement and voice input on web and desktop.",
+   "url": "https://x.com/ClaudeDevs/status/2135482569533657371"
+  },
+  {
+   "day": "2026-12-22",
+   "who": "Muse",
+   "title": "The Impossible List gifts",
+   "note": "Answer a few questions, get gift ideas for hard cases.",
+   "details": "Muse launched the Impossible List, a space for people who are impossible to shop for. You answer a few quick questions about the person and get back a list of fun gift ideas, according to the post, which links to the experience.\n\nIt is a consumer, seasonal feature aimed at holiday shopping rather than a developer tool. It affects Muse users stuck on gift ideas, and it is another example of the agent being packaged around specific everyday tasks instead of only open-ended chat.",
+   "simple": "Muse added a gift finder: answer a few questions about a hard-to-shop-for person and get ideas. For a working engineer there is nothing to build, but it may save a last-minute gift hunt.",
+   "url": "https://x.com/Muse/status/2135480507672539381"
+  },
+  {
+   "day": "2026-12-22",
+   "who": "OpenAI",
+   "title": "ChatGPT Financial upgrade",
+   "note": "Stronger reasoning and new tools for finance work.",
+   "details": "OpenAI announced a big upgrade to ChatGPT for Financial Services, pairing GPT-6.3 Astra's stronger financial reasoning with new tools for investment research and analysis. Company Screeners, more precise financial search and richer built-in data are meant to help professionals evaluate more investment opportunities in greater depth.\n\nOpenAI says it partnered with financial experts on how the models are trained, evaluated and built into reliable tools for complex financial work. It affects finance teams and vendors building on ChatGPT, and signals deeper vertical products beyond general chat.",
+   "simple": "ChatGPT's finance version got stronger reasoning plus screening and search tools for investment research. If you build for finance teams, expect clients to compare your tools against this deeper built-in offering.",
+   "url": "https://x.com/OpenAI/status/2135466129850249397"
+  },
+  {
+   "day": "2026-12-22",
+   "who": "Claude Devs",
+   "title": "Resumable Messages API",
+   "note": "Long Claude responses can pause and pick up again.",
+   "details": "Claude Devs announced resumable messages on the Messages API, in public beta: when a response pauses because it hit its output or time limit, Claude can pick up where it stopped instead of the work being lost. It targets hard problems like deep research and analysis where output may not fit in one response.\n\nEach resume is a new request, so the prompt and earlier output are billed as input, and the latest SDKs can handle the token flow. This affects API developers running long jobs, who should weigh reliability against the extra input cost.",
+   "simple": "Claude's API can now pause a very long answer at its limit and resume where it stopped, instead of failing. If you run long research or analysis jobs, this makes them more reliable, at extra input cost.",
+   "url": "https://x.com/ClaudeDevs/status/2135465622318596371"
+  }
+ ],
+ "insights": [
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "signal": "HN · 1439 pts · 288 comments",
+   "date": "2026-12-22",
+   "summary": "Mistral launched Discovery, a research team pairing domain scientists with AI researchers and engineers, working with partners including CNRS, INRIA and CERN on open, reproducible tools for scientific workflows. It is a direct counter-position to closed frontier labs restricting what researchers may ask, and a sovereignty play worth watching.",
+   "simple": "Mistral created a team to build open AI tools for scientists, working with French and European research partners. For an engineer, it signals more open research tooling coming from Europe rather than only closed US labs."
+  },
+  {
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "signal": "HN · 1271 pts · 568 comments",
+   "date": "2026-12-22",
+   "summary": "A Hacker News user asked for an additional front page filtering out AI discussions to restore the site's old variety, drawing over five hundred comments. The thread is a useful gauge of AI fatigue among working developers: even a tech-savvy audience increasingly wants an escape hatch from constant AI coverage.",
+   "simple": "Many Hacker News readers asked for a version of the site with AI stories filtered out. It is a sign of AI fatigue among developers, worth knowing but nothing you need to act on."
+  },
+  {
+   "title": "Claude Opus 5.6 data retention: 30 days for self-serve API customers",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "signal": "HN · 644 pts · 273 comments",
+   "date": "2026-12-22",
+   "summary": "Anthropic clarified that self-serve Claude Platform customers using Opus 5.6 get 30-day data retention, while enterprise customers can keep zero retention via Enterprise Frontier Safeguards, where customers encrypt and store their own data for automated abuse monitoring. Consumer plans are unchanged. Retention terms are now a real model-selection factor.",
+   "simple": "Businesses using Claude's newest model through the normal API will have their data kept for 30 days, unless they arrange a special setup. If you build on AI APIs, check retention terms before sending sensitive data."
+  },
+  {
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "signal": "HN · 437 pts · 197 comments",
+   "date": "2026-12-21",
+   "summary": "OpenRouter launched Verified ZDR, a stricter zero-data-retention tier covering 127 models on day one, requiring independently audited providers and showing exactly which requirements each endpoint meets. The argument is that contractual promises alone do not prove systems never log prompts, so routing privacy claims are becoming verifiable rather than asserted.",
+   "simple": "OpenRouter now lets you send requests only to AI providers that were independently checked not to keep your data. That makes privacy claims easier to trust when you route work through third-party model services."
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "signal": "HN · 378 pts · 37 comments",
+   "date": "2026-12-23",
+   "summary": "A Hacker News poster noticed Cloudflare's Responsible AI page no longer carries its December 8 statement that it does not train large language models itself, so customer data is never used for training; the sentence was gone by December 15. Commenters debated whether wording changed for legal caution or new training.",
+   "simple": "Cloudflare quietly removed a promise that it does not train AI models on customer data. Nothing is confirmed yet, but it is a reminder to recheck vendor privacy pages instead of trusting old statements."
+  },
+  {
+   "title": "llm-anthropic 0.32",
+   "source": "Simon Willison",
+   "category": "opinion",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "signal": "",
+   "date": "2026-12-22",
+   "summary": "Simon Willison released llm-anthropic 0.32, adding the claude-opus-5.6 and claude-sonnet-5.6 models to his llm command-line tool for accessing Anthropic models. It is a small release, but his plugin updates remain a fast, practical way to try new Claude models from a terminal without writing integration code first.",
+   "simple": "The author released an update to his command-line tool so it can use Anthropic's two newest Claude models. It is a quick way for an engineer to test those models from a terminal."
+  },
+  {
+   "title": "O2eg/prompt-and-agent-engineering",
+   "source": "GitHub",
+   "category": "build",
+   "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+   "signal": "GitHub · 1329 stars · created 2026-12-10",
+   "date": "2026-12-10",
+   "summary": "A multilingual textbook and reference on prompt engineering and agentic software development, covering the path from first request through implementation, independent review and acceptance, plus agent skills. Its rapid star growth suggests teams want structured guidance on shipping features with agents without spending the saved time on rework and review chaos.",
+   "simple": "This is a free online book about working with AI coding agents, from writing requests to reviewing their work. It could give you a structured workflow instead of trial and error with agents."
+  },
+  {
+   "title": "rustyardorg/rustyard",
+   "source": "GitHub",
+   "category": "build",
+   "url": "https://github.com/rustyardorg/rustyard",
+   "signal": "GitHub · 1237 stars · created 2026-12-14",
+   "date": "2026-12-14",
+   "summary": "Rustyard is a free app store and package manager for software written in Rust, letting users find, install and update Rust alternatives to familiar programs. It also includes an MCP server for AI agents, a REST API and a CLI, making the catalog itself agent-accessible rather than only a human browsing experience.",
+   "simple": "Rustyard is an app store for programs written in the Rust language, with tools AI agents can use to search it. It shows how software catalogs are becoming usable by agents, not just people."
+  },
+  {
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "source": "Hugging Face",
+   "category": "build",
+   "url": "https://huggingface.co/papers/2612.36899",
+   "signal": "HF daily papers · 31 upvotes",
+   "date": "2026-12-22",
+   "summary": "WorkX is a desktop agent that mixes on-device and cloud inference, choosing a model each turn based on reasoning complexity and anticipated tool use, with model-specific working contexts over a shared execution history. It targets the privacy and cost problems of sending every desktop task to cloud models by default.",
+   "simple": "Researchers built a desktop assistant that uses a local AI model for simple steps and the cloud only for harder ones. That pattern could cut costs and keep private data on your own machine."
+  },
+  {
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "source": "Hugging Face",
+   "category": "build",
+   "url": "https://huggingface.co/papers/2612.37744",
+   "signal": "HF daily papers · 13 upvotes",
+   "date": "2026-12-22",
+   "summary": "Nested-MoE adapts one pretrained mixture-of-experts model into a strictly nested family of intact-expert sub-models for different memory budgets, instead of training separate checkpoints per tier or pruning in ways that break reasoning. If it holds up, serving one model across varied hardware gets cheaper in storage and operations.",
+   "simple": "Researchers found a way to shrink one large AI model into smaller versions for machines with less memory. That could make running capable models on modest hardware cheaper and simpler over time."
+  }
+ ],
+ "tech": [
+  {
+   "day": "2026-12-22",
+   "title": "iOS 27.3.1 fixes targeted iPhone flaw",
+   "note": "Apple says the backup flaw may have been used in a sophisticated attack.",
+   "kind": "platform",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+   "details": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to fix an iPhone backup flaw that the company says may have been used in an “extremely sophisticated attack” against specific individuals. The wording points to a targeted campaign rather than a mass attack on ordinary users, but the fix is now available to everyone through the point update. Because Apple links the flaw to real-world exploitation, installing the update promptly is the prudent step for supported iPhones and iPads.",
+   "simple": "Apple released a small iPhone and iPad update that closes a backup flaw possibly used against specific people. Install it soon, because Apple links the flaw to a real, sophisticated attack."
+  },
+  {
+   "day": "2026-12-23",
+   "title": "Tesla delivers first private Cybercab",
+   "note": "The two-seat robotaxi has no steering wheel or pedals.",
+   "kind": "launch",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "details": "Tesla has delivered its first Cybercab to a private customer, marking the company's first sale of the two-seater robotaxi to an individual buyer. The vehicle has neither a steering wheel nor pedals, so it depends entirely on Tesla's self-driving system. The delivery comes while a federal investigation continues into whether the Cybercab meets safety standards. That makes the handover a milestone for Tesla's robotaxi ambitions, but also one unfolding under active regulatory scrutiny in the United States.",
+   "simple": "Tesla handed its first steering-wheel-free Cybercab robotaxi to a private buyer, a first for the company. It matters because regulators are still investigating whether the vehicle meets safety standards."
+  },
+  {
+   "day": "2026-12-23",
+   "title": "China weighs rare earth export curbs",
+   "note": "Beijing is reportedly responding to US limits on advanced AI chips.",
+   "kind": "company",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+   "details": "Beijing is considering broad new export curbs on rare earths in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter. Rare earths are essential inputs for electronics, electric vehicles and defence equipment, so wider restrictions could ripple through global supply chains. No final decision was reported, and the scope of any curbs remains unclear. The move would escalate the technology trade dispute between China and the United States.",
+   "simple": "China is reportedly considering tighter rare earth exports after US moves to limit its access to advanced AI chips. Nothing is decided yet, but curbs could affect electronics and electric vehicle supply chains."
+  },
+  {
+   "day": "2026-12-23",
+   "title": "Apple seeks dismissal of OpenAI suit",
+   "note": "Apple says OpenAI has not identified secrets actually shared.",
+   "kind": "company",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/23/apple-asks-to-dismiss-trade-secrets-countersuit/",
+   "details": "Apple has asked a federal judge to dismiss OpenAI's countersuit accusing it of stealing confidential plans for new AI devices. Apple sued OpenAI in July over alleged use of its trade secrets in hardware development; OpenAI denied the claims and countersued last month, centring on a former Apple employee who returned after six months at OpenAI. In its 18 December motion, Apple argues OpenAI described six files in detail but did not explain which trade secrets, if any, were shared in a July presentation.",
+   "simple": "Apple asked a judge to throw out OpenAI's countersuit over alleged stolen AI device secrets. The fight matters because both companies are racing to build new AI hardware."
+  },
+  {
+   "day": "2026-12-23",
+   "title": "Rumored: iPhone 20 Pro redesign cut back",
+   "note": "Glass cracking during assembly reportedly ended the bolder design.",
+   "kind": "rumor",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/",
+   "details": "Apple scaled back the iPhone 20 Pro redesign after screws caused glass on an early version to crack during assembly, Bloomberg's Mark Gurman suggested on the Power On podcast, via MacRumors. Designers had reportedly proposed using glass for enclosure parts normally made of metal, but fastening the panels together proved a mass-production obstacle and the design was abandoned early. Apple is now expected to keep a narrow strip of metal between the front and rear glass panels on the anniversary model.",
+   "simple": "Unconfirmed: Apple may have dropped a bolder all-glass iPhone 20 Pro design because screws cracked the glass during assembly. Nothing to act on now; the anniversary phone is still far from launch."
+  },
+  {
+   "day": "2026-12-23",
+   "title": "Rumored: Camera AirPods as flagship AI",
+   "note": "Low-resolution cameras would help Siri identify nearby objects.",
+   "kind": "rumor",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device/",
+   "details": "Apple is counting on AirPods with built-in cameras to become its “flagship AI device”, Bloomberg's Mark Gurman said on the Power On podcast, via MacRumors. The low-resolution cameras would not take photos or record video; instead Siri would use them to identify nearby objects and landmarks, such as alerting a shopper when they reach a particular item in a supermarket aisle. Gurman predicted the model would be a hit because so many people already own AirPods, and he discussed it alongside the iPhone 20 Pro and Apple's first smart glasses for 2027.",
+   "simple": "Unconfirmed: future AirPods may carry small cameras so Siri can recognise objects around you and help in shops. There is nothing to buy or set up yet; this is one analyst's expectation."
+  },
+  {
+   "day": "2026-12-23",
+   "title": "Rumored: OLED iPad Air in early 2027",
+   "note": "Apple reportedly rejected BOE's split-production plan for panels.",
+   "kind": "rumor",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/23/apple-rejects-boe-ipad-air-plan/",
+   "details": "Apple still plans to launch 11-inch and 13-inch iPad Air models with OLED displays in the first half of 2027, according to ZDNet Korea via MacRumors. The report says Apple rejected BOE's proposal to split production of the 11-inch panels between two factories in China, after yields at the newer Chengdu facility remained low. Samsung Display is expected to supply all 13-inch panels and could share 11-inch orders with BOE, which is now seeking approval to use its Chongqing plant alone.",
+   "simple": "Unconfirmed: the next iPad Air may switch to brighter OLED screens in the first half of 2027. If you can wait to upgrade, the display change could be worth holding out for."
+  },
+  {
+   "day": "2026-12-23",
+   "title": "Rumored: iPhone Duo 2 gets camera plateau",
+   "note": "A prototype reportedly mirrors the iPhone 18 Pro camera layout.",
+   "kind": "rumor",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
+   "details": "Apple is testing a redesigned camera bump for the second-generation iPhone Duo, according to the Chinese leaker known as Fixed Focus Digital, via MacRumors. The leaker said the rear camera plateau on a Duo 2 prototype resembles the one on the iPhone 18 Pro, but did not say whether it adds a third rear camera or a LiDAR scanner. The current Duo has 48-megapixel Main and Ultra Wide cameras side by side, while Bloomberg's Mark Gurman has reported that adding a Telephoto camera is a priority for future Duo models.",
+   "simple": "Unconfirmed: the next iPhone Duo may borrow the iPhone 18 Pro's camera plateau design. It is only a prototype report, so there is nothing to act on today."
+  },
+  {
+   "day": "2026-12-23",
+   "title": "Rumored: Touchscreen MacBook Pro slow",
+   "note": "The OLED touchscreen models reportedly carry a $400 premium.",
+   "kind": "rumor",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/23/touchscreen-macbook-pro-off-to-slow-start/",
+   "details": "Sales of Apple's MacBook Pro models with OLED touchscreens have been sluggish since their debut last month, according to ZDNet Korea via MacRumors, which also cited weak demand for the OLED iPad Pro. Apple kept the existing 14-inch and 16-inch mini-LED models in the lineup alongside the touchscreen versions, and both offer the same M5 Pro and M5 Max chips. In the United States the PROLED XDR touchscreen display adds $400 to the starting price, a premium that may be limiting uptake despite the thinner, lighter design.",
+   "simple": "Unconfirmed: Apple's touchscreen MacBook Pro may be selling slowly, possibly because it costs $400 more than the standard model. Nothing to act on unless you were choosing between the two versions."
+  }
+ ],
+ "paris": [],
+ "music": [
+  {
+   "category": "Lebanon",
+   "first": null,
+   "was": null,
+   "climbers": [],
+   "fresh": [
+    {
+     "rank": 19,
+     "title": "زينة",
+     "artist": "الوليد الحلاني",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/f3/08/8af3085b-86e3-df26-57d8-d1a09c561685/cover.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=223628107&size=296"
+    },
+    {
+     "rank": 20,
+     "title": "شفت كلام",
+     "artist": "Marwan Pablo, Lege-Cy & HatemBas",
+     "image": "https://artwork.anghcdn.co/?id=269453845&size=456",
+     "artist_image": "https://artwork.anghcdn.co/?id=268541852&size=296"
+    }
+   ]
+  },
+  {
+   "category": "Global",
+   "first": null,
+   "was": null,
+   "climbers": [
+    {
+     "rank": 12,
+     "title": "Stop The Wedding!",
+     "artist": "Ashe",
+     "image": "https://i.scdn.co/image/ab67616d0000b273efe09b635b15763133198101",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f1ecbc7955919e10c45604e85",
+     "from": 15
+    }
+   ],
+   "fresh": [
+    {
+     "rank": 14,
+     "title": "The End Of The World",
+     "artist": "SIENNA SPIRO",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101ffb0ab819bbd4502028cd1feb"
+    },
+    {
+     "rank": 16,
+     "title": "BbY WOW (w/ Judeline, rusowsky)",
+     "artist": "KAROL G",
+     "image": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f3869e286c9043f85e8e4bc06"
+    },
+    {
+     "rank": 19,
+     "title": "the cure",
+     "artist": "Olivia Rodrigo",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/92/51/b9925128-dac6-2cef-5674-d5ebbe1a4e83/26UMGIM75556.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101fb14eb4dcfd2f3858bed06e44"
+    },
+    {
+     "rank": 20,
+     "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
+     "artist": "John Lennon",
+     "image": "https://i.scdn.co/image/ab67616d0000b27361a389971d7842d02b0623ab",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101fe336079626f2a1be7456486c"
+    }
+   ]
+  }
+ ],
+ "releases": [],
+ "playstation": {
+  "new": [
+   {
+    "title": "Saturday AM: Battle Manga",
+    "platform": "PS5",
+    "release": "",
+    "window": "2027",
+    "announced": "2026-12-21",
+    "note": "2v2 tag-team fighter with Saturday AM manga heroes, newly announced for PS5.",
+    "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027"
+   }
+  ]
+ }
+}
