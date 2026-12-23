@@ -1,85 +1,125 @@
 {
-  "at": "2026-12-23T06:45:14Z",
+  "at": "2026-12-23T13:42:48Z",
   "items": [
-    {
-      "kind": "Politics",
-      "day": "2026-12-22",
-      "title": "Trump: no Iran plan yet",
-      "note": "Eisenkot agrees Syria dialogue after first Trump meeting.",
-      "details": "After their first face-to-face meeting in Florida, President Donald Trump said he and Israeli Prime Minister Gadi Eisenkot have no immediate plan for new military action against Iran. Eisenkot said the two agreed to a dialogue on Syria, though its structure is undecided, and ruled out an Israeli troop withdrawal before satisfactory security arrangements.\n\nTrump said he believed Israel would return territory to Syria and backed Israel against Hamas if it refuses to disarm. The meeting opens a possible diplomatic path on Iran, Gaza and Syria, but none of the hard terms is settled yet.",
-      "url": "https://www.reuters.com/world/middle-east/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump-2026-12-23/"
-    },
     {
       "kind": "Breaking",
       "day": "2026-12-23",
-      "title": "Hezbollah blocks Beirut roads",
-      "note": "Airport road shut, Christmas tree burned in Martyrs' Square.",
-      "details": "Hezbollah supporters blocked major roads in Beirut and other regions on Wednesday morning, including the airport road, the Ring Bridge and the Tayouneh and Galerie Semaan intersections, with closures also reported in the Bekaa. A Christmas tree in Martyrs' Square was burned at dawn; Hezbollah blamed a fifth column.\n\nThe protests, now in their 23rd day, oppose the cabinet decision to refer the Dahr al-Baidar explosives case to the Judicial Council. The closures hit holiday travel, with travellers seen walking along the airport road.",
-      "url": "https://www.annahar.com/lebanon/377604/قطع-الطرقات-في-عدد-من-المناطق-اللبنانية"
-    },
-    {
-      "kind": "Politics",
-      "day": "2026-12-22",
-      "title": "Beirut blast: 50+ accused",
-      "note": "Ex-PM Diab among officials accused of murder by judge.",
-      "details": "Judge Tarek Bitar's indictment over the 2020 Beirut port blast accuses more than 50 former officials of murder and other offences, including then-prime minister Hassan Diab, former army chief Jean Kahwaji and former ministers Ali Hassan Khalil, Ghazi Zaiter and Youssef Fenianos. It cites killing with intent where officials foresaw the risk and accepted it.\n\nThe blast killed more than 220 people after 2,750 tonnes of ammonium nitrate were poorly stored at the port. The indictment reportedly rules out a deliberate explosion. Parliament must decide how immune officials can be tried.",
-      "url": "https://www.reuters.com/world/beirut-blast-indictment-accuses-more-than-50-former-officials-murder-2026-12-22/"
-    },
-    {
-      "kind": "World",
-      "day": "2026-12-22",
-      "title": "Russian strikes kill 10",
-      "note": "Kyiv and Zaporizhzhia hit hours before Christmas truce.",
-      "details": "Russian ballistic missiles hit Kyiv on Tuesday evening, killing at least one person and disrupting power and heating, while a nearly three-hour barrage on Zaporizhzhia killed at least six and wounded nine, including a child, Ukrainian officials said. Three more people were killed in the Dnipropetrovsk region.\n\nThe attacks came less than two days before the first of three agreed holiday ceasefires begins late Wednesday GMT. Both sides have pledged to observe the truces, but the strikes underline how fragile the pause will be.",
-      "url": "https://philippinedailypost.com/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/"
+      "title": "Israel hits Bekaa site",
+      "note": "Missile site near Janta struck to stop Hezbollah rebuilding.",
+      "details": "Israeli warplanes struck components of a Hezbollah military site near Janta in Lebanon's Bekaa Valley on Wednesday, the Israeli military said, after its intelligence detected activity by the group's operatives there. Lebanon's state news agency reported two raids on the al-Shaara area, with no casualties mentioned.\n\nIsrael said the underground site was previously used to produce missiles and strategic weapons and has been struck repeatedly during the war. The strike, deep inside Lebanon on the same day as mass protests in Beirut, shows the ceasefire remains fragile while Hezbollah refuses to disarm.",
+      "url": "https://www.jfeed.com/middleeast/idf-strikes-hezbollah-site-janta-bekaa"
     },
     {
       "kind": "World",
       "day": "2026-12-23",
-      "title": "Pakistan strikes kill 12",
-      "note": "Taliban say homes hit in Paktika, mostly women and children.",
-      "details": "Pakistan bombed three civilian homes in Afghanistan's Paktika province early Wednesday, killing at least 12 people and injuring about 20, most of them women and children, the Afghan Taliban government said, citing initial reports. Pakistan had not immediately commented, and the toll was not independently verified.\n\nIt was the second Pakistani strike inside Afghanistan this month. Islamabad says Kabul was involved in the 4 December attack on the Reko Diq mine that killed eight, a claim that has sharply raised tensions between the neighbours.",
-      "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+      "title": "Russia toll rises to 14",
+      "note": "New missile volley fired hours before Christmas ceasefire.",
+      "details": "Russia launched missiles and drones at Kyiv and other Ukrainian cities on Wednesday, hours before a Christmas ceasefire, after overnight attacks killed at least 14 people and injured dozens, Reuters reported. Nine people were killed in Zaporizhzhia, two in Kyiv and three in the Dnipropetrovsk region.\n\nPresident Volodymyr Zelenskiy said about 30 ballistic missiles were fired overnight and another cruise-missile volley followed on Wednesday. The Kremlin said Russia will observe the first 48-hour holiday ceasefire, due at 21:00 GMT, if Kyiv also abides by it.",
+      "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
     },
     {
-      "kind": "Death",
-      "day": "2026-12-22",
-      "title": "Clint Eastwood dies at 96",
-      "note": "Dirty Harry star and Oscar-winning director dies naturally.",
-      "details": "Clint Eastwood, who defined screen machismo as Dirty Harry and in westerns before becoming an Oscar-winning director, has died at 96, his family spokesperson confirmed, saying he died of natural causes. Born in San Francisco in 1930, he moved from acting to directing films that won Academy Awards.\n\nTributes came from actors and directors including Morgan Freeman, Viola Davis and Arnold Schwarzenegger. His death closes one of Hollywood's longest careers, spanning more than seven decades in front of and behind the camera.",
-      "url": "https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/"
-    },
-    {
-      "kind": "World",
-      "day": "2026-12-22",
-      "title": "Iran vows revenge over Iraq",
-      "note": "Tehran blames US for drone strike that killed three Iranians.",
-      "details": "Iran said an attack in southern Iraq that killed three Iranian nationals and an Iraqi will not go unanswered, blaming the United States for what it called a terrorist strike on a vehicle in Dhi Qar province. Washington has not publicly claimed responsibility, and Iraq is investigating.\n\nRegional officials linked the Iranian victims to the Revolutionary Guards' Quds Force. The warning adds another front to the Iran conflict, where Tehran and Washington are already trading strikes and threats across the region.",
-      "url": "https://www.naharnet.com/stories/en/324601-iran-says-us-behind-terrorist-killings-in-iraq-vows-revenge"
+      "kind": "Politics",
+      "day": "2026-12-23",
+      "title": "Salam vows protest arrests",
+      "note": "Widest Hezbollah roadblocks in weeks; PM orders prosecution.",
+      "details": "Hezbollah supporters blocked roads across Beirut, its Christian suburbs and the Bekaa on Wednesday in what security sources called the widest mobilisation in over three weeks of protests. Prime Minister Nawaf Salam held emergency security and judicial meetings and ordered strict action against rioters and faster prosecution.\n\nThe protests, since 1 December, demand reversal of the decision to send the Dahr al-Baidar explosives case to the Judicial Council and of March's ban on Hezbollah's military activities. The government says it will not reverse course and wants a state monopoly on arms.",
+      "url": "https://www.reuters.com/world/middle-east/hezbollah-steps-up-anti-government-protests-lebanon-2026-12-23/"
     },
     {
       "kind": "World",
-      "day": "2026-12-22",
-      "title": "UNIFIL exit alarms south",
-      "note": "Mandate ends 31 December with Israeli troops still in south.",
-      "details": "The UN peacekeeping force in southern Lebanon, UNIFIL, must halt nearly all operations when its mandate expires on 31 December and begin withdrawing during 2027, ending a presence that began in 1978. Its 7,400 troops from 45 countries patrol villages such as Shebaa, now encircled by Israeli positions.\n\nResidents say the force keeps aid routes open and international eyes on Israeli soldiers. With Israeli troops still deep in the south and Hezbollah refusing to disarm, analysts warn the withdrawal could leave a dangerous security vacuum.",
-      "url": "https://www.tbsnews.net/world/israeli-occupied-southern-lebanon-edge-un-force-exits-after-decades-1640681"
+      "day": "2026-12-23",
+      "title": "Finland shoots down drone",
+      "note": "Fighter jets tracked suspected drone before firing near noon.",
+      "details": "Finnish fighter jets shot down a suspected drone that had entered Finland's airspace on Wednesday, the air force said. The F/A-18 Hornets tracked the likely unmanned aircraft for a long time before firing at 11:55 local time over Havukkamaki, about 20 kilometres north-east of Pihtipudas, where risk to civilians was lowest.\n\nAuthorities cordoned off the area to search for wreckage and asked the public to stay away. Where the drone came from, its type and who launched it were not disclosed, and the border guard is investigating a suspected airspace violation.",
+      "url": "https://www.csi.com/news/world/story/0001/20261223/603278f644684531da03dd1a8e61dfe6"
     },
     {
-      "kind": "Tech",
-      "day": "2026-12-22",
-      "title": "Nvidia chips in Iran drones",
-      "note": "Report says smuggled Jetson chips found in recovered drones.",
-      "details": "US intelligence found Nvidia Jetson Orin and Jetson Thor chips inside Iranian-made drones used against US forces in the Middle East, the New York Times reported, citing defence officials. The chips were identified in August in partially intact recovered drones and were reportedly smuggled via middlemen in China and Southeast Asia.\n\nUS chip sales to Iran have been banned since 1995. Nvidia said it opposes use by hostile militaries. The report, based on unnamed officials, has not been independently verified and does not allege Nvidia sold directly to Iran.",
-      "url": "https://www.arabnews.com/middle-east/nvidia-chips-found-in-iranian-drones-report-3017478"
+      "kind": "Incident",
+      "day": "2026-12-23",
+      "title": "Nigeria gunmen kill 25",
+      "note": "Firewood collectors ambushed in Zamfara; Amnesty says 28 dead.",
+      "details": "Criminal gangs killed at least 25 people and injured six in an attack on firewood collectors in northern Nigeria's Zamfara state, police told AFP on Wednesday. The victims were ambushed in the bush near Kunchin Kalgo village in Tsafe district on Sunday; 24 died on the spot and one later in hospital.\n\nAmnesty International put the toll higher, at 28 killed and 11 injured, and many people were still unaccounted for. Zamfara has suffered years of bandit raids and kidnappings, and violence is rising ahead of national elections next month.",
+      "url": "https://www.nampa.org/text/23097193"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "Pakistan: 19 militants dead",
+      "note": "Islamabad disputes Kabul's claim that 12 civilians were killed.",
+      "details": "Pakistan said its airstrikes in Afghanistan's Paktika province killed 19 militants, including wanted commanders, and destroyed weapons and ammunition at hideouts of the Pakistani Taliban and allies. Information Minister Attaullah Tarar said the targets were hit with precision and precautions taken to avoid civilian harm.\n\nAfghan officials gave a sharply different account: 12 civilians, mostly women and children, killed in homes in Barmal district and about 20 wounded. Neither toll has been independently verified. It was Pakistan's second strike inside Afghanistan this month, deepening tensions.",
+      "url": "http://www.chinaview.cn/20261223/dd69711279c84c95b5b03a57f11a1584/c.html"
+    },
+    {
+      "kind": "France",
+      "day": "2026-12-23",
+      "title": "French media cyberattack",
+      "note": "About 40 outlets' subscriber data at risk via provider Opper.",
+      "details": "A wave of cyberattacks has hit numerous French media outlets in recent days, at times making sites inaccessible or disrupting operations, Le Monde reported on Wednesday. Subscription provider Opper said about 40 of its French clients were affected, putting subscriber information at risk at titles including Charlie Hebdo, L'Humanite, Le Point and L'Express.\n\nL'Humanite said subscription and billing data was copied without authorisation and reset reader passwords. The incidents appear separate from the press-card commission breach that leaked thousands of journalists' personal data, raising fresh fears of scams and doxing.",
+      "url": "https://www.lemonde.fr/en/pixels/article/2026/12/23/cyberattacks-hit-numerous-french-media-outlets_6810916_13.html"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "Kuwait foils ISIS plot",
+      "note": "Citizen trained to make explosives for attacks on worship sites.",
+      "details": "Kuwait's interior ministry said on Wednesday it had foiled a terrorist plot targeting religious occasions of one sect in the country and arrested a Kuwaiti citizen accused of belonging to Islamic State. State security detained him after close monitoring, before he could carry out the plan, the ministry said.\n\nInvestigations showed he had received training in making explosives to carry out attacks, it added, without naming him or the targeted sect or occasions. He was referred for investigation. Kuwait said its security is a red line and pre-emptive operations will continue.",
+      "url": "https://www.annahar.com/arab-world/arabian-gulf/377780/الكويت-تكشف-تفاصيل-مخطط-إرهابي-لاستهداف-مناسبات-دينية-لأحد-المذاهب"
     },
     {
       "kind": "Economy",
       "day": "2026-12-23",
-      "title": "North Lebanon airport opens",
-      "note": "Rene Mouawad airport's first Cairo flight due Wednesday.",
-      "details": "Rene Mouawad Airport at Qleiaat in northern Lebanon was due to handle its first commercial flight, to Cairo, on Wednesday, after receiving international operating certification and a successful trial flight to Larnaca on Sunday. It becomes Lebanon's second international airport, reducing reliance on Beirut's airport.\n\nOperations will start in daylight only, with night flights after instrument landing and lighting are installed. Officials say the airport should lower travel costs and create jobs in the north, though schedules and fares are still limited.",
-      "url": "https://www.annahar.com/lebanon/377616/من-شمال-لبنان-مطار-رينيه-معوض-رسميا-على-خارطة-الطيران-صور-وفيديو"
+      "title": "North airport first flight",
+      "note": "Qlayaat's inaugural commercial service lands in Cairo.",
+      "details": "Lebanon's Rene Mouawad Airport at Qlayaat in the north handled its first commercial flight on Wednesday, an inaugural Mada Airways service to Cairo that arrived the same day, giving Lebanon a second international airport after decades with only Beirut. The round trip carried ministers, lawmakers, officials and journalists.\n\nThe airport received a conditional, phased licence on 17 December, initially for aircraft up to 39 tonnes and one aircraft on the apron at a time. Regular schedules, fares and routes to Istanbul and Amman are planned but still to be proven.",
+      "url": "https://www.arabnews.com/middle-east/lebanon-launches-inaugural-flight-from-countrys-second-airport-3017502"
+    },
+    {
+      "kind": "Politics",
+      "day": "2026-12-23",
+      "title": "Eisenkot chemical warning",
+      "note": "Iran faces heavy price for non-conventional attack, PM says.",
+      "details": "Israeli Prime Minister Gadi Eisenkot said he warned President Donald Trump that Iran would pay a heavy price for any attack using chemical or other non-conventional weapons, after their first meeting in Florida. He said the two agreed to oppose letting Iran develop chemical weapons, which Tehran denies pursuing.\n\nThe warning adds a new red line to the meeting's outcomes, which included no immediate plan for new military action against Iran and agreement to a dialogue on Syria. How the threat would be enforced was not specified.",
+      "url": "https://www.arabnews.com/middle-east/eisenkot-warns-iran-of-heavy-price-over-chemical-weapons-after-trump-talks-3017469"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "Iraq team sent to Iran",
+      "note": "Baghdad implies Tehran behind recent tanker attacks.",
+      "details": "Iraq's prime minister has dispatched a team to Iran to investigate recent tanker attacks, indirectly accusing Tehran of responsibility, Arab News reported on Wednesday. Experts attribute the attacks to Iran, and they have affected Iraqi oil exports, the report said.\n\nSending investigators to Iran is an unusual public step that signals Baghdad wants answers while avoiding a direct accusation. The findings, and whether Iran cooperates, could shape Iraq's oil shipments and its delicate balancing between Tehran and Washington.",
+      "url": "https://www.arabnews.com/middle-east/iraq-orders-team-to-iran-implying-blame-for-tanker-attacks-3017512"
+    },
+    {
+      "kind": "Economy",
+      "day": "2026-12-23",
+      "title": "Saudi gives Yemen $60m",
+      "note": "New instalment to support budget and pay salaries.",
+      "details": "Saudi Arabia has provided a new instalment of more than 224 million riyals, about 60 million dollars, to support Yemen's budget and help its government pay salaries, the Saudi Press Agency reported on Wednesday. The money was delivered through the Saudi Development and Reconstruction Program for Yemen.\n\nRiyadh said the support aims to maintain regular government services and economic stability. Yemen's government has struggled to pay public salaries amid war and a divided economy, making outside budget support essential to basic state functions.",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-provides-60m-to-support-yemens-budget-and-salaries-3017518"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "Turkey, Saudi eye joint jets",
+      "note": "Co-production of Kaan fighters and drones under discussion.",
+      "details": "Turkey and Saudi Arabia are seeking to jointly produce warplanes and other military equipment, Turkey's defence industry agency said after a Saudi minister visited the maker of the Kaan fighter jet in Ankara. Agency chief Haluk Gorgun said cooperation should strengthen both countries' industrial and technological capacities.\n\nA Turkish defence source told AFP talks focused on the fifth-generation Kaan and on Anka drones made by Turkish Aerospace. No deal was announced; the visit explored joint production possibilities, a step that could deepen Gulf-Turkish defence ties.",
+      "url": "https://www.annahar.com/arab-world/arabian-gulf/377760/تركيا-والسعودية-تسعيان-إلى-إنتاج-مشترك-لمقاتلات-ومسيرات"
+    },
+    {
+      "kind": "Politics",
+      "day": "2026-12-23",
+      "title": "Aoun signs military grant",
+      "note": "25 million lira for every serving soldier and security member.",
+      "details": "President Joseph Aoun signed decree 4589 on Wednesday transferring budget reserve funds to the army, internal security forces, general security, state security, customs and parliament to cover a one-off grant of 25 million Lebanese pounds for every serving member of the military and security services.\n\nFinance Minister Yassine Jaber had announced the holiday grant in recognition of their sacrifices in difficult conditions. The finance ministry on Tuesday transferred public-sector and military salaries and retiree pensions to the central bank ahead of the holidays.",
+      "url": "https://www.annahar.com/lebanon/377754/لبنان--عون-يوقع-مرسوما-لصرف-منحة-25-مليون-ليرة-للعسكريين"
+    },
+    {
+      "kind": "World",
+      "day": "2026-12-23",
+      "title": "Ancient mosaic found",
+      "note": "2,400-year-old floor uncovered where Aristotle taught Alexander.",
+      "details": "Archaeologists in Greece have uncovered a huge mosaic, about 150 square metres, at Mieza in ancient Macedonia, where Aristotle taught the teenage Alexander the Great. Greece's culture ministry announced the find, at the royal educational and athletic complex near Naousa, at the end of this year's excavation season.\n\nDated to the mid-fourth century BC, the mosaic is made of thousands of small pebbles forming a rich garden of plant and geometric designs around a large white flower. It is among the finest artworks found from the classical Greek era.",
+      "url": "https://www.annahar.com/culture/377757/اكتشاف-فسيفسا-نادرة-عمرها-2400-عام-في-اليونان-حيث-علم-أرسطو-الإسكندر-الأكبر"
     }
   ]
 }
