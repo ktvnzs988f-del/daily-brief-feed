@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-22T05:58:02Z",
-  "date": "12-22",
+  "at": "2026-12-23T05:57:00Z",
+  "date": "12-23",
   "items": [
     {
-      "year": 1978,
-      "title": "China begins reform and opening up",
+      "year": 1954,
+      "title": "First successful kidney transplant",
+      "category": "Science",
+      "details": "Surgeons led by Joseph E. Murray at Boston's Peter Bent Brigham Hospital performed the first successful kidney transplantation, proving a donated organ could keep working in another person's body. Murray later shared the 1990 Nobel Prize in Medicine for work on organ and cell transplantation. The operation opened the modern transplant era, which now saves lives worldwide every year.",
+      "url": "https://en.wikipedia.org/wiki/Joseph_E._Murray"
+    },
+    {
+      "year": 1913,
+      "title": "Federal Reserve Act creates US central bank",
       "category": "World",
-      "details": "The Communist Party's Third Plenum ended in Beijing, repudiating Cultural Revolution policies and backing Deng Xiaoping's economic reforms. The decision opened China to markets, foreign investment and private enterprise after decades of central planning. It set in motion growth that transformed China into an economic superpower and reshaped global trade, manufacturing and geopolitics.",
-      "url": "https://en.wikipedia.org/wiki/Third_plenary_session_of_the_11th_Central_Committee_of_the_Chinese_Communist_Party"
+      "details": "President Woodrow Wilson signed the Federal Reserve Act, creating the Federal Reserve System as the central banking system of the United States. Built after repeated banking panics, it gave the country a lender of last resort and a way to manage money and credit. Its interest-rate decisions still move markets, currencies and borrowing costs around the world.",
+      "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Act"
     },
     {
-      "year": 1894,
-      "title": "Alfred Dreyfus wrongly convicted of treason",
-      "category": "France",
-      "details": "A French military court unanimously convicted Captain Alfred Dreyfus, a Jewish artillery officer, of passing secrets to Germany, on flawed evidence. Sent to Devil's Island, he became the centre of a scandal that divided France over antisemitism, justice and the army's honour, until his full rehabilitation in 1906. The affair still warns against prejudice in institutions.",
-      "url": "https://en.wikipedia.org/wiki/Dreyfus_affair"
-    },
-    {
-      "year": 1989,
-      "title": "Brandenburg Gate reopens in Berlin",
+      "year": 1783,
+      "title": "Washington resigns as army commander",
       "category": "World",
-      "details": "The Brandenburg Gate border crossing reopened, with West German Chancellor Helmut Kohl walking through to meet East German Prime Minister Hans Modrow. Closed by the Berlin Wall for nearly three decades, the gate became a symbol of a divided city reuniting. Less than a year later, Germany was formally reunified, ending the Cold War division of Europe.",
-      "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+      "details": "Having led the Continental Army to victory in the American Revolutionary War, George Washington resigned as commander-in-chief at the Maryland State House in Annapolis and returned to private life. A victorious general voluntarily surrendering power was almost unheard of. The act set a lasting precedent for civilian control and peaceful transfers of power in the young republic.",
+      "url": "https://en.wikipedia.org/wiki/George_Washington"
     },
     {
-      "year": 1971,
-      "title": "Doctors Without Borders founded in Paris",
+      "year": 1790,
+      "title": "Jean-François Champollion is born",
       "category": "France",
-      "details": "French doctors and journalists merged two relief groups in Paris to create Médecins Sans Frontières, known in English as Doctors Without Borders. Built to deliver emergency medical care regardless of borders or politics, it grew into a global humanitarian organisation active in conflict zones and epidemics, receiving the Nobel Peace Prize in 1999.",
-      "url": "https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res"
+      "details": "Jean-François Champollion, the French philologist who would decipher Egyptian hieroglyphs, was born on this day. A child prodigy who read Coptic, Greek, Latin, Hebrew and Arabic, he unlocked a writing system silent for well over a millennium. His breakthrough founded Egyptology and let ancient Egypt speak again in its own words, transforming archaeology and history.",
+      "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
     },
     {
-      "year": 1808,
-      "title": "Beethoven's Fifth Symphony premieres",
+      "year": 1815,
+      "title": "Jane Austen's Emma is published",
       "category": "Culture",
-      "details": "Beethoven conducted the premiere of his Fifth Symphony at Vienna's Theater an der Wien, in a marathon concert of his new works that also introduced the Sixth Symphony. Its famous four-note opening became one of the most recognisable motifs in classical music. The symphony remains a cornerstone of concert halls and a symbol of struggle turning to triumph.",
-      "url": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)"
+      "details": "Jane Austen's Emma was first published, the last of her novels to appear during her lifetime, though its title page is dated 1816. A comedy of manners set among a few families in the Surrey village of Highbury, it explores the difficulties of genteel women in Regency England. It remains one of the most admired and adapted novels in English.",
+      "url": "https://en.wikipedia.org/wiki/Emma_(novel)"
     }
   ]
 }
