@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-22T05:59:49Z",
-  "date": "2026-12-22",
+  "at": "2026-12-23T05:59:44Z",
+  "date": "2026-12-23",
   "idea": {
-    "author": "Marcus Aurelius",
-    "work": "Meditations",
-    "title": "Memento mori: remember you will die",
-    "quote": "You could leave life right now. Let that determine what you do and say and think.",
-    "paragraph": "Marcus Aurelius kept returning to a simple fact: life could end at any moment, and that truth was meant to clarify, not frighten. Remembering death strips away vanity, petty quarrels, and the habit of postponing what matters until some imagined better time. It asks what deserves today — the honest word, the kind act, the work done properly, the friend actually called. A good life is not built in some distant future; it is made of ordinary days used with attention. Seen this way, finitude becomes a measure: spend the day on what you would not regret having chosen.",
-    "try_today": "Before bed, name one thing today you would not regret having chosen."
+    "author": "Camus",
+    "work": "The Stranger",
+    "title": "Indifference as honesty",
+    "quote": "",
+    "paragraph": "In The Stranger, Meursault does not perform grief, love, or remorse in the ways people expect, and that refusal unsettles everyone around him. Camus is not simply praising coldness; he is asking whether society judges the act itself or the failure to play an agreed emotional role. Most of us know a smaller version of this pressure: smiling through a meeting, sounding enthusiastic when we feel flat, or apologising in the approved tone. Honesty does not require hurting others, but it can begin with noticing where we are acting a feeling instead of naming what is actually there.",
+    "try_today": "Notice one moment today when you perform a feeling; quietly name the real one to yourself."
   },
   "book": {
-    "title": "Notes from Underground",
+    "title": "The Idiot",
     "author": "Fyodor Dostoevsky",
-    "about": "A short, unsettling novella narrated by a bitter, isolated man who argues with society and himself. It explores pride, resentment, freedom, and self-deception, and suits readers who like philosophy carried by a vivid, uncomfortable voice rather than a treatise.",
-    "rating": 4.2,
+    "about": "Prince Myshkin, a kind and guileless man returning to St Petersburg society, becomes entangled in love, money and pride around the proud Nastasya Filippovna. A demanding, moving novel for readers who like Dostoevsky's questions about goodness, innocence and whether compassion can survive a cynical world.",
+    "rating": 4.3,
     "rating_source": "Open Library",
-    "url": "https://openlibrary.org/works/OL21025633W"
+    "url": "https://openlibrary.org/works/OL20906897W"
   }
 }
