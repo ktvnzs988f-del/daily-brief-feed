@@ -101,3 +101,7 @@ health.json tasks now carry "last_run_tokens": recorded input+output tokens of t
 ## Entry 16 — Health previous-run tokens (23 Dec 2026)
 
 health.json tasks now also carry "previous_run_tokens": recorded input+output tokens of the completed run immediately before the last one, as a whole number, or null if there is no such run or it is not recorded yet. "last_run_tokens" and "previous_run_tokens" always describe two different runs, one right after the other, so the app can show the change between the last two runs. When a run has just finished, last_run_tokens may briefly be null while previous_run_tokens already holds the run before it. Null means none/not recorded yet, never zero — display it as a dash or hide it, do not show 0.
+
+## Entry 17 — Health: 21 tasks, NextWatch Top Charts added (24 Dec 2026)
+
+health.json now lists 21 tasks. The new one is "nextwatch-top-charts" (title "NextWatch Top Charts", system "NextWatch", schedule "Daily 06:50", covers "Daily Top 10 movie and series charts by service and country"). It patches its own entry after every run like the other tasks (last_run, last_status, next_run, health, last_result/last_error, token fields). Until its first scheduled run, last_run and last_status are null and run counts are 0 — display that as not run yet, never as a failure or zero tokens. No format change; the app should simply render however many tasks health.json contains. Also corrected in the same publish: nextwatch-coming-soon schedule text is now "Mon, Wed, Fri 06:45" (it runs three times a week).
