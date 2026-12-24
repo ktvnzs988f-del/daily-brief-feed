@@ -1,23 +1,23 @@
 {
-  "at": "2026-12-23T20:00:06Z",
+  "at": "2026-12-24T06:45:32Z",
   "posts": [
     {
       "day": "2026-12-23",
-      "who": "Muse",
-      "title": "Wrap Math for awkward gifts",
-      "note": "Step-by-step help wrapping even the trickiest gift shapes.",
-      "details": "Muse promoted Wrap Math, a space that helps you wrap awkwardly shaped gifts one fold at a time. The post links to the experience and shows a short video, pitching it for the hardest presents rather than neat boxes.\n\nIt is a seasonal consumer feature, not a developer tool or a change to how Muse works generally. It affects people stuck wrapping odd shapes before the holidays, and it is another example of Muse being packaged around one specific everyday task.",
-      "simple": "Muse added a helper that walks you through wrapping awkwardly shaped gifts, fold by fold. For a working engineer there is nothing to act on, unless a last-minute present still needs wrapping.",
-      "url": "https://x.com/Muse/status/2135782504862749026"
+      "who": "Anthropic",
+      "title": "Formalising quantum topology",
+      "note": "David Jordan on building a Lean library for his field with Anthropic.",
+      "details": "Anthropic shared a guest post by mathematician David Jordan, who has been working with its engineers to formalise quantum topology in Lean, a proof assistant where mathematical statements are written so a computer can check them. The field was previously almost entirely unrepresented in Lean.\n\nJordan describes the methods behind what Anthropic calls a library of high-quality formal mathematics. It is a research story rather than a product change, but it shows Claude being used for long, exacting formalisation work, which matters to anyone interested in AI-assisted proof and verification.",
+      "simple": "Anthropic helped a mathematician write down a whole branch of advanced maths in a form a computer can check for errors. For a working engineer there is nothing to act on, but it shows AI handling very exact, long-running verification work.",
+      "url": "https://x.com/AnthropicAI/status/2135847190467641383"
     },
     {
       "day": "2026-12-23",
-      "who": "Muse",
-      "title": "Holiday delivery via Muse",
-      "note": "Order holiday food through five delivery services.",
-      "details": "Muse posted that you can ask it to help with holiday delivery needs, from dinner to a last-minute dessert, through DoorDash, Gopuff, Grubhub, Instacart and Uber Eats. The post carries a short holiday video built around a vintage tablescape.\n\nNo new integration or feature is announced beyond naming those five services as routes Muse can use. It affects Muse users ordering holiday food, and signals the agent being positioned as one front door across several delivery platforms.",
-      "simple": "Muse says it can help order holiday food through DoorDash, Gopuff, Grubhub, Instacart and Uber Eats. For a working engineer there is nothing to build; it is a consumer convenience pitch.",
-      "url": "https://x.com/Muse/status/2135752304343359545"
+      "who": "Claude Devs",
+      "title": "Projects message each other",
+      "note": "Claude Code Projects can now ask each other questions directly.",
+      "details": "Claude Code Projects can now message each other. Each project keeps its own context, so when you need something from another one, you ask Claude in your current chat and it messages that project and brings the answer back.\n\nClaude shows you the first message before it is sent, and messaging can be turned off for any project in its settings. The feature is available on Pro, Max and Ultra plans. It affects developers juggling several codebases who currently copy context between separate sessions by hand.",
+      "simple": "Separate Claude Code projects can now ask each other questions and bring the answer back to your chat, with your approval first. If you work across several codebases, this can save copying context between sessions by hand.",
+      "url": "https://x.com/ClaudeDevs/status/2135828462955081861"
     }
   ]
 }
