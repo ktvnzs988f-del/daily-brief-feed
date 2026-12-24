@@ -1,95 +1,105 @@
 {
-  "at": "2026-12-23T19:57:03Z",
-  "posts": [
-    {
-      "day": "2026-12-22",
-      "title": "iOS 27.3.1 fixes targeted iPhone flaw",
-      "note": "Apple says the backup flaw may have been used in a sophisticated attack.",
-      "kind": "platform",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
-      "details": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to fix an iPhone backup flaw that the company says may have been used in an “extremely sophisticated attack” against specific individuals. The wording points to a targeted campaign rather than a mass attack on ordinary users, but the fix is now available to everyone through the point update. Because Apple links the flaw to real-world exploitation, installing the update promptly is the prudent step for supported iPhones and iPads.",
-      "simple": "Apple released a small iPhone and iPad update that closes a backup flaw possibly used against specific people. Install it soon, because Apple links the flaw to a real, sophisticated attack."
-    },
-    {
-      "day": "2026-12-23",
-      "title": "Tesla delivers first private Cybercab",
-      "note": "The two-seat robotaxi has no steering wheel or pedals.",
-      "kind": "launch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "details": "Tesla has delivered its first Cybercab to a private customer, marking the company's first sale of the two-seater robotaxi to an individual buyer. The vehicle has neither a steering wheel nor pedals, so it depends entirely on Tesla's self-driving system. The delivery comes while a federal investigation continues into whether the Cybercab meets safety standards. That makes the handover a milestone for Tesla's robotaxi ambitions, but also one unfolding under active regulatory scrutiny in the United States.",
-      "simple": "Tesla handed its first steering-wheel-free Cybercab robotaxi to a private buyer, a first for the company. It matters because regulators are still investigating whether the vehicle meets safety standards."
-    },
-    {
-      "day": "2026-12-23",
-      "title": "China weighs rare earth export curbs",
-      "note": "Beijing is reportedly responding to US limits on advanced AI chips.",
-      "kind": "company",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
-      "details": "Beijing is considering broad new export curbs on rare earths in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter. Rare earths are essential inputs for electronics, electric vehicles and defence equipment, so wider restrictions could ripple through global supply chains. No final decision was reported, and the scope of any curbs remains unclear. The move would escalate the technology trade dispute between China and the United States.",
-      "simple": "China is reportedly considering tighter rare earth exports after US moves to limit its access to advanced AI chips. Nothing is decided yet, but curbs could affect electronics and electric vehicle supply chains."
-    },
-    {
-      "day": "2026-12-23",
-      "title": "Apple seeks dismissal of OpenAI suit",
-      "note": "Apple says OpenAI has not identified secrets actually shared.",
-      "kind": "company",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/23/apple-asks-to-dismiss-trade-secrets-countersuit/",
-      "details": "Apple has asked a federal judge to dismiss OpenAI's countersuit accusing it of stealing confidential plans for new AI devices. Apple sued OpenAI in July over alleged use of its trade secrets in hardware development; OpenAI denied the claims and countersued last month, centring on a former Apple employee who returned after six months at OpenAI. In its 18 December motion, Apple argues OpenAI described six files in detail but did not explain which trade secrets, if any, were shared in a July presentation.",
-      "simple": "Apple asked a judge to throw out OpenAI's countersuit over alleged stolen AI device secrets. The fight matters because both companies are racing to build new AI hardware."
-    },
-    {
-      "day": "2026-12-23",
-      "title": "Rumored: iPhone 20 Pro redesign cut back",
-      "note": "Glass cracking during assembly reportedly ended the bolder design.",
-      "kind": "rumor",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/",
-      "details": "Apple scaled back the iPhone 20 Pro redesign after screws caused glass on an early version to crack during assembly, Bloomberg's Mark Gurman suggested on the Power On podcast, via MacRumors. Designers had reportedly proposed using glass for enclosure parts normally made of metal, but fastening the panels together proved a mass-production obstacle and the design was abandoned early. Apple is now expected to keep a narrow strip of metal between the front and rear glass panels on the anniversary model.",
-      "simple": "Unconfirmed: Apple may have dropped a bolder all-glass iPhone 20 Pro design because screws cracked the glass during assembly. Nothing to act on now; the anniversary phone is still far from launch."
-    },
-    {
-      "day": "2026-12-23",
-      "title": "Rumored: Camera AirPods as flagship AI",
-      "note": "Low-resolution cameras would help Siri identify nearby objects.",
-      "kind": "rumor",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device/",
-      "details": "Apple is counting on AirPods with built-in cameras to become its “flagship AI device”, Bloomberg's Mark Gurman said on the Power On podcast, via MacRumors. The low-resolution cameras would not take photos or record video; instead Siri would use them to identify nearby objects and landmarks, such as alerting a shopper when they reach a particular item in a supermarket aisle. Gurman predicted the model would be a hit because so many people already own AirPods, and he discussed it alongside the iPhone 20 Pro and Apple's first smart glasses for 2027.",
-      "simple": "Unconfirmed: future AirPods may carry small cameras so Siri can recognise objects around you and help in shops. There is nothing to buy or set up yet; this is one analyst's expectation."
-    },
-    {
-      "day": "2026-12-23",
-      "title": "Rumored: OLED iPad Air in early 2027",
-      "note": "Apple reportedly rejected BOE's split-production plan for panels.",
-      "kind": "rumor",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/23/apple-rejects-boe-ipad-air-plan/",
-      "details": "Apple still plans to launch 11-inch and 13-inch iPad Air models with OLED displays in the first half of 2027, according to ZDNet Korea via MacRumors. The report says Apple rejected BOE's proposal to split production of the 11-inch panels between two factories in China, after yields at the newer Chengdu facility remained low. Samsung Display is expected to supply all 13-inch panels and could share 11-inch orders with BOE, which is now seeking approval to use its Chongqing plant alone.",
-      "simple": "Unconfirmed: the next iPad Air may switch to brighter OLED screens in the first half of 2027. If you can wait to upgrade, the display change could be worth holding out for."
-    },
-    {
-      "day": "2026-12-23",
-      "title": "Rumored: iPhone Duo 2 gets camera plateau",
-      "note": "A prototype reportedly mirrors the iPhone 18 Pro camera layout.",
-      "kind": "rumor",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
-      "details": "Apple is testing a redesigned camera bump for the second-generation iPhone Duo, according to the Chinese leaker known as Fixed Focus Digital, via MacRumors. The leaker said the rear camera plateau on a Duo 2 prototype resembles the one on the iPhone 18 Pro, but did not say whether it adds a third rear camera or a LiDAR scanner. The current Duo has 48-megapixel Main and Ultra Wide cameras side by side, while Bloomberg's Mark Gurman has reported that adding a Telephoto camera is a priority for future Duo models.",
-      "simple": "Unconfirmed: the next iPhone Duo may borrow the iPhone 18 Pro's camera plateau design. It is only a prototype report, so there is nothing to act on today."
-    },
-    {
-      "day": "2026-12-23",
-      "title": "Rumored: Touchscreen MacBook Pro slow",
-      "note": "The OLED touchscreen models reportedly carry a $400 premium.",
-      "kind": "rumor",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/23/touchscreen-macbook-pro-off-to-slow-start/",
-      "details": "Sales of Apple's MacBook Pro models with OLED touchscreens have been sluggish since their debut last month, according to ZDNet Korea via MacRumors, which also cited weak demand for the OLED iPad Pro. Apple kept the existing 14-inch and 16-inch mini-LED models in the lineup alongside the touchscreen versions, and both offer the same M5 Pro and M5 Max chips. In the United States the PROLED XDR touchscreen display adds $400 to the starting price, a premium that may be limiting uptake despite the thinner, lighter design.",
-      "simple": "Unconfirmed: Apple's touchscreen MacBook Pro may be selling slowly, possibly because it costs $400 more than the standard model. Nothing to act on unless you were choosing between the two versions."
-    }
-  ]
+ "at": "2026-12-24T19:57:20Z",
+ "posts": [
+  {
+   "day": "2026-12-24",
+   "title": "Dutch court bans Meta glasses sales",
+   "note": "Netherlands sales halted over secret recording fears.",
+   "details": "An Amsterdam court has banned sales of Meta's smart glasses across the Netherlands, ruling it sufficiently plausible that the devices are used to record people unnoticed and can cause large-scale, structural privacy violations. Privacy groups brought the case, citing evidence that hundreds of women were secretly filmed and the images shared with thousands on Telegram. Meta also may not use recordings of people in the Netherlands to train AI models, and violations can draw fines of up to €100,000 a day. Meta called the assessment incorrect and said it will appeal.",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "source": "TechCrunch",
+   "kind": "company",
+   "simple": "A Dutch court has stopped Meta selling its camera glasses in the Netherlands because people can be filmed without noticing. It matters for privacy everywhere, but there is nothing for you to do."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "WhatsApp adds quantum-proof encryption",
+   "note": "Stronger protection is rolling out to one-to-one chats.",
+   "details": "WhatsApp is adding quantum-resistant encryption to one-to-one chats on iPhone, Android and the web, parent company Meta announced this week. The rollout began on Monday and, according to WABetaInfo, the protection has started reaching some users. It builds on WhatsApp's existing end-to-end encryption and switches on automatically, with nothing for users to configure. The aim is to keep messages private even if a future quantum computer becomes powerful enough to break today's encryption. Apple began rolling out similar protection for iMessage in 2024.",
+   "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
+   "source": "MacRumors",
+   "kind": "platform",
+   "simple": "WhatsApp is quietly making private chats harder to break, even for powerful future computers. It switches on by itself, so there is nothing you need to change or update manually today."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Roblox pays $75M in Texas safety deal",
+   "note": "Settlement forces stronger child-safety protections.",
+   "details": "Roblox has agreed to pay $75 million to settle a Texas lawsuit accusing it of misrepresenting its child-safety measures and exposing children to explicit content and predators. The settlement requires stronger age verification, tighter limits on adult-child communication, expanded parental controls, default screen-time limits for under-13s, alerts to parents about dangerous interactions and independent compliance audits. Texas Attorney General Ken Paxton called it a landmark settlement. It follows a separate FTC lawsuit, filed days earlier with Pennsylvania and Utah, which Roblox disputes.",
+   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+   "source": "TechCrunch",
+   "kind": "company",
+   "simple": "Roblox must pay $75 million and add stronger protections for children after Texas sued over safety. Parents should get more control and warnings, while other lawsuits against Roblox continue."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "FCC bans rebranded DJI drone sales",
+   "note": "Nine white-label brands face a US import cutoff.",
+   "details": "The FCC has moved to prohibit continued US importation and marketing of drones and other equipment produced by DJI but sold under nine other brand names, alongside foreign-produced XAG drones and components. The restrictions take effect 60 days after the notice is published in the Federal Register and apply even to stock already imported or held under existing agreements. Existing owners may keep using, operating and lawfully repairing devices they already bought, and qualifying security firmware updates remain permitted. DJI-branded models are not named in this order.",
+   "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+   "source": "The Verge",
+   "kind": "company",
+   "simple": "The United States is closing a loophole that let DJI-made drones be sold under other brand names. People who already own one can keep using it, so nothing changes immediately."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Rumored: iPhone 18 designs leak",
+   "note": "Dummy models suggest 18 and 18e look nearly alike.",
+   "details": "A leaked image of iPhone 18, iPhone 18e and iPhone Air 2 dummy models, shared by leaker Sonny Dickson via MacRumors, suggests the two cheaper models will look very similar. The iPhone 18's two rear cameras reportedly protrude directly from the back instead of sitting on a raised platform, while the 18e has one camera. The Air 2 dummy keeps a wide camera plateau and adds a second lens, matching analyst Jeff Pu's expectation of a 48-megapixel Ultra Wide camera. Bloomberg's Mark Gurman expects the 18 and 18e by March 2027.",
+   "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/",
+   "source": "MacRumors",
+   "kind": "rumor",
+   "simple": "Unconfirmed: leaked dummy phones suggest the next cheaper iPhones will look almost identical, with the Air gaining a second camera. Nothing is official yet, so there is nothing to act on."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Rumored: iPhone 20 thinner, bigger battery",
+   "note": "Leak also claims a redesigned MagSafe magnet ring.",
+   "details": "Apple's standard iPhone 20 could be thinner and lighter than the iPhone 18 while carrying a higher-capacity battery and a redesigned MagSafe system, per leaker Fixed Focus Digital via MacRumors. The leaker says Apple may replace MagSafe's single magnet ring with two concentric rings to strengthen the connection with accessories, and that the design, reportedly codenamed X4425, is still awaiting engineering validation. The phone would reportedly look much like the iPhone 18 from front and back. If Apple's split schedule holds, the standard model would follow the Pro models in spring 2028.",
+   "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
+   "source": "MacRumors",
+   "kind": "rumor",
+   "simple": "Unconfirmed: a leaker says a future iPhone could be thinner, last longer and grip magnetic accessories more strongly. It is far from launch and unproven, so there is nothing to act on."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Walmart Apple Pay rollout ends early 2027",
+   "note": "Online and in-app support is still spreading in US.",
+   "details": "Walmart expects to complete its rollout of Apple Pay and Google Pay for online and in-app purchases by early 2027, after updating its press release earlier this month. The retailer began accepting tap-to-pay in some Walmart and Sam's Club stores in August, ending years as a notable holdout that pushed its own QR-code-based Walmart Pay. Apple Pay is now reported available in the Walmart app, though some shoppers may not see it yet. Existing options such as Walmart Pay remain available, and tap-to-pay also covers physical cards.",
+   "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
+   "source": "MacRumors",
+   "kind": "platform",
+   "simple": "Walmart shoppers in the United States will soon be able to pay with Apple Pay online and in its app. Outside the United States, this changes nothing for your everyday shopping."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "OpenAI ends Intel Mac support Jan 15",
+   "note": "ChatGPT and Codex apps lose guarantees on old Macs.",
+   "details": "OpenAI will end support for the ChatGPT desktop app, the Codex command-line tool and the Codex IDE extension on Intel-based Macs on January 15, 2027. Existing installations will not be disabled, but OpenAI will no longer guarantee compatibility or bug fixes after that date, and users who may need to reinstall should check they can still download the Intel version first. The web version at chatgpt.com remains available. Separately, OpenAI plans to retire ChatGPT Classic, its previous desktop app for macOS and Windows, on January 30, 2027.",
+   "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/",
+   "source": "MacRumors",
+   "kind": "platform",
+   "simple": "Older Intel Macs will stop getting guaranteed ChatGPT and Codex app support from mid-January. The apps may keep working, and the website remains available, so most people need do nothing."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "California teen Apple rules start Jan 1",
+   "note": "New under-18 accounts need a parent to confirm age.",
+   "details": "From January 1, 2027, California users under 18 creating a new Apple Account will need a parent or guardian to confirm their age, Apple has told developers. Accounts created on or after that date will share age categories with developers automatically through Apple's Declared Age Range API when requested. Apple is pausing a similar Alabama rollout because that state has not finalized its rules, while Utah and Louisiana laws follow later in 2027. Age assurance is already live in places including Texas, the UK, Australia and Brazil.",
+   "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
+   "source": "MacRumors",
+   "kind": "platform",
+   "simple": "California teenagers opening a new Apple account will need a parent or guardian to confirm their age. It is a local rule for new accounts, so nothing changes for you."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Apple got Japan weather license late",
+   "note": "Forecasts ran without the required permit, now fixed.",
+   "details": "Apple provided weather forecasts to iPhone users in Japan without the required license, according to Kyodo News, until its Japanese subsidiary iTunes K.K. obtained permit No. 258 after the Japan Meteorological Agency raised the issue. Apple uses the agency's models and observations to produce its own forecasts, which Japanese law requires a license for, unlike simply displaying the agency's forecasts unchanged. It is unclear when the unlicensed forecasts began. The agency also granted Microsoft a license the same day, and the Weather app itself continues as before.",
+   "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/",
+   "source": "MacRumors",
+   "kind": "company",
+   "simple": "Apple was sending its own weather forecasts in Japan without the licence the law requires, and has now obtained one. The app keeps working as before, so nothing changes for users."
+  }
+ ]
 }
