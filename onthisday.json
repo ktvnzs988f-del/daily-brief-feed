@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-23T05:57:00Z",
-  "date": "12-23",
+  "at": "2026-12-24T05:56:32Z",
+  "date": "12-24",
   "items": [
     {
-      "year": 1954,
-      "title": "First successful kidney transplant",
+      "year": 1968,
+      "title": "Apollo 8 becomes first crew to orbit the Moon",
       "category": "Science",
-      "details": "Surgeons led by Joseph E. Murray at Boston's Peter Bent Brigham Hospital performed the first successful kidney transplantation, proving a donated organ could keep working in another person's body. Murray later shared the 1990 Nobel Prize in Medicine for work on organ and cell transplantation. The operation opened the modern transplant era, which now saves lives worldwide every year.",
-      "url": "https://en.wikipedia.org/wiki/Joseph_E._Murray"
+      "details": "Frank Borman, Jim Lovell and William Anders entered lunar orbit aboard Apollo 8, becoming the first humans to travel to the Moon and see its far side. Their Earthrise photograph showed Earth as a fragile blue world above the grey horizon, changing how humanity pictured its home and proving a lunar landing was within reach.",
+      "url": "https://en.wikipedia.org/wiki/Apollo_8"
     },
     {
-      "year": 1913,
-      "title": "Federal Reserve Act creates US central bank",
+      "year": 1979,
+      "title": "Soviet Union deploys troops into Afghanistan",
       "category": "World",
-      "details": "President Woodrow Wilson signed the Federal Reserve Act, creating the Federal Reserve System as the central banking system of the United States. Built after repeated banking panics, it gave the country a lender of last resort and a way to manage money and credit. Its interest-rate decisions still move markets, currencies and borrowing costs around the world.",
-      "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Act"
+      "details": "Soviet forces began deploying into Afghanistan, starting a war that lasted until February 1989. Afghan mujahideen, backed by Pakistan, the United States and others, resisted for nearly a decade. The conflict devastated Afghanistan, displaced millions, weakened the Soviet Union and helped shape the armed movements and instability that followed in the region.",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
     },
     {
-      "year": 1783,
-      "title": "Washington resigns as army commander",
-      "category": "World",
-      "details": "Having led the Continental Army to victory in the American Revolutionary War, George Washington resigned as commander-in-chief at the Maryland State House in Annapolis and returned to private life. A victorious general voluntarily surrendering power was almost unheard of. The act set a lasting precedent for civilian control and peaceful transfers of power in the young republic.",
-      "url": "https://en.wikipedia.org/wiki/George_Washington"
-    },
-    {
-      "year": 1790,
-      "title": "Jean-François Champollion is born",
+      "year": 1979,
+      "title": "First Ariane rocket launches from Kourou",
       "category": "France",
-      "details": "Jean-François Champollion, the French philologist who would decipher Egyptian hieroglyphs, was born on this day. A child prodigy who read Coptic, Greek, Latin, Hebrew and Arabic, he unlocked a writing system silent for well over a millennium. His breakthrough founded Egyptology and let ancient Egypt speak again in its own words, transforming archaeology and history.",
-      "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
+      "details": "The first Ariane 1 rocket lifted off from the Guiana Space Centre at Kourou, opening Europe's Ariane launcher family. Led by France's Aérospatiale for the European Space Agency, it was built to carry commercial satellites to geosynchronous orbit. Ariane gave Europe independent access to space and made Kourou a central launch site.",
+      "url": "https://en.wikipedia.org/wiki/Ariane_1"
     },
     {
-      "year": 1815,
-      "title": "Jane Austen's Emma is published",
+      "year": 1898,
+      "title": "Lebanese saint Charbel Makhlouf dies",
+      "category": "Lebanon",
+      "details": "Charbel Makhlouf, a Lebanese Maronite monk and priest famed for his life of prayer and solitude, died at Annaya. Canonised by Pope Paul VI in 1977, he became one of Lebanon's most beloved saints. His tomb at the Monastery of Saint Maron still draws pilgrims, including Christians, Muslims and Druze.",
+      "url": "https://en.wikipedia.org/wiki/Charbel_Makhlouf"
+    },
+    {
+      "year": 1818,
+      "title": "Silent Night is performed for the first time",
       "category": "Culture",
-      "details": "Jane Austen's Emma was first published, the last of her novels to appear during her lifetime, though its title page is dated 1816. A comedy of manners set among a few families in the Surrey village of Highbury, it explores the difficulties of genteel women in Regency England. It remains one of the most admired and adapted novels in English.",
-      "url": "https://en.wikipedia.org/wiki/Emma_(novel)"
+      "details": "Silent Night, with words by Joseph Mohr and music by Franz Xaver Gruber, was first performed at the church of St Nicholas in Oberndorf, Austria, on Christmas Eve. The gentle carol spread around the world, has been recorded more than 137,000 times, and remains one of Christmas's most recognisable songs.",
+      "url": "https://en.wikipedia.org/wiki/Silent_Night"
     }
   ]
 }
