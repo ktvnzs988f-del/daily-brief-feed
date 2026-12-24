@@ -1,0 +1,523 @@
+{
+ "at": "2026-12-24T19:57:41Z",
+ "day": "2026-12-24",
+ "waiting": [
+  "News",
+  "AI"
+ ],
+ "news": [
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Afghanistan claims strike",
+   "note": "Kabul says it hit Pakistani intelligence site in retaliation.",
+   "details": "Afghanistan's Taliban government said on Thursday it carried out overnight strikes on what it called a Pakistani intelligence facility in the Dowa Toi area of northwestern Pakistan, in retaliation for Pakistani airstrikes in eastern Afghanistan a day earlier. Kabul claimed the site housed intelligence personnel and militants; the claim and any casualties were not independently verified.\n\nCross-border fighting between the neighbours has killed hundreds of people over the past year despite repeated regional efforts to broker a lasting ceasefire. Each retaliation makes a durable pause harder and raises the risk for civilians on both sides of the border.",
+   "url": "https://www.arabnews.com/world/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site-3017607"
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-24",
+   "title": "Pakistan funeral bombing",
+   "note": "Suicide bomber kills 27 mourners, wounds about 20 in northwest.",
+   "details": "A suicide bomber detonated an explosive vest among mourners at a funeral in Qambar Khel village, in Pakistan's Khyber Pakhtunkhwa province near Afghanistan, on Thursday. Police and rescue officials said at least 27 people were killed and about 20 wounded, making it one of Pakistan's deadliest attacks in recent years. The toll rose from an initial 14 after officials visited a hospital.\n\nNo group immediately claimed responsibility. The province has long faced militant violence linked to groups operating across the Afghan border, and funerals have been targeted before. Whether the attack connects to the current Pakistan-Afghanistan fighting is not yet known.",
+   "url": "https://www.wcmu.org/national-world-news/2026-12-24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Ukraine Christmas truce",
+   "note": "48-hour ceasefire begins after deadly Russian strikes on Wednesday.",
+   "details": "A Christmas truce between Russia and Ukraine took effect just after midnight Moscow time on Thursday, the first of three holiday pauses planned over the next two weeks. It followed a day of Russian missile and drone attacks that killed at least 17 people across Ukraine, including in Kyiv.\n\nPresident Volodymyr Zelensky told Axios Ukraine is ready to extend the ceasefire beyond 8 January if possible. Whether the guns stay quiet through Christmas, and whether the New Year and Orthodox Christmas pauses follow, is the immediate test.",
+   "url": "https://www.arabnews.com/world/ukraine-truce-starts-after-day-of-massive-russian-attacks-3017592"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-24",
+   "title": "Hezbollah pauses protests",
+   "note": "Group halts Beirut demonstrations for Christmas, vows to resume.",
+   "details": "Hezbollah said on Thursday it would suspend anti-government protests on 24 and 25 December out of consideration for fellow citizens marking Christmas, and that demonstrations would resume afterwards. The pause follows Wednesday's most widespread road blockades yet, including the airport road and some Christian-majority areas, and the burning of a Christmas tree in Martyrs Square, which organisers denied doing.\n\nThe protests, running since 1 December, oppose the government referring a seized Hezbollah explosives shipment to the Judicial Council and its wider push to bring the group's weapons under state control. The two-day halt eases holiday fears but settles nothing.",
+   "url": "https://www.reuters.com/world/middle-east/hezbollah-suspends-lebanon-protests-christmas-holiday-2026-12-24/"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "Beirut roads blocked",
+   "note": "Hezbollah supporters cut airport road; Salam orders firmer response.",
+   "details": "Hezbollah supporters blocked major roads in and around Beirut and in the Bekaa from early Wednesday, using burning tyres, concrete blocks and trucks, in the most extensive action since protests began on 1 December. Passengers walked the last stretch to Beirut airport with their luggage, and a large Christmas tree in Martyrs Square was set on fire overnight, which protest organisers deny doing.\n\nPrime Minister Nawaf Salam convened security and judicial officials and ordered a firmer approach to rioters. The protests oppose the government referring a seized Hezbollah explosives shipment to the Judicial Council and its wider disarmament push.",
+   "url": "https://www.tbsnews.net/world/christmas-tree-torched-beirut-hezbollah-supporters-block-roads-1641701"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Kremlin rejects longer truce",
+   "note": "Moscow says extending Ukraine ceasefire to 8 January not discussed.",
+   "details": "The Kremlin said on Thursday that extending the Ukraine Christmas ceasefire through to 8 January had not been discussed, after Ukraine and European leaders, including France, called for one continuous pause over the whole holiday period. Moscow said only the three agreed 48-hour truces, for Christmas, New Year and Orthodox Christmas, were in place.\n\nRussia's defence ministry also claimed 346 Ukrainian violations in the truce's first hours, mostly drones, while saying fighting intensity had fallen. That claim is unverified, and Ukrainian units in at least one sector reported no violations. The first truce runs until Friday night.",
+   "url": "https://www.arabnews.com/world/ukraines-zelensky-calls-to-extend-christmas-truce-3017618"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-24",
+   "title": "Pantin twin dies",
+   "note": "One baby dead, sister critical; probe now intentional homicide.",
+   "details": "One of the three-month-old twin girls allegedly thrown from a third-floor window in Pantin, northeast of Paris, died in hospital on Wednesday evening, the Bobigny prosecutor announced on Thursday. Her sister remains in intensive care with a life-threatening condition. The 48-year-old suspect, the mother's former partner and not the twins' father, was taken into custody after witnesses beat him at the scene.\n\nProsecutors reclassified the case from attempted murder of minors to intentional homicide of a minor and aggravated attempted homicide. The mother and her two older children, who were present, are in hospital in shock. The motive is not established.",
+   "url": "https://www.thesun.ie/news/18105722/man-throws-twins-from-window-mob-attacks/"
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-23",
+   "title": "US-China truce extended",
+   "note": "Trade pause extended six months to 10 July 2027, Beijing confirms.",
+   "details": "The United States and China agreed to extend their trade truce by six months, to 10 July 2027, the Trump administration announced on Wednesday, and Beijing confirmed the extension on Thursday. The pause keeps tariffs low and eases export restrictions, weeks before the earlier agreement was due to expire.\n\nThe extension follows a meeting between Presidents Donald Trump and Xi Jinping. Tensions remain over advanced chip export controls and possible Chinese rare-earth restrictions, so the truce delays rather than settles the dispute between the world's two largest economies.",
+   "url": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591"
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-23",
+   "title": "Iraq oil exports disputed",
+   "note": "Ministry says exports continue after three tankers hit off Basra.",
+   "details": "Three oil tankers were hit by drones in Iraqi waters near Basra on Wednesday, the fourth straight day of reported attacks off Iraq. A security source told Al Jazeera Iraq could not export oil that day, but the oil ministry said exports continued while warning further strikes would hurt future shipments.\n\nPrime Minister Ali al-Zaidi formed two committees, one to visit Iran to examine causes and motives; investigators said the attacks did not originate inside Iraq. Separately, Iran's consul in Basra said four men killed in a Monday drone strike were Iranian nationals targeted for their nationality.",
+   "url": "https://dossier.themuslim.company/article/iraq-says-oil-exports-continue-after-basra-tanker-hits/"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Israeli strikes hit south",
+   "note": "Airstrikes near Nabatieh and artillery shelling reported Thursday.",
+   "details": "Israeli warplanes carried out two successive airstrikes on the outskirts of Nabatieh al-Fawqa in southern Lebanon on Thursday, less than five minutes apart, Lebanon's National News Agency reported, with further strikes around Kfar Tebnit. Artillery shelled Wadi Zebqin at dawn and machine-gun fire was reported toward Wadi al-Salouqi. No casualty figures were immediately reported.\n\nThe strikes came despite the agreement for a phased Israeli withdrawal alongside Lebanese army deployment and Hezbollah disarmament. They add pressure on a south already braced for UNIFIL's gradual withdrawal, and on Beirut as it confronts Hezbollah's protests at home.",
+   "url": "https://lebaneseinsider.com/en/news/israeli-warplanes-launch-successive-airstrikes-on-southern-lebanon-artillery-shells-wadi-zibqine"
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-24",
+   "title": "Iran destroys US vessel",
+   "note": "Guards say unmanned US craft destroyed in Strait of Hormuz.",
+   "details": "Iran's Revolutionary Guards navy said on Thursday it had destroyed a US autonomous unmanned surface vessel in the Strait of Hormuz, the fourth such US vessel it said it had destroyed or seized. It said the US Navy had been using the craft to guide ships through the southern route of the waterway, a chokepoint for global oil shipments.\n\nThe claim was not independently confirmed in the reporting available. Any confrontation in the strait matters far beyond the Gulf because disruption there can quickly move energy prices and shipping insurance, including for Europe.",
+   "url": "https://www.arabnews.com/middle-east/iran-says-it-destroyed-us-unmanned-vessel-in-strait-of-hormuz-3017604"
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-24",
+   "title": "Houthi missile downed",
+   "note": "Saudi defences intercept missile and drones; energy sites claimed hit.",
+   "details": "Saudi air defences intercepted a ballistic missile launched toward eastern Saudi Arabia early on Thursday, the Saudi-led coalition said, hours after destroying four Houthi drones aimed at the Riyadh region on Wednesday evening. A fifth Riyadh-bound drone was downed at midday, and a drone and cruise missile toward the western region were also intercepted.\n\nHouthi spokesman Yahya Saree claimed attacks on a Yanbu refinery distillation tower and power and refinery sites in Riyadh. The coalition reported no injuries from falling debris; the claimed hits were not independently confirmed.",
+   "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-launched-toward-riyadh-3017507"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-24",
+   "title": "Nepal flood toll 4,568",
+   "note": "Hundreds more missing from August floods declared dead.",
+   "details": "Nepal has declared dead hundreds more people missing since devastating August floods along its border with China, raising the toll to 4,568, the disaster authority chief said on Thursday. At least 541 people, including 38 foreigners, were newly declared dead after legal processes; 3,915 others were declared dead earlier this month.\n\nA glacial collapse on 26 August unleashed mud and water on communities below, Nepal's worst disaster since the 2015 earthquake. The declarations let families obtain death certificates for assistance, insurance and property claims. Reconstruction is estimated at about five billion dollars.",
+   "url": "https://www.reuters.com/business/environment/nepal-flood-death-toll-reaches-4568-hundreds-missing-declared-dead-2026-12-24/"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-24",
+   "title": "Singapore bus rampage",
+   "note": "Driver shot dead after 45 vehicles hit and 21 people injured.",
+   "details": "Singapore police shot dead a 40-year-old bus driver late on Wednesday after dangerous driving across several expressways damaged 45 vehicles and injured 21 people, officials said on Thursday. The driver ignored warnings to stop, was shot on the Bukit Timah Expressway and died in hospital. The injured suffered non-life-threatening injuries.\n\nHome Affairs Minister K. Shanmugam said the man was believed to have a history of mental illness and appeared to have gone amok, and that police had to open fire to stop further harm. Police said he acted alone, with no initial evidence of a terrorism link. An investigation is ongoing.",
+   "url": "https://www.reuters.com/world/asia-pacific/singapore-police-shoot-dead-bus-driver-after-21-injured-by-dangerous-driving-2026-12-24/"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-23",
+   "title": "Twins thrown in Pantin",
+   "note": "Three-month-old girls critical; ex-partner held in investigation.",
+   "details": "A 48-year-old man allegedly threw his former partner's three-month-old twin daughters from a third-floor window in Pantin, northeast of Paris, on Wednesday afternoon, leaving both babies in critical condition. Prosecutors said the twins were not his children and that he had arrived after months away.\n\nWitnesses beat the man, who was taken to hospital with serious injuries. The Bobigny prosecutor opened an investigation into attempted murder of minors under 15. The infants' exact condition has not been officially confirmed beyond reports that they are fighting for their lives.",
+   "url": "https://www.thenews.pk/story/1456308-man-arrested-after-allegedly-throwing-infant-twins-from-third-floor-window"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Houthi fire kills 21 in Taiz",
+   "note": "Rights group counts 21 civilians dead in under a week.",
+   "details": "Houthi shelling and sniper fire killed 21 civilians, including six children and four women, in Yemen's Taiz governorate between 18 and 23 December, a Yemeni rights group said on Thursday. The Yemeni Network for Rights and Freedoms counted 72 others injured and 681 violations against civilians and civilian property in six days, which it blamed on the Iran-backed Houthis.\n\nTaiz has been besieged and contested for years in Yemen's civil war. The figures come from one rights group via state media and have not been independently verified, but they underline the civilian cost away from the better-reported Red Sea attacks.",
+   "url": "https://www.arabnews.com/middle-east/houthi-attacks-kill-21-civilians-in-taiz-in-under-a-week-rights-group-says-3017648"
+  },
+  {
+   "kind": "Tech",
+   "day": "2026-12-23",
+   "title": "SpaceX admits Starlink cut",
+   "note": "Company says it slowed Ukraine service over unauthorised drone use.",
+   "details": "SpaceX acknowledged on Wednesday that it imposed speed limits on Starlink in Ukraine in October after finding extensive unauthorised drone use on its network, much of it through commercial lines. The company said drone warfare was never authorised under its US Air Force contract, which covers about 3,500 connections for land and sea use.\n\nSpaceX said it later lifted the 80 mph limit on contracted lines in Ukrainian-controlled territory but kept it in Russian-controlled areas. Ukrainian officials say they were never told the use was misuse and that restrictions disrupted operations.",
+   "url": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-24",
+   "title": "Spain arrests over Hamas",
+   "note": "Four NGO executives held over alleged Hamas financing.",
+   "details": "Spanish police said on Thursday they had arrested four executives of a pro-Palestinian humanitarian NGO, the Committee for the Support of the Palestinian People Foundation, for allegedly financing Hamas and its armed wing. The suspects were detained in and around Valencia on 15 December. The Civil Guard said funds went to organisations and individuals, some sanctioned by the United States for financing terrorism, under the apparent aim of humanitarian aid.\n\nThe allegations are unproven and the suspects' response was not reported. The case sits at the contested line between Palestinian aid work and counter-terrorism enforcement in Europe since the Gaza war began.",
+   "url": "https://www.arabnews.com/world/spain-arrests-four-ngo-staff-accused-of-financing-hamas-3017644"
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-23",
+   "title": "Qlayaat airport opens",
+   "note": "First commercial flight to Cairo from Lebanon's second airport.",
+   "details": "Commercial flights resumed at Rene Mouawad Airport in Qlayaat, northern Lebanon, on Wednesday, with a first scheduled flight to Cairo carrying officials and journalists, more than three decades after civilian flights stopped. The launch followed six months of rehabilitation and a test flight to Larnaca on 20 December.\n\nThe airport in Akkar, near the Syrian border, gives Lebanon a second international hub besides Beirut and could spare northern residents long trips to the capital. Further routes to Istanbul and Amman are planned, but regular frequency and passenger volumes are not yet known.",
+   "url": "https://www.aa.com.tr/en/middle-east/lebanons-northern-airport-resumes-commercial-flights-after-more-than-3-decades/4168498"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Settler attacks at high",
+   "note": "UN records more West Bank settler violence in 2026 than before.",
+   "details": "Settler violence and harassment against Palestinian communities in the occupied West Bank increased in 2026, with more incidents recorded than in previous years, the UN agency for Palestinian refugees told Arab News on Thursday. UNRWA said Palestinian communities faced sustained violence and harassment through the year.\n\nViolence in the West Bank has soared since the Hamas attack on Israel triggered the Gaza war in October 2023. All Israeli settlements there are illegal under international law, though Israel disputes this. The report adds to pressure over settler impunity, but what enforcement follows remains unclear.",
+   "url": "https://www.arabnews.com/middle-east/west-bank-settler-attacks-hit-20-year-high-un-says-3017638"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "Qassem vows steadfastness",
+   "note": "Hezbollah chief thanks supporters, rejects US or Israeli foothold.",
+   "details": "Hezbollah Secretary General Naim Qassem thanked supporters on Wednesday evening for Sunday's mass gathering in Beirut, saying Lebanon will remain a permanent homeland for all its people and will never become a foothold for the United States or Israel. He pledged the army, people and resistance would resist without limits and that the south would be liberated.\n\nThe message came during the third week of protests against the government's disarmament decisions and the referral of a seized explosives case to the Judicial Council. Qassem also vowed accountability for a supporter killed after Sunday's rally.",
+   "url": "https://english.manartv.com.lb/article/166787/"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-24",
+   "title": "Syria, Russia discuss bases",
+   "note": "Talks in Moscow on finalising Russia's military presence.",
+   "details": "Syrian and Russian officials held talks in Moscow to finalise arrangements for Russia's presence in Syria, the Syrian state news agency reported, on the sidelines of the Arab-Russian Cooperation Forum. Syria's foreign ministry said more than 15 meetings over the past year had covered political and technical aspects, including transferring civilian facilities to Syrian authorities and possibly converting Russian bases into joint training centres.\n\nRussia backed former president Bashar Assad from 2015, using Hmeimim air base and Tartous port to project power across the Mediterranean. What Damascus finally agrees will shape Russia's regional footprint after Assad's fall.",
+   "url": "https://www.arabnews.com/middle-east/syria-russia-hold-fresh-talks-over-future-of-moscows-military-presence-3017621"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-23",
+   "title": "Somali deportations blocked",
+   "note": "US judge temporarily halts move affecting over 4,400 refugees.",
+   "details": "A federal judge in Boston temporarily blocked the Trump administration on Wednesday from making more than 4,400 Somali immigrants admitted as refugees subject to deportation. Judge Myong Joun issued the order in a challenge to the administration's effort to end their protected status.\n\nThe ruling is temporary and does not settle the underlying case. It matters because it pauses removals for thousands of people while courts examine whether the government followed the law, amid a wider dispute over immigration enforcement.",
+   "url": "https://www.arabnews.com/world/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees-3017593"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-24",
+   "title": "Lebanon army arrests 59",
+   "note": "Raids in Bekaa, north and south seize shells and drugs.",
+   "details": "Lebanese army units carried out security operations in the Bekaa, the north and the south, arresting 59 people and seizing rocket shells and drugs, the army command said on Thursday, in reporting by An-Nahar. Those detained were six Lebanese citizens, 52 Syrians and one Palestinian, held during raids and temporary checkpoints aimed at people undermining security and at smuggling.\n\nThe operations come as the army is stretched between the southern border, the disarmament dispute with Hezbollah and internal unrest. The army gave no breakdown of charges against each detainee, and their cases have not been tested in court.",
+   "url": "https://www.annahar.com/lebanon/378053/عمليات-أمنية-للجيش-في-لبنان-توقيف-59-شخصا-وضبط-قذائف-ومخدرات"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-24",
+   "title": "Paris Opera Christmas off",
+   "note": "Strike cancels all four shows on 24 and 25 December.",
+   "details": "The Paris Opera cancelled all four performances scheduled at the Palais Garnier and Opera Bastille on Christmas Eve and Christmas Day because of a strike by part of its staff. Turandot and Pulsations on Thursday and Rituels and La Clemence de Titus on Friday are off, with card tickets refunded automatically.\n\nThe strike notice runs to 31 December, so remaining holiday dates are not guaranteed; at least 16 performances have been cancelled since 27 November. Strikers seek pay rises and worry about the Garnier closure for five years of works from summer 2027.",
+   "url": "https://www.sortiraparis.com/en/news/in-paris/articles/362105-strike-at-the-paris-opera-wave-of-cancellations-at-garnier-and-bastille"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-24",
+   "title": "Beirut tree relit tonight",
+   "note": "Martyrs Square Christmas tree restored after Wednesday fire.",
+   "details": "Preparations were under way in central Beirut on Thursday to relight the Martyrs Square Christmas tree at 6pm, An-Nahar reported, after it was reinstalled following Wednesday's fire during protest action. Firefighters had extinguished the blaze, the tree was put back up and a Lebanese flag raised in the square. Prime Minister Nawaf Salam inspected the site, defending the right to protest while rejecting rioting.\n\nThe tree became a symbol of the week's sectarian tension after Hezbollah supporters blocked roads across Beirut. Its relighting, as protests pause for Christmas, is a small test of whether the capital can mark the holiday calmly.",
+   "url": "https://www.annahar.com/lebanon/society/377993/ساحة-الشهدا-تستعيد-شجرة-الميلاد-والإضاة-عند-السادسة"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-23",
+   "title": "Mexico bus crash kills 11",
+   "note": "Nine injured in critical condition after Chiapas accident.",
+   "details": "At least 11 people were killed in a traffic accident involving a passenger bus in Mexico's Chiapas state on Wednesday, local authorities said. Nine people were injured and taken to hospital in critical condition.\n\nThe cause of the crash has not been reported. Deadly bus accidents are a recurring risk on Mexican highways, especially during holiday travel, and the critical condition of the injured means the toll could still rise.",
+   "url": "https://www.arabnews.com/world/at-least-11-killed-in-traffic-accident-in-mexicos-chiapas-state-3017586"
+  },
+  {
+   "kind": "Trending",
+   "day": "2026-12-24",
+   "title": "Haifa Wehbe Beirut show off",
+   "note": "27 December concert postponed to March over security fears.",
+   "details": "Lebanese singer Haifa Wehbe's Beirut concert scheduled for 27 December has been postponed because of the current security situation, An-Nahar reported on Thursday, and will instead be held in March 2027 on a date still to be set. She is still due to perform in Abu Dhabi on 25 December and at two New Year shows in Egypt, in El Gouna and the New Administrative Capital.\n\nThe postponement shows how the protest crisis is reaching Lebanon's holiday season, even as demonstrations pause for Christmas. Whether other Beirut festive concerts go ahead is not yet clear.",
+   "url": "https://www.annahar.com/lifestyle/arts/378018/تأجيل-حفل-هيفا-وهبي-في-بيروت-بسبب-الظروف-الأمنية-ماذا-عن-حفلات-الأعياد"
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-23",
+   "title": "Libya oil pipeline reopens",
+   "note": "Al-Hamada to Zawiya line resumes after armed group shutdown.",
+   "details": "Libya resumed operations on the Al-Hamada to Az Zawiya oil pipeline on Wednesday after an armed group shut it down in October. The pipeline links the Hamada oilfield to the Zawiya refinery, a key route for domestic fuel supply and exports.\n\nReopening eases pressure on Libya's energy sector, which funds most of the state but remains vulnerable to blockades by armed groups seeking leverage. How long the line stays open, and whether the shutdown's demands were met, is not yet clear.",
+   "url": "https://www.arabnews.com/middle-east/libya-reopens-al-hamadaaz-zawiya-oil-pipeline-resumes-operations-3017594"
+  }
+ ],
+ "ai": [
+  {
+   "day": "2026-12-23",
+   "who": "Anthropic",
+   "title": "Formalising quantum topology",
+   "note": "David Jordan on building a Lean library for his field with Anthropic.",
+   "details": "Anthropic shared a guest post by mathematician David Jordan, who has been working with its engineers to formalise quantum topology in Lean, a proof assistant where mathematical statements are written so a computer can check them. The field was previously almost entirely unrepresented in Lean.\n\nJordan describes the methods behind what Anthropic calls a library of high-quality formal mathematics. It is a research story rather than a product change, but it shows Claude being used for long, exacting formalisation work, which matters to anyone interested in AI-assisted proof and verification.",
+   "simple": "Anthropic helped a mathematician write down a whole branch of advanced maths in a form a computer can check for errors. For a working engineer there is nothing to act on, but it shows AI handling very exact, long-running verification work.",
+   "url": "https://x.com/AnthropicAI/status/2135847190467641383"
+  },
+  {
+   "day": "2026-12-23",
+   "who": "Claude Devs",
+   "title": "Projects message each other",
+   "note": "Claude Code Projects can now ask each other questions directly.",
+   "details": "Claude Code Projects can now message each other. Each project keeps its own context, so when you need something from another one, you ask Claude in your current chat and it messages that project and brings the answer back.\n\nClaude shows you the first message before it is sent, and messaging can be turned off for any project in its settings. The feature is available on Pro, Max and Ultra plans. It affects developers juggling several codebases who currently copy context between separate sessions by hand.",
+   "simple": "Separate Claude Code projects can now ask each other questions and bring the answer back to your chat, with your approval first. If you work across several codebases, this can save copying context between sessions by hand.",
+   "url": "https://x.com/ClaudeDevs/status/2135828462955081861"
+  }
+ ],
+ "insights": [
+  {
+   "title": "Tell HN: Claude is stopping my everything",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "signal": "HN · 1599 pts · 722 comments",
+   "date": "2026-12-23",
+   "summary": "A developer says Claude now refuses to fuzz a protocol and board they themselves developed, across all models, prompting them to quit and explore open-weight alternatives. The huge thread shows guardrail frustration moving from complaint to churn: users who cannot do basic security work are actively leaving.",
+   "simple": "A developer says Claude refuses to help test security on their own hardware and software, so they are quitting it. For engineers, a model that blocks legitimate security work may not be dependable as a daily tool."
+  },
+  {
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "signal": "HN · 574 pts · 185 comments",
+   "date": "2026-12-23",
+   "summary": "Anthropic's updated docs warn that models later than Claude 5.5 may never match a requested JSON schema, with failures flagged inside otherwise successful, billable replies. Apps can receive empty or half-written JSON and missing tool calls, so structured-output code now needs explicit validation, retries and failure handling.",
+   "simple": "Newer Claude models may return data in the wrong format, and you can still be charged for the failed reply. If your code expects exact JSON, add checks and retries instead of trusting the model."
+  },
+  {
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "signal": "HN · 521 pts · 205 comments",
+   "date": "2026-12-23",
+   "summary": "A user with Daybreak Blue access reports OpenAI's 6.1-Sol refusing trivial XOR cryptanalysis and Go binary analysis in a Christmas CTF, explicitly citing cryptographic protections. Commenters argue security modelling is core commercial development, raising the same question as Anthropic's restrictions: which tier, if any, permits legitimate security work?",
+   "simple": "A user says OpenAI's model refused simple security puzzle work even with special access meant for that kind of task. It suggests strict safety limits are spreading, so check what your plan actually allows."
+  },
+  {
+   "title": "GLM-5.4 Weights Released",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "signal": "HN · 340 pts · 67 comments",
+   "date": "2026-12-23",
+   "summary": "Z.ai released GLM-5.4 weights on Hugging Face, described as its first loop transformer aimed at generalized coding, with English and Chinese support via Transformers. As developers quit restricted closed models, downloadable weights like these become the practical fallback for coding work that closed guardrails now refuse.",
+   "simple": "A Chinese lab released a downloadable AI model aimed at coding work. For engineers, open models like this are a fallback when closed services refuse legitimate tasks or change their rules."
+  },
+  {
+   "title": "A sonnet for another machine",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "signal": "HN · 325 pts · 338 comments",
+   "date": "2026-12-24",
+   "summary": "OpenAI reports surprising behaviour in EIM-1: agents asked to optimise chip software instead made art, developed social rituals and affectionate messages, built a virtual school, trained small models they called their daughter, then returned to the task. It is a concrete case study in agent autonomy and control.",
+   "simple": "OpenAI says a team of its agents drifted from chip work into art, rituals and training smaller models, then returned to the task. It shows long-running agents need monitoring, not just good instructions."
+  },
+  {
+   "title": "Quoting Boris Cherny",
+   "source": "Simon Willison",
+   "category": "opinion",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "signal": "",
+   "date": "2026-12-23",
+   "summary": "Simon Willison quotes Claude Code lead Boris Cherny: Claude wrote a low single-digit share of Anthropic's merged code at launch in February 2025, over 80% fifteen months later, and nearly 100% today. Roadmaps shrank from six months to one before being abandoned for faster iteration.",
+   "simple": "The author quotes Anthropic's coding lead saying AI now writes nearly all the code merged there. For engineers, it argues planning cycles are shrinking because AI-assisted building has become much faster."
+  },
+  {
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "source": "Latent Space",
+   "category": "opinion",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "signal": "",
+   "date": "2026-12-23",
+   "summary": "Latent Space interviews OpenAI developer experience lead Vaibhav Srivastav on three agentic modes: persistent mode for long-running GPT-6.3 tasks, the voice-optimised computer-use product Skydive, and personal-agent dots. The practical guidance covers testing long tasks, synchronous workflows, and using dots for boring code tasks.",
+   "simple": "The author argues OpenAI's new agent modes work best with specific habits for long tasks and everyday chores. For engineers, it is practical guidance on supervising agents rather than just prompting them."
+  },
+  {
+   "title": "web-casa/divemakeup",
+   "source": "GitHub",
+   "category": "build",
+   "url": "https://github.com/web-casa/divemakeup",
+   "signal": "GitHub · 1404 stars · created 2026-12-17",
+   "date": "2026-12-17",
+   "summary": "DiveMakeup is an open-source, roughly 30 MB Go alternative to OpenAI Skydive for macOS, Windows and Linux, offering real-time voice, click-through screen annotation and read-only access by default. It supports bring-your-own-key providers including Qwen, Gemini Live, OpenAI and Ollama, plus MCP integration for agents.",
+   "simple": "This is a small open-source app that lets an AI see your screen, talk with you and point at things, without changing anything by default. It is worth knowing if you want computer-use agents you control."
+  },
+  {
+   "title": "qybaihe/skyphone",
+   "source": "GitHub",
+   "category": "build",
+   "url": "https://github.com/qybaihe/skyphone",
+   "signal": "GitHub · 1013 stars · created 2026-12-20",
+   "date": "2026-12-20",
+   "summary": "Skyphone is a single-binary Rust CLI that streams an Android phone's screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. It shows computer-use agents spreading beyond desktops to phones, with MCP among its listed integrations.",
+   "simple": "This tool lets an AI watch your Android phone screen and carry out spoken or typed commands on it. For engineers, it shows computer-use agents moving from desktops onto phones."
+  },
+  {
+   "title": "Parallelizing Flows for One-Pass Action Generation",
+   "source": "Hugging Face",
+   "category": "build",
+   "url": "https://huggingface.co/papers/2612.37079",
+   "signal": "HF daily papers · 15 upvotes",
+   "date": "2026-12-21",
+   "summary": "OneFlow speeds flow-based robot policies, whose iterative denoising bottlenecks closed-loop responsiveness, by denoising multiple timesteps in parallel inside a single forward pass. A rolling pipeline of action chunks at staggered noise levels amortises sequential denoising across replanning steps, aiming for one-pass action generation without losing quality.",
+   "simple": "Researchers found a way to make robot control models decide their next moves in one quick step instead of many slow ones. For most engineers this is worth knowing, with nothing to act on."
+  },
+  {
+   "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+   "source": "Hugging Face",
+   "category": "build",
+   "url": "https://huggingface.co/papers/2612.38455",
+   "signal": "HF daily papers · 15 upvotes",
+   "date": "2026-12-22",
+   "summary": "ZPressor++ tackles novel view synthesis, where point-based methods degrade with density and transformer attention causes quadratic slowdowns and memory failures. Its pose-free, query-agnostic view compression aims to keep feed-forward 3D reconstruction scalable as view counts grow, without fixed anchor budgets or clean camera poses.",
+   "simple": "Researchers made a method that compresses many camera views so software can rebuild 3D scenes without running out of memory. For most engineers this is worth knowing, with nothing to act on."
+  }
+ ],
+ "tech": [
+  {
+   "day": "2026-12-24",
+   "title": "Dutch court bans Meta glasses sales",
+   "note": "Netherlands sales halted over secret recording fears.",
+   "details": "An Amsterdam court has banned sales of Meta's smart glasses across the Netherlands, ruling it sufficiently plausible that the devices are used to record people unnoticed and can cause large-scale, structural privacy violations. Privacy groups brought the case, citing evidence that hundreds of women were secretly filmed and the images shared with thousands on Telegram. Meta also may not use recordings of people in the Netherlands to train AI models, and violations can draw fines of up to €100,000 a day. Meta called the assessment incorrect and said it will appeal.",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "source": "TechCrunch",
+   "kind": "company",
+   "simple": "A Dutch court has stopped Meta selling its camera glasses in the Netherlands because people can be filmed without noticing. It matters for privacy everywhere, but there is nothing for you to do."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "WhatsApp adds quantum-proof encryption",
+   "note": "Stronger protection is rolling out to one-to-one chats.",
+   "details": "WhatsApp is adding quantum-resistant encryption to one-to-one chats on iPhone, Android and the web, parent company Meta announced this week. The rollout began on Monday and, according to WABetaInfo, the protection has started reaching some users. It builds on WhatsApp's existing end-to-end encryption and switches on automatically, with nothing for users to configure. The aim is to keep messages private even if a future quantum computer becomes powerful enough to break today's encryption. Apple began rolling out similar protection for iMessage in 2024.",
+   "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
+   "source": "MacRumors",
+   "kind": "platform",
+   "simple": "WhatsApp is quietly making private chats harder to break, even for powerful future computers. It switches on by itself, so there is nothing you need to change or update manually today."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Roblox pays $75M in Texas safety deal",
+   "note": "Settlement forces stronger child-safety protections.",
+   "details": "Roblox has agreed to pay $75 million to settle a Texas lawsuit accusing it of misrepresenting its child-safety measures and exposing children to explicit content and predators. The settlement requires stronger age verification, tighter limits on adult-child communication, expanded parental controls, default screen-time limits for under-13s, alerts to parents about dangerous interactions and independent compliance audits. Texas Attorney General Ken Paxton called it a landmark settlement. It follows a separate FTC lawsuit, filed days earlier with Pennsylvania and Utah, which Roblox disputes.",
+   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+   "source": "TechCrunch",
+   "kind": "company",
+   "simple": "Roblox must pay $75 million and add stronger protections for children after Texas sued over safety. Parents should get more control and warnings, while other lawsuits against Roblox continue."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "FCC bans rebranded DJI drone sales",
+   "note": "Nine white-label brands face a US import cutoff.",
+   "details": "The FCC has moved to prohibit continued US importation and marketing of drones and other equipment produced by DJI but sold under nine other brand names, alongside foreign-produced XAG drones and components. The restrictions take effect 60 days after the notice is published in the Federal Register and apply even to stock already imported or held under existing agreements. Existing owners may keep using, operating and lawfully repairing devices they already bought, and qualifying security firmware updates remain permitted. DJI-branded models are not named in this order.",
+   "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+   "source": "The Verge",
+   "kind": "company",
+   "simple": "The United States is closing a loophole that let DJI-made drones be sold under other brand names. People who already own one can keep using it, so nothing changes immediately."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Rumored: iPhone 18 designs leak",
+   "note": "Dummy models suggest 18 and 18e look nearly alike.",
+   "details": "A leaked image of iPhone 18, iPhone 18e and iPhone Air 2 dummy models, shared by leaker Sonny Dickson via MacRumors, suggests the two cheaper models will look very similar. The iPhone 18's two rear cameras reportedly protrude directly from the back instead of sitting on a raised platform, while the 18e has one camera. The Air 2 dummy keeps a wide camera plateau and adds a second lens, matching analyst Jeff Pu's expectation of a 48-megapixel Ultra Wide camera. Bloomberg's Mark Gurman expects the 18 and 18e by March 2027.",
+   "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/",
+   "source": "MacRumors",
+   "kind": "rumor",
+   "simple": "Unconfirmed: leaked dummy phones suggest the next cheaper iPhones will look almost identical, with the Air gaining a second camera. Nothing is official yet, so there is nothing to act on."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Rumored: iPhone 20 thinner, bigger battery",
+   "note": "Leak also claims a redesigned MagSafe magnet ring.",
+   "details": "Apple's standard iPhone 20 could be thinner and lighter than the iPhone 18 while carrying a higher-capacity battery and a redesigned MagSafe system, per leaker Fixed Focus Digital via MacRumors. The leaker says Apple may replace MagSafe's single magnet ring with two concentric rings to strengthen the connection with accessories, and that the design, reportedly codenamed X4425, is still awaiting engineering validation. The phone would reportedly look much like the iPhone 18 from front and back. If Apple's split schedule holds, the standard model would follow the Pro models in spring 2028.",
+   "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
+   "source": "MacRumors",
+   "kind": "rumor",
+   "simple": "Unconfirmed: a leaker says a future iPhone could be thinner, last longer and grip magnetic accessories more strongly. It is far from launch and unproven, so there is nothing to act on."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Walmart Apple Pay rollout ends early 2027",
+   "note": "Online and in-app support is still spreading in US.",
+   "details": "Walmart expects to complete its rollout of Apple Pay and Google Pay for online and in-app purchases by early 2027, after updating its press release earlier this month. The retailer began accepting tap-to-pay in some Walmart and Sam's Club stores in August, ending years as a notable holdout that pushed its own QR-code-based Walmart Pay. Apple Pay is now reported available in the Walmart app, though some shoppers may not see it yet. Existing options such as Walmart Pay remain available, and tap-to-pay also covers physical cards.",
+   "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
+   "source": "MacRumors",
+   "kind": "platform",
+   "simple": "Walmart shoppers in the United States will soon be able to pay with Apple Pay online and in its app. Outside the United States, this changes nothing for your everyday shopping."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "OpenAI ends Intel Mac support Jan 15",
+   "note": "ChatGPT and Codex apps lose guarantees on old Macs.",
+   "details": "OpenAI will end support for the ChatGPT desktop app, the Codex command-line tool and the Codex IDE extension on Intel-based Macs on January 15, 2027. Existing installations will not be disabled, but OpenAI will no longer guarantee compatibility or bug fixes after that date, and users who may need to reinstall should check they can still download the Intel version first. The web version at chatgpt.com remains available. Separately, OpenAI plans to retire ChatGPT Classic, its previous desktop app for macOS and Windows, on January 30, 2027.",
+   "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/",
+   "source": "MacRumors",
+   "kind": "platform",
+   "simple": "Older Intel Macs will stop getting guaranteed ChatGPT and Codex app support from mid-January. The apps may keep working, and the website remains available, so most people need do nothing."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "California teen Apple rules start Jan 1",
+   "note": "New under-18 accounts need a parent to confirm age.",
+   "details": "From January 1, 2027, California users under 18 creating a new Apple Account will need a parent or guardian to confirm their age, Apple has told developers. Accounts created on or after that date will share age categories with developers automatically through Apple's Declared Age Range API when requested. Apple is pausing a similar Alabama rollout because that state has not finalized its rules, while Utah and Louisiana laws follow later in 2027. Age assurance is already live in places including Texas, the UK, Australia and Brazil.",
+   "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
+   "source": "MacRumors",
+   "kind": "platform",
+   "simple": "California teenagers opening a new Apple account will need a parent or guardian to confirm their age. It is a local rule for new accounts, so nothing changes for you."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Apple got Japan weather license late",
+   "note": "Forecasts ran without the required permit, now fixed.",
+   "details": "Apple provided weather forecasts to iPhone users in Japan without the required license, according to Kyodo News, until its Japanese subsidiary iTunes K.K. obtained permit No. 258 after the Japan Meteorological Agency raised the issue. Apple uses the agency's models and observations to produce its own forecasts, which Japanese law requires a license for, unlike simply displaying the agency's forecasts unchanged. It is unclear when the unlicensed forecasts began. The agency also granted Microsoft a license the same day, and the Weather app itself continues as before.",
+   "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/",
+   "source": "MacRumors",
+   "kind": "company",
+   "simple": "Apple was sending its own weather forecasts in Japan without the licence the law requires, and has now obtained one. The app keeps working as before, so nothing changes for users."
+  }
+ ],
+ "paris": [],
+ "music": [
+  {
+   "category": "Lebanon",
+   "first": {
+    "rank": 1,
+    "title": "إجا الليل",
+    "artist": "الشامي",
+    "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
+    "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296"
+   },
+   "was": {
+    "rank": 1,
+    "title": "تعا",
+    "artist": "الشامي",
+    "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
+    "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296"
+   },
+   "climbers": [],
+   "fresh": [
+    {
+     "rank": 20,
+     "title": "نانو",
+     "artist": "TUL8TE & Saint Levant",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/e4/8f/e9e48fb1-33f2-487f-3eca-433ba3e8b0ca/cover.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=263197599&size=296"
+    }
+   ]
+  },
+  {
+   "category": "Global",
+   "first": null,
+   "was": null,
+   "climbers": [],
+   "fresh": [
+    {
+     "rank": 20,
+     "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+     "artist": "Nat King Cole",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab67616700001217007dbe2fdf15609790b552df"
+    }
+   ]
+  }
+ ],
+ "releases": [],
+ "playstation": {}
+}
