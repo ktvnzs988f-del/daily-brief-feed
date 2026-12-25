@@ -138,9 +138,11 @@ def music(before, found):
         climbers = [{**s, "from": ranks[name(s)]} for s in songs if name(s) in ranks and ranks[name(s)] - s["rank"] >= 3]
         fresh = [s for s in songs if name(s) not in ranks]
         first = songs[0] if name(songs[0]) != name(was[0]) else None
-        if first or climbers or fresh:
+        # Every song that is new (from 0), up or down
+        moved = [{**s, "from": ranks.get(name(s), 0)} for s in songs if ranks.get(name(s)) != s.get("rank")]
+        if moved:
             out.append({"category": chart["category"], "first": first, "was": was[0] if first else None,
-                        "climbers": sorted(climbers, key=lambda s: s["rank"] - s["from"])[:3], "fresh": fresh[:5]})
+                        "climbers": sorted(climbers, key=lambda s: s["rank"] - s["from"])[:3], "fresh": fresh[:5], "moved": moved})
     return out
 
 
@@ -163,22 +165,38 @@ def playstation(before, found):
         if name(top[0]) != name(old_top[0]):
             out["first"] = {**top[0], "was": old_top[0]["title"]}
         ranks = {name(g): n for n, g in enumerate(old_top, 1)}
-        out["chart"] = [{**g, "rank": n, "from": ranks.get(name(g), 0)} for n, g in enumerate(top, 1) if n < ranks.get(name(g), 99)]
+        out["chart"] = [{**g, "rank": n, "from": ranks.get(name(g), 0)} for n, g in enumerate(top, 1) if n != ranks.get(name(g))]
     return {k: v for k, v in out.items() if v}
+
+
+def releases(before, found, day):
+    """Releases dated that day, and those that only reached the list that day, a few days after their date."""
+    latest = found[-1][1] if found else before
+    mark = lambda r: (r["title"].lower(), str(r.get("artist")).lower())
+    had = {mark(r) for r in items(before, "releases")}
+    since = (day - timedelta(days=3)).isoformat()
+    return [r for r in items(latest, "releases")
+            if r.get("day") == day.isoformat() or before and mark(r) not in had and since <= str(r.get("day")) < day.isoformat()]
+
+
+def of_day(before, found, date):
+    """The version of a daily file that is about this day, or nothing."""
+    latest = found[-1][1] if found else before
+    return latest if latest.get("date") == date else None
 
 
 def edition(day, now):
     start = datetime(day.year, day.month, day.day, tzinfo=PARIS)
     end = min(datetime.combine(day + timedelta(days=1), datetime.min.time(), PARIS), now + timedelta(seconds=1))
-    read = {f: versions(f, start, end) for f in ("news.json", "ai.json", "insights.json", "tech.json", "paris.json", "music.json", "releases.json", "playstation.json")}
+    read = {f: versions(f, start, end) for f in ("news.json", "ai.json", "insights.json", "tech.json", "paris.json", "music.json", "releases.json", "playstation.json", "onthisday.json", "idea.json")}
     due = start.replace(hour=SINCE[0], minute=SINCE[1])
-    songs = items(read["releases.json"][1][-1][1], "releases") if read["releases.json"][1] else []
     return {
         "day": day.isoformat(),
         "waiting": [name for file, name in EVENING.items() if not any(when >= due for when, _ in read[file][1])],
         "news": news(read["news.json"][1]), "ai": once(read["ai.json"][1], "posts")[:30], "insights": once(read["insights.json"][1], "items")[:12],
         "tech": once(read["tech.json"][1], "posts")[:10], "paris": paris(*read["paris.json"]), "music": music(*read["music.json"]),
-        "releases": [r for r in songs if r.get("day") == day.isoformat()], "playstation": playstation(*read["playstation.json"]),
+        "releases": releases(*read["releases.json"], day), "playstation": playstation(*read["playstation.json"]),
+        "onthisday": of_day(*read["onthisday.json"], day.strftime("%m-%d")), "idea": of_day(*read["idea.json"], day.isoformat()),
     }
 
 
@@ -205,7 +223,7 @@ def main():
     for old_file in folder.glob("????-??-??.json"):
         if old_file.stem <= (now.date() - timedelta(days=KEPT)).isoformat():
             old_file.unlink()
-    print(file, {k: len(v) for k, v in made.items() if k != "day"})
+    print(file, {k: len(v or ()) for k, v in made.items() if k != "day"})
 
 
 if __name__ == "__main__":
