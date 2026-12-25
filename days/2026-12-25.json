@@ -1,0 +1,844 @@
+{
+ "at": "2026-12-25T19:56:43Z",
+ "day": "2026-12-25",
+ "waiting": [
+  "News",
+  "AI"
+ ],
+ "news": [
+  {
+   "kind": "Breaking",
+   "day": "2026-12-25",
+   "title": "Finland: Russian missile",
+   "note": "Stubb says downed object was likely a Kh-101 cruise missile.",
+   "details": "Finland's President Alexander Stubb said on Friday the object shot down in Finnish airspace on Wednesday was highly likely a Russian Kh-101 cruise missile carrying explosives. He said there was no reason so far to believe it was a deliberate act against Finland, and an investigation is continuing.\n\nFighter jets brought it down over central Finland after it crossed the eastern border, with no injuries reported. Finland joined NATO in 2023 and shares a long border with Russia, so the incident, described by Helsinki as very serious, raises escalation risks in the Nordic-Baltic region.",
+   "url": "https://www.arabnews.com/world/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile-3017756"
+  },
+  {
+   "kind": "Tech",
+   "day": "2026-12-24",
+   "title": "Trump to sign AI chip curbs",
+   "note": "Beijing warns of countermeasures over China access limits.",
+   "details": "President Donald Trump said on Thursday he will sign legislation tightening restrictions on China's access to advanced American AI chips, despite saying the bill could cause problems. Beijing warned of countermeasures, raising the risk of renewed trade tensions between the world's two biggest economies.\n\nThe law strengthens export controls on advanced chips and chipmaking equipment. It matters because AI computing power is now a central US-China rivalry, and tighter curbs could push Beijing to retaliate against American firms or accelerate its own chip industry.",
+   "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Israel destroys 5 tunnels",
+   "note": "Army says Hezbollah routes found in Wadi Zibqin, south Lebanon.",
+   "details": "Israel's army said on Friday it destroyed five underground Hezbollah routes in the Wadi Zibqin area of southern Lebanon, inside what it calls its security zone. It said the tunnels stretched hundreds of metres and contained living quarters, beds, guard posts and medical equipment.\n\nThe army said troops also found combat positions, mine pits, motorcycles and dozens of weapons, including explosives, grenades and rocket-propelled grenade launchers. The announcement comes as Lebanon debates Hezbollah's disarmament and Israeli forces remain in parts of the south, keeping border tensions high.",
+   "url": "https://www.annahar.com/lebanon/378251/الجيش-الإسرائيلي-تدمير-5-أنفاق-لـ-حزب-الله-في-جنوب-لبنان-فيديو"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Taiwan defies China orders",
+   "note": "Taipei tells ships to ignore Beijing traffic controls.",
+   "details": "Taiwan urged ships around the island on Thursday to defy Chinese maritime traffic control orders after Beijing launched a special law enforcement operation and rescue drills east of Taiwan. China said the move answered Japan and the Philippines starting maritime boundary talks east of Taiwan.\n\nTaipei said Beijing has no right under the law of the sea to control waters around Taiwan and told vessels facing interference to contact its coast guard. The standoff raises risks for shipping in a region the G7 already calls vital to freedom of navigation.",
+   "url": "https://srnnews.com/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Russia cites 3,556 breaches",
+   "note": "Moscow accuses Ukraine over Christmas truce; no major strikes.",
+   "details": "Russia's defence ministry accused Ukraine on Friday of 3,556 violations of the US-brokered Christmas truce since it began late Wednesday. Both sides have accused each other of breaches, but leaders said the front was largely calm and no major strikes were reported on the second night.\n\nThe pause is the first of three two-day ceasefires covering Christmas, New Year and Orthodox Christmas. Ukraine and European leaders, including France, want the holiday ceasefires joined into a longer halt, while Russia's president said Moscow had received no other requests.",
+   "url": "https://www.arabnews.com/world/russia-accuses-ukraine-of-violating-christmas-truce-over-3000-times-3017725"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-24",
+   "title": "Twin dies in Pantin attack",
+   "note": "Man held after babies thrown from third-floor window.",
+   "details": "A three-month-old twin girl died and her sister remained in intensive care after a 48-year-old man allegedly threw them from a third-floor window in Pantin, northeast of Paris, on Wednesday. Prosecutors said the man, the mother's former partner and not the twins' father, arrived after months away and discovered the babies.\n\nWitnesses beat the suspect, who was hospitalised and then taken into custody. The case is investigated as intentional homicide of a minor and attempted aggravated homicide. Authorities set up psychological support for residents who saw the attack.",
+   "url": "https://www.arabnews.com/world/paris-suburb-in-shock-after-man-throws-twin-babies-from-third-floor-apartment-3017708"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "RSF crosses from Ethiopia",
+   "note": "Sudan army battles fighters in Gedaref; Khartoum blames Addis.",
+   "details": "Sudan's armed forces said on Friday they were fighting Rapid Support Forces fighters who crossed from Ethiopia at dawn to attack positions in Gedaref state. A resident on the Ethiopian side reported heavy morning gunfire, and Sudan's foreign ministry held Ethiopia responsible and demanded support for the RSF end.\n\nEthiopia's prime minister said on Thursday RSF elements had been told to move from the border and no attacks would be launched from Ethiopian territory. A new eastern front would widen Sudan's three-year civil war, which has killed tens of thousands and displaced millions.",
+   "url": "https://www.arabnews.com/middle-east/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues-3017734"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Trump questions Serbia blast",
+   "note": "Cause of explosives plant blasts still unproven.",
+   "details": "President Donald Trump questioned on Thursday whether Russia caused the December 12 explosions at Serbia's Prva Iskra explosives plant, saying he did not know and suggesting an accident was possible. He said the cause should be known within 24 hours.\n\nUS and allied intelligence agencies suspect Russian sabotage, possibly directed by the GRU using drones, but officials stress the findings are preliminary. Serbia says 20 people died and more than 1,700 were injured. Russia denies involvement, and Serbian investigators have not announced a conclusion.",
+   "url": "https://www.csi.com/pf/story/0001/20261225/583b23ec4ef260ee358d07103f3134a4"
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-25",
+   "title": "Iraq militia deaths disputed",
+   "note": "Five killed; authorities find no evidence of airstrike.",
+   "details": "At least five people were killed on Thursday in an incident involving vehicles of Iraq's Iran-backed Kataib Hezbollah militia south of Baghdad, two security sources said. They described an attack, but Iraqi authorities said they found no evidence of an airstrike or that the vehicles were targeted.\n\nState media reported the vehicles caught fire near an oil pipeline, with the cause unclear. The dispute comes amid a government push to disarm the group, so whether this was a strike or an accident carries political weight well beyond the casualties.",
+   "url": "https://www.arabnews.com/middle-east/five-killed-in-iraq-militia-incident-cause-disputed-3017720"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-25",
+   "title": "Trump weighs Cuba action",
+   "note": "Decision in coming weeks; Havana must have no offensive arms.",
+   "details": "President Donald Trump said he will decide in the next couple of weeks whether military operations against Cuba are necessary. Speaking to NBC News on Christmas Eve, he said Washington does not know whether Cuba is making weapons, but the island cannot have offensive arms threatening the United States.\n\nTrump said nobody knows whether action would change Cuba's communist leadership, a goal of his administration's pressure campaign. He suggested no intervention was expected before year-end. The remarks raise the risk of a new US confrontation in the Caribbean while leaving the timing and evidence unclear.",
+   "url": "https://www.arabnews.com/world/trump-says-weighing-whether-cuba-military-action-necessary-nbc-3017729"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Israeli strikes across Gaza",
+   "note": "Three sites hit after warnings; no casualties reported.",
+   "details": "Palestinians in Gaza woke on Friday to destruction after Israeli airstrikes hit three locations, residents said, after warnings to leave the previous night. No casualties were reported, but nearly ten families in Jabaliya were left homeless and unable to salvage belongings.\n\nIsrael's military said it struck Hamas weapons manufacturing and storage facilities. Gaza's health ministry says more than 1,800 Palestinians have been killed since the October 2025 ceasefire, which halted the heaviest fighting but has not stopped near-daily Israeli attacks.",
+   "url": "https://www.arabnews.com/middle-east/israeli-strikes-hit-across-gaza-3017749"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-24",
+   "title": "Turkiye S-400s to Indonesia",
+   "note": "Transfer could open path to US F-35 jets for Ankara.",
+   "details": "Turkiye was set to begin physically transferring its Russian-made S-400 missile defence systems to Indonesia within hours, two people including a US official said on Thursday. Parts were being packed up, they told Reuters, while Turkish ministries and Indonesia's embassy did not comment.\n\nAnkara bought the S-400s despite NATO objections and was then shut out of the US F-35 programme. Removing the Russian systems could pave the way for Turkiye to buy F-35s, reshaping its air power and its strained defence ties with Washington.",
+   "url": "https://www.arabnews.com/world/turkiye-to-begin-transfer-of-russian-s-400s-to-indonesia-in-coming-hours-sources-say-3017711"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Pope warns on AI risks",
+   "note": "Leo urges wake-up call on technology, law and war suffering.",
+   "details": "Pope Leo XIV used his Christmas Day Urbi et Orbi message to call for an awakening of conscience over artificial intelligence, disregard for international law and misuse of power. Addressing about 25,000 people in St Peter's Square, he lamented suffering by children in Ukraine and Gaza and hunger in Sudan.\n\nEarlier at Mass he warned against putting economic interests and efficiency above human dignity. AI is a central theme of his papacy, including a 2026 teaching document urging rigorous ethical limits, especially on AI in war.",
+   "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl?cid=external-feeds_iluminar_meta"
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-24",
+   "title": "Iraq tanker damage tops $700m",
+   "note": "Baghdad counts 13 drones in attacks on tankers.",
+   "details": "Iraq has suffered more than $700 million in damage from repeated attacks on oil tankers over the past few days, a government spokesperson said on Thursday, adding that 13 drones were involved. At least four tankers were hit off Iraq and the United Arab Emirates on Tuesday and three more in Iraqi waters south of Basra on Wednesday.\n\nThe attacks widen the Gulf shipping crisis beyond the Strait of Hormuz. For Iraq, whose budget depends on oil exports, damage and insurance costs threaten revenue as well as crews and the marine environment.",
+   "url": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Putin to conscript 286,000",
+   "note": "2027 call-up target rises by 25,000 under year-round system.",
+   "details": "President Vladimir Putin signed a decree to call up 286,000 people for military service in 2027, 25,000 more than the 2026 target. The decree, published on Russia's legal information portal, covers men aged 18 to 30 who are not in the reserves, with recruitment running through the year.\n\nRussia moved to year-round conscription in 2026, although sending conscripts to units still happens in spring and autumn windows. The higher target signals Moscow expects to keep replenishing its armed forces as the Ukraine war continues.",
+   "url": "https://www.annahar.com/international/378237/بوتين-يوقع-مرسوما-لاستدعا-286-ألف-شخص-للخدمة-العسكرية-في-2027"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Ukraine calm under truce",
+   "note": "No major strikes early Friday; extension unanswered.",
+   "details": "The Christmas truce between Ukraine and Russia mostly held into early Christmas Day, with both sides reporting a calm situation and no major strikes despite alleged frontline violations. Calls to extend the pause remained unaddressed by Moscow.\n\nThe US-brokered ceasefire is the first of three short holiday pauses, with others planned around New Year and Orthodox Christmas. Kyiv wants one unbroken truce. Whether the guns stay silent after this window will test if the pause is a step toward talks or only a seasonal break.",
+   "url": "https://www.arabnews.com/world/ukraine-and-russia-say-christmas-truce-holds-despite-violations-3017725"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-25",
+   "title": "Rai and Aoun warn Hezbollah",
+   "note": "Patriarch rejects disruptive protests; Taif called a red line.",
+   "details": "Maronite Patriarch Bechara Boutros al-Rai told Hezbollah in his Christmas sermon at Bkerki that attacking the state is forbidden and daily protests paralysing public life are rejected and condemned. He affirmed the group's right to peaceful expression and said no sect can be its own sole guarantee.\n\nPresident Joseph Aoun, who attended with the first lady, said the government will not retreat from its decisions, the Taif Agreement is a red line, and dialogue is open without conditions under constitutional institutions. The remarks sharpen pressure amid the disarmament standoff.",
+   "url": "https://www.annahar.com/lebanon/378199/الراعي-من-بكركي-لـحزب-الله-التطاول-على-الدولة-ممنوع-والتظاهر-الذي-يعطل-الحياة-العامة-مرفوض-ومدان"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-25",
+   "title": "Eisenkot calls top Democrats",
+   "note": "Israeli PM seeks reset before Congress changes hands.",
+   "details": "Israeli Prime Minister Gadi Eisenkot spoke on Thursday with incoming US House Speaker Hakeem Jeffries and Senate leader Chuck Schumer as he seeks to reset ties with the Democratic Party before it takes control of Congress. Their spokespersons said the calls covered the West Bank and Gaza.\n\nEisenkot's new government has promised to curb settler violence, a key Democratic concern. Early outreach signals he wants to repair relations strained under his predecessor, though policy differences over Palestinians will decide how far the reset goes.",
+   "url": "https://www.arabnews.com/world/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties-3017721"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-25",
+   "title": "Hasina plans return home",
+   "note": "Exiled ex-premier due Saturday despite death sentence in absentia.",
+   "details": "Residents of a Bangladesh border district said on Friday they fear fresh violence as ousted prime minister Sheikh Hasina plans to return from two years of exile in India on Saturday. Her aide said she intends to cross at Benapole-Petrapole despite facing a death sentence.\n\nHasina was sentenced in absentia for crimes against humanity over the 2024 crackdown on protesters, which the United Nations estimates killed about 1,400 people. She rejects the trial. Her return could test security and revive anger from the uprising that ended her 15-year rule.",
+   "url": "https://www.arabnews.com/world/bangladesh-residents-fear-new-violence-as-hasina-vows-return-3017736"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-24",
+   "title": "Europe angry at Camembert law",
+   "note": "Producers condemn naming rights for US farm goods.",
+   "details": "European food producers condemned on Thursday a new US law that could let American farmers export goods using names of protected European delicacies such as parmesan, camembert and prosciutto. The provision sits in nearly 1,000 pages of legislation signed by President Donald Trump on Wednesday.\n\nEurope protects regional food names as a guarantee of origin and method; US farm groups call that unfair competition. For France, camembert is both an export and a symbol, so the row could become a fresh transatlantic trade dispute.",
+   "url": "https://www.arabnews.com/world/european-food-producers-outraged-at-us-law-allowing-american-camembert-3017717"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Yemen forces claim gains",
+   "note": "Government says Taiz attacks repelled in Dawn of Yemen push.",
+   "details": "Yemen's government forces said on Friday their Dawn of Yemen operations continued against the Houthis from Taiz to Marib and other fronts. A military spokesman said troops repelled a large dawn attack in Taiz, foiled infiltration attempts and carried out raids on the Marib and Tur Al-Bahah fronts.\n\nThe spokesman claimed 1,257 targeting operations, including airstrikes and artillery, and heavy Houthi losses. Those figures come from the Yemeni military and were not independently confirmed in the report. Continued fighting underlines how far Yemen remains from a settled peace.",
+   "url": "https://www.arabnews.com/middle-east/dawn-of-yemen-combat-missions-continue-against-houthis-3017757"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-25",
+   "title": "UNIFIL last Christmas south",
+   "note": "Mandate ends 31 December; withdrawal runs through 2027.",
+   "details": "Christian villages along Lebanon's southern border marked their last Christmas with UNIFIL peacekeepers in place, days before the mission's mandate ends on 31 December. A French-drafted Security Council resolution confirms the end and allows limited help, such as demining and naval anti-smuggling support, during withdrawal through 2027.\n\nResidents of towns like Debel, Rmeish and Ain Ebel have relied on UNIFIL escorts for food, medicine and school transport. With no successor force agreed and a decision due by 31 March, fears of a security vacuum are growing.",
+   "url": "https://www.ilpoliticoweb.it/en/unifil-mandate-ends-december-31-italian-troops-lebanon/"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-25",
+   "title": "Iran brands Australian navy",
+   "note": "Tehran answers Canberra listing Revolutionary Guards as sponsor.",
+   "details": "Iran's foreign ministry on Friday designated the Australian Navy a terrorist organisation, answering Australia's classification of Iran's Revolutionary Guard Corps as a state sponsor of terrorism. Canberra made that move in November 2025 after intelligence assessments linked the Guards to planned attacks on Australia's Jewish community.\n\nAustralia had earlier accused Iran of directing two antisemitic attacks in Sydney and Melbourne and expelled Tehran's ambassador. The reciprocal designation deepens a diplomatic rupture and shows how the Middle East conflict is spilling into relations far beyond the region.",
+   "url": "https://www.arabnews.com/middle-east/iran-designates-the-australian-navy-as-a-terrorist-organization-3017753"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-25",
+   "title": "Jumblatt urges state dialogue",
+   "note": "Call to talk with Hezbollah without backing down.",
+   "details": "Former Progressive Socialist Party leader Walid Jumblatt renewed calls for dialogue between the Lebanese state and Hezbollah, under the president or prime minister, as An-Nahar examined his initiative on Friday. He said dialogue does not mean reversing the decision to refer the Dahr al-Baydar explosives case to the Judicial Council.\n\nJumblatt warned against a security vacuum in the south after UNIFIL leaves and asked whether Hezbollah wants confrontation with all Lebanese. President Joseph Aoun and Prime Minister Nawaf Salam also stressed constitutional dialogue, but no talks have been announced.",
+   "url": "https://www.annahar.com/arc/analytical-articles/377979/دعوة-جنبلاط-الى-حوار-بين-الحكم-وحزب-الله-مبادرة-ام-ماذا"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Beirut tree replaced",
+   "note": "Burned Christmas tree restored amid Hezbollah protest pause.",
+   "details": "Municipal workers in Beirut replaced a large artificial Christmas tree torched in a central square during protests by Hezbollah supporters. The burning angered many Lebanese, particularly Christians, who make up about a third of the population. Hezbollah denied demonstrators were responsible and said the tree was set alight before Wednesday's protests.\n\nHezbollah supporters have protested and blocked roads for more than three weeks over government efforts to disarm the group. It announced a two-day pause for Christmas, so the replaced tree is a small sign of calm in a tense standoff.",
+   "url": "https://www.arabnews.com/middle-east/burned-christmas-tree-replaced-in-beirut-3017748"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Pope Leo prays for peace",
+   "note": "Christmas mass as Bethlehem celebrates with hope.",
+   "details": "Pope Leo XIV prayed at Christmas Eve mass in St Peter's Basilica that the peace of Christmas would grow and spread throughout the world, ahead of his Urbi et Orbi blessing on Friday. In Bethlehem, worshippers filled the Church of Saint Catherine and scouts marched through Manger Square.\n\nThe celebrations came during a pause in fighting in Ukraine and after Beirut relit its burned Christmas tree. For Christians in the Middle East, the hopeful scenes contrast with war and displacement, making the pope's message land with particular force.",
+   "url": "https://www.arabnews.com/world/pope-leo-hopes-peace-of-christmas-will-spread-around-the-world-3017722"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-25",
+   "title": "US storm snarls Christmas",
+   "note": "Hundreds of flights cancelled as snow, rain and wind spread.",
+   "details": "A powerful winter storm disrupted Christmas travel across the United States on Friday after heavy rain, snow and winds caused widespread flight problems. More than 7,400 flights were delayed and 749 cancelled on Christmas Eve, with hundreds more cancellations by early Friday.\n\nMinnesota reported a fatal crash, hundreds of vehicles off roads and a plane sliding off a snowy runway in Minneapolis, with no injuries there. Forecasters warned heavy snow, flooding and thunderstorms would continue across the Great Lakes and eastern states through Christmas.",
+   "url": "https://www.arabnews.com/world/wretched-us-weather-prompts-holiday-travel-chaos-3017743"
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-25",
+   "title": "Japan approves record budget",
+   "note": "$937 billion plan fuels debt sustainability doubts.",
+   "details": "Japan's cabinet under Prime Minister Sanae Takaichi approved on Friday a record budget of 151.7 trillion yen, about $937 billion, for the next fiscal year. The plan, roughly 30 trillion yen above this year's initial budget, funds public investment, defence spending and temporary tax relief.\n\nNew bond issuance is capped at 39.5 trillion yen, honouring a pledge by Takaichi. Even so, economists question whether expanded spending is sustainable for a country with heavy public debt, and markets will watch borrowing costs closely.",
+   "url": "https://www.annahar.com/international/asia/378148/اليابان-تقر-أكبر-موازنة-عند-937-مليار-دولار-لتحفيز-النمو"
+  },
+  {
+   "kind": "Sport",
+   "day": "2026-12-25",
+   "title": "Doumbe knocks out Paul",
+   "note": "French fighter stops Jake Paul in sixth round in Dubai.",
+   "details": "French fighter Cedric Doumbe knocked out YouTuber-turned-boxer Jake Paul in the sixth round in Dubai early on Friday. Doumbe, in only his second professional boxing fight, landed a powerful left hook in the eight-round cruiserweight bout at Coca-Cola Arena.\n\nPaul was returning after a year out and a broken jaw against Anthony Joshua last December. The Cameroon-born Frenchman is a former kickboxing world champion and now an MMA fighter. Paul had said he would retire if he lost, then appeared to agree in the ring to face KSI.",
+   "url": "https://www.arabnews.com/sport/cedric-doumbe-knocks-out-youtuber-turned-boxer-jake-paul-in-6th-round-3017727"
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-25",
+   "title": "Damascus $26bn rebuild plan",
+   "note": "Owners get a month to object to district scheme.",
+   "details": "Damascus province set out details on Friday of a proposed $26 billion Damascus Gate project to rebuild the destroyed districts of Jobar and Qaboun, east of Bab Sharqi and part of Harasta. A group of specialised companies submitted the scheme, and officials said the offer does not bind owners, who may object within a month.\n\nReconstruction is Syria's defining economic question after years of war and displacement. The test is whether residents keep their property rights and can return, or whether large projects price them out of their own neighbourhoods.",
+   "url": "https://www.annahar.com/syria-news/378135/بوابة-دمشق-مشروع-ضخم-بـ26-مليار-دولار-لإعادة-إعمار-الأحيا-المدمرة"
+  }
+ ],
+ "ai": [],
+ "insights": [
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "signal": "HN · 1384 pts · 485 comments",
+   "date": "2026-12-23",
+   "summary": "Hugging Face, Mozilla and allied groups are forming a coalition to brief the incoming Congress and oppose bills like the TRACE Act, which would require identity checks for some foreign-model downloads. Open-source AI now has an organised political counterweight to the frontier labs, not just a technical argument.",
+   "simple": "Supporters of freely shared AI models are organising in Washington to fight proposed identity checks on downloading some foreign models. For engineers, rules like these could change how easily you can get and use open models."
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "signal": "HN · 1165 pts · 714 comments",
+   "date": "2026-12-24",
+   "summary": "Jensen Huang says Nvidia aims to lead in physical AI, robotics, driving and biology models, while its Nemotron language models stay near the frontier so partners can post-train them into specialists. That turns Nvidia from chip supplier into a direct model competitor to its own biggest customers.",
+   "simple": "Nvidia's boss says the company will build top-level AI models itself, not just sell the chips others train on. For engineers, that could mean more strong open models you can adapt for specific jobs."
+  },
+  {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "signal": "HN · 487 pts · 241 comments",
+   "date": "2026-12-23",
+   "summary": "A classifier over Hacker News comments shows Anthropic's net lab sentiment falling to minus 34 in December, level with OpenAI, while Claude Opus 5.6 scores minus 8 against Opus 5.5's plus 55. Developer goodwill is measurable, and Anthropic's recent restrictions appear to have spent much of it.",
+   "simple": "Someone measured Hacker News comments and found praise for Anthropic has turned sharply negative this month. For engineers, it is a useful signal of how other developers feel, though it changes nothing you need to do."
+  },
+  {
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "signal": "HN · 477 pts · 208 comments",
+   "date": "2026-12-24",
+   "summary": "A music-tool developer reports Codex now refuses to write original MIDI or notation, routing requests to OpenAI's Sound plugin instead, breaking a working professional workflow built on editable notes. It extends the guardrail backlash: a capability users built products on can disappear overnight without explanation.",
+   "simple": "A developer says OpenAI's coding tool now refuses to write original music notes and pushes people to its audio generator instead. For engineers, it is another warning that a feature you build on can be switched off suddenly."
+  },
+  {
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://github.com/erfanzar/inferrex",
+   "signal": "HN · 334 pts · 108 comments",
+   "date": "2026-12-22",
+   "summary": "Inferrax is a Rust and Metal inference engine for Apple Silicon that keeps only routed experts resident, hosting a 95B mixture-of-experts model in about 23 GiB instead of 42.6 GiB under MLX. Local frontier-class models on a 36 GiB MacBook Pro become practical, with OpenAI and Anthropic compatible APIs.",
+   "simple": "A new program runs a very large AI model on a Mac using far less memory than usual, by loading only the parts each word needs. For engineers with Apple laptops, big local models are getting more realistic."
+  },
+  {
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "source": "Latent Space",
+   "category": "opinion",
+   "url": "https://latent.space/p/greptile/",
+   "signal": "",
+   "date": "2026-12-24",
+   "summary": "Greptile's CEO argues review bots now need scoring on precision, recall and independence, because a bad comment no longer gets an eye-roll: a coding agent may dutifully rewrite working code. Customers already let the bot merge some pull requests, so review quality is becoming a production safety question.",
+   "simple": "The author argues that when AI writes and reviews code, a wrong review comment can make another AI break working code. For engineers, checking how accurate review bots are matters before letting them approve changes."
+  },
+  {
+   "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "source": "GitHub",
+   "category": "build",
+   "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "signal": "GitHub · 1265 stars · created 2026-12-22",
+   "date": "2026-12-22",
+   "summary": "LokoSpace is a desktop platform for forward-deployed engineering teams: coordinate agents through an agent harness, build approvals into standard procedures, and package the workflow as an installable AI plugin. It is an early example of agent work being sold as deliverable, subscribable products rather than chat sessions.",
+   "simple": "This desktop app helps teams turn expert know-how into AI plugins customers can install and pay for, with approval steps built in. For engineers, it shows one way agent workflows are being packaged as products."
+  },
+  {
+   "title": "thom-heinrich/piratecontextprotocol",
+   "source": "GitHub",
+   "category": "build",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "signal": "GitHub · 800 stars · created 2026-12-20",
+   "date": "2026-12-20",
+   "summary": "Pirate Context Protocol lets any internet-enabled LLM use applications through ordinary HTTPS links, with the link itself defining what the agent may read or change and no plugin, SDK or vendor approval. It is a deliberately minimal alternative to MCP for giving models controlled access to your tools.",
+   "simple": "This project lets an AI use your apps through a normal web link that also sets what it may read or change. For engineers, it is a simpler rival approach to connecting models with tools."
+  },
+  {
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "source": "Hugging Face",
+   "category": "build",
+   "url": "https://huggingface.co/papers/2612.39353",
+   "signal": "HF daily papers · 44 upvotes",
+   "date": "2026-12-22",
+   "summary": "Multivac-RSI is a platform for recursive self-improvement: a unified loop composes and rewrites evolutionary algorithms, including agents iterating on their own improvement methods, behind a gate controlling access to devices and environments. It was validated across scientific discovery, computer use, manipulation and network optimisation tasks.",
+   "simple": "Researchers built a system where AI agents can improve their own improvement methods, inside controlled boundaries for safety. For engineers, it is worth knowing as research direction, with nothing to act on yet."
+  },
+  {
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "source": "Hugging Face",
+   "category": "build",
+   "url": "https://huggingface.co/papers/2612.41443",
+   "signal": "HF daily papers · 19 upvotes",
+   "date": "2026-12-23",
+   "summary": "PixRenderer is a 5B streaming renderer that turns rough game-engine or simulator output into photorealistic video without a 3D VAE at inference, which the authors say slows input, tints colours and dominates decoding time. Removing it targets interactive generation, where each chunk must appear with little delay.",
+   "simple": "Researchers made a video generator that turns rough game scenes into realistic footage faster by removing a slow component. For engineers, it is a signal for interactive graphics, with nothing to act on now."
+  }
+ ],
+ "tech": [
+  {
+   "day": "2026-12-25",
+   "title": "Rumored: iPhone 20 Pro curved glass",
+   "note": "Leaked glass hints at a bezel-free redesign for next year.",
+   "details": "Per leaker Ice Universe via 9to5Mac, images said to show quad-curved cover glass for a higher-end iPhone 20 Pro have surfaced, with the account claiming they come from Apple supply-chain partner Foxconn. The glass would wrap around all sides, making the phone look almost bezel-free. Reports also point to slightly larger screens, about 6.4 and 7 inches, on the high-end models expected next year, while other Pro models may keep a more familiar design. Apple has not confirmed any of this, and names, sizes and timing could still change.",
+   "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+   "source": "9to5Mac",
+   "kind": "rumor",
+   "simple": "Unconfirmed: leaked glass suggests next year's high-end iPhone may wrap its screen around all sides with almost no bezels. Nothing is announced yet, so there is nothing to buy or change today."
+  },
+  {
+   "day": "2026-12-24",
+   "title": "iOS 27 adds Sync Immediately photos",
+   "note": "New option prioritizes iCloud photo uploads for one day.",
+   "details": "iOS 27 adds a Sync Immediately option in Photos that tells an iPhone to prioritize uploading new photos and videos to iCloud for the rest of the day. It is switched on from Collections by tapping the profile picture, and it turns itself off after one day. Apple says it covers items added after activation and is also available on iPad and Vision Pro running version 27 or later. The trade-off is higher battery and cellular data use, and syncing can still pause in Low Power Mode or Low Data Mode.",
+   "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+   "source": "9to5Mac",
+   "kind": "platform",
+   "simple": "iOS 27 can now push new photos and videos to iCloud right away for the rest of the day. It helps them appear sooner on your other Apple devices, but may use more battery and mobile data."
+  }
+ ],
+ "paris": [
+  {
+   "kind": "Show",
+   "announced": "2026-12-18",
+   "day": "2027-01-28",
+   "time": "19:00",
+   "title": "IMA Comedy Club",
+   "venue": "Institut du monde arabe",
+   "note": "Four nights of Arab stand-up, 28-31 January.",
+   "details": "The Institut du monde arabe turns its auditorium over to stand-up for four evenings, mixing francophone and arabophone comedians from across the Arab world. The opening gala, an arabophone gala, Khalifa BMK and Sofia Belabbes make this a rare Paris showcase for Arabic-language humour.",
+   "genre": "Stand-up",
+   "price": "from €12",
+   "onsale": "",
+   "pick": true,
+   "dormant": false,
+   "url": "https://agenda.parisjetaime.com/ima-comedy-club-humour-et-engagement-du-28-au-31-janvier-2027/",
+   "status": "On sale",
+   "change": "new"
+  }
+ ],
+ "music": [
+  {
+   "category": "Lebanon",
+   "first": null,
+   "was": null,
+   "climbers": [
+    {
+     "rank": 4,
+     "title": "تلات كلمات",
+     "artist": "جاد نخلة",
+     "image": "https://artwork.anghcdn.co/webp/?id=280933029&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=282465794&size=296",
+     "from": 10
+    },
+    {
+     "rank": 15,
+     "title": "نانو",
+     "artist": "TUL8TE & Saint Levant",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/e4/8f/e9e48fb1-33f2-487f-3eca-433ba3e8b0ca/cover.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=263197599&size=296",
+     "from": 20
+    }
+   ],
+   "fresh": [
+    {
+     "rank": 11,
+     "title": "يا عيد",
+     "artist": "نانسي عجرم",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/22/eb/f5/22ebf5ae-1436-8c9b-65eb-9d2c21caa3d9/cover.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101fd4bd333fb48f25236478fa3e"
+    },
+    {
+     "rank": 12,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "image": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f17037ab32f28bf1e7b092bde"
+    },
+    {
+     "rank": 16,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "image": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f2ebf587c72f9e5159da9ce55"
+    }
+   ],
+   "moved": [
+    {
+     "rank": 4,
+     "title": "تلات كلمات",
+     "artist": "جاد نخلة",
+     "image": "https://artwork.anghcdn.co/webp/?id=280933029&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=282465794&size=296",
+     "from": 10
+    },
+    {
+     "rank": 5,
+     "title": "عيوني",
+     "artist": "الوليد الحلاني",
+     "image": "https://artwork.anghcdn.co/webp/?id=278224936&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=223628107&size=296",
+     "from": 4
+    },
+    {
+     "rank": 6,
+     "title": "غزالي",
+     "artist": "اليانا",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/99/14/dd9914d2-3b10-08d7-025b-a9f4e6ac948c/ticket.xqyogcig.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6772690000dd22e86d2ee4cd81fb9d591f8680",
+     "from": 5
+    },
+    {
+     "rank": 7,
+     "title": "هودي عيون",
+     "artist": "ناصيف زيتون",
+     "image": "https://artwork.anghcdn.co/webp/?id=285694428&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=285706337&size=296",
+     "from": 6
+    },
+    {
+     "rank": 8,
+     "title": "غدارة",
+     "artist": "الأخرس ونوردو",
+     "image": "https://artwork.anghcdn.co/webp/?id=281316741&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=281316741&size=296",
+     "from": 7
+    },
+    {
+     "rank": 9,
+     "title": "يا مجنون",
+     "artist": "الشامي",
+     "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "from": 8
+    },
+    {
+     "rank": 10,
+     "title": "بي بي",
+     "artist": "الشامي",
+     "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "from": 9
+    },
+    {
+     "rank": 11,
+     "title": "يا عيد",
+     "artist": "نانسي عجرم",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/22/eb/f5/22ebf5ae-1436-8c9b-65eb-9d2c21caa3d9/cover.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101fd4bd333fb48f25236478fa3e",
+     "from": 0
+    },
+    {
+     "rank": 12,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "image": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f17037ab32f28bf1e7b092bde",
+     "from": 0
+    },
+    {
+     "rank": 13,
+     "title": "انا بعدك",
+     "artist": "الشامي",
+     "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "from": 11
+    },
+    {
+     "rank": 15,
+     "title": "نانو",
+     "artist": "TUL8TE & Saint Levant",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/e4/8f/e9e48fb1-33f2-487f-3eca-433ba3e8b0ca/cover.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=263197599&size=296",
+     "from": 20
+    },
+    {
+     "rank": 16,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "image": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f2ebf587c72f9e5159da9ce55",
+     "from": 0
+    },
+    {
+     "rank": 17,
+     "title": "قلبي الغالي",
+     "artist": "وائل كفوري",
+     "image": "https://artwork.anghcdn.co/webp/?id=283534791&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=284829312&size=296",
+     "from": 13
+    },
+    {
+     "rank": 18,
+     "title": "زينة",
+     "artist": "الوليد الحلاني",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/f3/08/8af3085b-86e3-df26-57d8-d1a09c561685/cover.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=223628107&size=296",
+     "from": 17
+    },
+    {
+     "rank": 19,
+     "title": "حبيبي",
+     "artist": "ماريلين نعمان",
+     "image": "https://artwork.anghcdn.co/webp/?id=286155538&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=287493481&size=296",
+     "from": 12
+    },
+    {
+     "rank": 20,
+     "title": "كاميرا",
+     "artist": "فارس كرم",
+     "image": "https://artwork.anghcdn.co/webp/?id=286575516&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=264989045&size=296",
+     "from": 15
+    }
+   ]
+  },
+  {
+   "category": "Egypt",
+   "first": null,
+   "was": null,
+   "climbers": [],
+   "fresh": [
+    {
+     "rank": 10,
+     "title": "لما النسيم",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/18/15/8b181516-d1ab-2737-c594-b12c068730f9/2001_Mohammed_Mounir_-_Ana_2alby_Masaken_Sha3beya.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df"
+    },
+    {
+     "rank": 13,
+     "title": "شمندوره",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/f0/eb/5a/f0eb5ae4-24da-7577-7029-c00406d6a970/6221117013200_resize.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df"
+    },
+    {
+     "rank": 18,
+     "title": "يونس",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/d7/c2/acd7c260-2f64-1f52-61d4-9f6cb80ae4e9/dj.knehddmt.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df"
+    },
+    {
+     "rank": 19,
+     "title": "ضيّ (من فيلم سيرة أهل الضيّ)",
+     "artist": "محمد منير",
+     "image": "",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df"
+    },
+    {
+     "rank": 20,
+     "title": "في عشق البنات",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1f/ff/b1/1fffb134-4cdb-b8e5-3d43-198269899a61/2000_Mohammed_Mounir_-_Fi_3eshq_El_Banat.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df"
+    }
+   ],
+   "moved": [
+    {
+     "rank": 4,
+     "title": "ولاد الحلال",
+     "artist": "تامر عاشور",
+     "image": "https://artwork.anghcdn.co/webp/?id=269087078&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=269259255&size=296",
+     "from": 6
+    },
+    {
+     "rank": 5,
+     "title": "روحي فيها",
+     "artist": "حمزة نمرة",
+     "image": "https://artwork.anghcdn.co/webp/?id=286043586&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=286568455&size=296",
+     "from": 4
+    },
+    {
+     "rank": 6,
+     "title": "هيفرد جناحه هقصقصه",
+     "artist": "حمو المرشدي",
+     "image": "https://artwork.anghcdn.co/webp/?id=283081558&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=274938564&size=296",
+     "from": 7
+    },
+    {
+     "rank": 7,
+     "title": "شفت كلام",
+     "artist": "Marwan Pablo, Lege-Cy & HatemBas",
+     "image": "https://artwork.anghcdn.co/?id=269453845&size=456",
+     "artist_image": "https://artwork.anghcdn.co/?id=268541852&size=296",
+     "from": 9
+    },
+    {
+     "rank": 8,
+     "title": "شبابيك",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/76/83/9d768394-f412-beb2-1b71-8a46ac612fc6/820233837132.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
+     "from": 5
+    },
+    {
+     "rank": 9,
+     "title": "الحظ",
+     "artist": "ويجز",
+     "image": "https://artwork.anghcdn.co/?id=279993869&size=456",
+     "artist_image": "https://artwork.anghcdn.co/?id=239951469&size=296",
+     "from": 10
+    },
+    {
+     "rank": 10,
+     "title": "لما النسيم",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/18/15/8b181516-d1ab-2737-c594-b12c068730f9/2001_Mohammed_Mounir_-_Ana_2alby_Masaken_Sha3beya.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
+     "from": 0
+    },
+    {
+     "rank": 11,
+     "title": "طب دا كلام ياطيري",
+     "artist": "حمو المرشدي",
+     "image": "https://artwork.anghcdn.co/webp/?id=280612757&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=274938564&size=296",
+     "from": 12
+    },
+    {
+     "rank": 12,
+     "title": "مراية الحب",
+     "artist": "تامر عاشور",
+     "image": "https://artwork.anghcdn.co/webp/?id=269087078&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=269259255&size=296",
+     "from": 11
+    },
+    {
+     "rank": 13,
+     "title": "شمندوره",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/f0/eb/5a/f0eb5ae4-24da-7577-7029-c00406d6a970/6221117013200_resize.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
+     "from": 0
+    },
+    {
+     "rank": 15,
+     "title": "اخوك جايبها م الصفر",
+     "artist": "حمو المرشدي",
+     "image": "https://artwork.anghcdn.co/webp/?id=270098860&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=274938564&size=296",
+     "from": 13
+    },
+    {
+     "rank": 16,
+     "title": "المريلة كوحلى",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c2/9f/a7/c29fa723-7336-e82b-b1a1-fbc8276aabaf/Ya_Eskenderia.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
+     "from": 8
+    },
+    {
+     "rank": 17,
+     "title": "EL BADLA WEL FOSTAN",
+     "artist": "abulhawa",
+     "image": "https://artwork.anghcdn.co/?id=282604014&size=456",
+     "artist_image": "https://artwork.anghcdn.co/?id=268526634&size=296",
+     "from": 15
+    },
+    {
+     "rank": 18,
+     "title": "يونس",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/d7/c2/acd7c260-2f64-1f52-61d4-9f6cb80ae4e9/dj.knehddmt.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
+     "from": 0
+    },
+    {
+     "rank": 19,
+     "title": "ضيّ (من فيلم سيرة أهل الضيّ)",
+     "artist": "محمد منير",
+     "image": "",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
+     "from": 0
+    },
+    {
+     "rank": 20,
+     "title": "في عشق البنات",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1f/ff/b1/1fffb134-4cdb-b8e5-3d43-198269899a61/2000_Mohammed_Mounir_-_Fi_3eshq_El_Banat.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
+     "from": 0
+    }
+   ]
+  }
+ ],
+ "releases": [],
+ "playstation": {
+  "new": [
+   {
+    "title": "Babel",
+    "platform": "PS5",
+    "release": "",
+    "window": "",
+    "announced": "2026-12-23",
+    "note": "Pixel-art Metroidvania of Old Testament myth; eight biomes, pacifist route.",
+    "url": "https://www.gamespress.com/Babel-is-the-brand-new-Metroidvania-from-Nuntius-Games-lineup-for-PC-a"
+   }
+  ],
+  "chart": [
+   {
+    "rank": 8,
+    "title": "NBA 2K27",
+    "note": "Basketball sim; No.8 in France, 60% off.",
+    "url": "https://store.playstation.com/fr-fr/concept/10018502",
+    "from": 9
+   },
+   {
+    "rank": 9,
+    "title": "UFC 6",
+    "note": "Fighting game; No.9 in France, 50% off.",
+    "url": "https://store.playstation.com/fr-fr/concept/10011247",
+    "from": 10
+   },
+   {
+    "rank": 10,
+    "title": "Genshin Impact",
+    "note": "Free to play; No.10 in the French Store top 10.",
+    "url": "https://store.playstation.com/fr-fr/concept/10000896",
+    "from": 8
+   }
+  ]
+ },
+ "onthisday": {
+  "at": "2026-12-25T05:56:53Z",
+  "date": "12-25",
+  "items": [
+   {
+    "year": 1991,
+    "title": "Gorbachev resigns as Soviet president",
+    "category": "World",
+    "details": "Mikhail Gorbachev resigned as president of the Soviet Union in a televised address, saying the office had effectively ceased to exist. The Soviet Union was formally dissolved the next day, ending the Cold War superpower, closing decades of East-West confrontation and leaving fifteen republics to build independent states, with Russia as its main successor.",
+    "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+   },
+   {
+    "year": 800,
+    "title": "Charlemagne crowned emperor in Rome",
+    "category": "World",
+    "details": "Pope Leo III crowned Charlemagne, king of the Franks, as emperor in St Peter's Basilica in Rome. He was the first ruler recognised as emperor in the West since the fall of the Western Roman Empire more than three centuries earlier. His Carolingian Empire united much of western Europe and shaped medieval France and Germany.",
+    "url": "https://en.wikipedia.org/wiki/Charlemagne"
+   },
+   {
+    "year": 1990,
+    "title": "First web browser completed at CERN",
+    "category": "Science",
+    "details": "At CERN, Tim Berners-Lee completed WorldWideWeb, the first web browser and web page editor, running on a NeXT computer. Together with his first web server, HTML, HTTP and URLs, it proved the World Wide Web could work. Within a few years that system transformed communication, commerce, media and everyday access to information.",
+    "url": "https://en.wikipedia.org/wiki/WorldWideWeb"
+   },
+   {
+    "year": 1920,
+    "title": "Communists split at the Congress of Tours",
+    "category": "France",
+    "details": "At Tours, the majority of France's socialist SFIO voted to join the Communist International, splitting the French left. The new movement became the French Communist Party in 1921, while the minority kept the socialist name. That divide shaped French politics for decades, through the Popular Front, the Resistance and the Cold War.",
+    "url": "https://en.wikipedia.org/wiki/Tours_Congress"
+   },
+   {
+    "year": 1977,
+    "title": "Charlie Chaplin dies aged 88",
+    "category": "Culture",
+    "details": "Charlie Chaplin died in Switzerland at the age of 88, closing a career spanning more than 75 years. Through his Tramp persona and films such as The Kid, City Lights and Modern Times, he became one of cinema's defining figures, blending comedy with pathos and social criticism in images recognised around the world.",
+    "url": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+   }
+  ]
+ },
+ "idea": {
+  "at": "2026-12-25T05:59:08Z",
+  "date": "2026-12-25",
+  "idea": {
+   "author": "Pete Walker",
+   "work": "Complex PTSD: From Surviving to Thriving",
+   "title": "The inner critic is a learned voice",
+   "quote": "",
+   "paragraph": "Pete Walker argues that the harsh inner critic many people hear is not the truth about who they are, but a learned voice, often formed early when criticism, neglect, or fear taught a child to attack themselves first. In adult life it can sound like constant self-doubt at work, shame after a small mistake, or the feeling that rest must be earned. Walker suggests this voice can be noticed, answered, and gradually softened, while grief for what was missing makes room for a kinder, steadier way of speaking to yourself.",
+   "try_today": "When self-criticism appears today, pause and answer it as you would a good friend."
+  },
+  "book": {
+   "title": "Self-Compassion",
+   "author": "Kristin Neff",
+   "about": "Kristin Neff explains how treating yourself with kindness, rather than harsh judgment, can build resilience and emotional steadiness. Drawing on research and practical exercises, it is for anyone whose inner critic makes setbacks, loneliness, or self-doubt harder than they need to be.",
+   "rating": 4.5,
+   "rating_source": "Open Library",
+   "url": "https://openlibrary.org/works/OL25328122W"
+  }
+ }
+}
