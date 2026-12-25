@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-24T05:56:32Z",
-  "date": "12-24",
+  "at": "2026-12-25T05:56:53Z",
+  "date": "12-25",
   "items": [
     {
-      "year": 1968,
-      "title": "Apollo 8 becomes first crew to orbit the Moon",
-      "category": "Science",
-      "details": "Frank Borman, Jim Lovell and William Anders entered lunar orbit aboard Apollo 8, becoming the first humans to travel to the Moon and see its far side. Their Earthrise photograph showed Earth as a fragile blue world above the grey horizon, changing how humanity pictured its home and proving a lunar landing was within reach.",
-      "url": "https://en.wikipedia.org/wiki/Apollo_8"
-    },
-    {
-      "year": 1979,
-      "title": "Soviet Union deploys troops into Afghanistan",
+      "year": 1991,
+      "title": "Gorbachev resigns as Soviet president",
       "category": "World",
-      "details": "Soviet forces began deploying into Afghanistan, starting a war that lasted until February 1989. Afghan mujahideen, backed by Pakistan, the United States and others, resisted for nearly a decade. The conflict devastated Afghanistan, displaced millions, weakened the Soviet Union and helped shape the armed movements and instability that followed in the region.",
-      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+      "details": "Mikhail Gorbachev resigned as president of the Soviet Union in a televised address, saying the office had effectively ceased to exist. The Soviet Union was formally dissolved the next day, ending the Cold War superpower, closing decades of East-West confrontation and leaving fifteen republics to build independent states, with Russia as its main successor.",
+      "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
     },
     {
-      "year": 1979,
-      "title": "First Ariane rocket launches from Kourou",
+      "year": 800,
+      "title": "Charlemagne crowned emperor in Rome",
+      "category": "World",
+      "details": "Pope Leo III crowned Charlemagne, king of the Franks, as emperor in St Peter's Basilica in Rome. He was the first ruler recognised as emperor in the West since the fall of the Western Roman Empire more than three centuries earlier. His Carolingian Empire united much of western Europe and shaped medieval France and Germany.",
+      "url": "https://en.wikipedia.org/wiki/Charlemagne"
+    },
+    {
+      "year": 1990,
+      "title": "First web browser completed at CERN",
+      "category": "Science",
+      "details": "At CERN, Tim Berners-Lee completed WorldWideWeb, the first web browser and web page editor, running on a NeXT computer. Together with his first web server, HTML, HTTP and URLs, it proved the World Wide Web could work. Within a few years that system transformed communication, commerce, media and everyday access to information.",
+      "url": "https://en.wikipedia.org/wiki/WorldWideWeb"
+    },
+    {
+      "year": 1920,
+      "title": "Communists split at the Congress of Tours",
       "category": "France",
-      "details": "The first Ariane 1 rocket lifted off from the Guiana Space Centre at Kourou, opening Europe's Ariane launcher family. Led by France's Aérospatiale for the European Space Agency, it was built to carry commercial satellites to geosynchronous orbit. Ariane gave Europe independent access to space and made Kourou a central launch site.",
-      "url": "https://en.wikipedia.org/wiki/Ariane_1"
+      "details": "At Tours, the majority of France's socialist SFIO voted to join the Communist International, splitting the French left. The new movement became the French Communist Party in 1921, while the minority kept the socialist name. That divide shaped French politics for decades, through the Popular Front, the Resistance and the Cold War.",
+      "url": "https://en.wikipedia.org/wiki/Tours_Congress"
     },
     {
-      "year": 1898,
-      "title": "Lebanese saint Charbel Makhlouf dies",
-      "category": "Lebanon",
-      "details": "Charbel Makhlouf, a Lebanese Maronite monk and priest famed for his life of prayer and solitude, died at Annaya. Canonised by Pope Paul VI in 1977, he became one of Lebanon's most beloved saints. His tomb at the Monastery of Saint Maron still draws pilgrims, including Christians, Muslims and Druze.",
-      "url": "https://en.wikipedia.org/wiki/Charbel_Makhlouf"
-    },
-    {
-      "year": 1818,
-      "title": "Silent Night is performed for the first time",
+      "year": 1977,
+      "title": "Charlie Chaplin dies aged 88",
       "category": "Culture",
-      "details": "Silent Night, with words by Joseph Mohr and music by Franz Xaver Gruber, was first performed at the church of St Nicholas in Oberndorf, Austria, on Christmas Eve. The gentle carol spread around the world, has been recorded more than 137,000 times, and remains one of Christmas's most recognisable songs.",
-      "url": "https://en.wikipedia.org/wiki/Silent_Night"
+      "details": "Charlie Chaplin died in Switzerland at the age of 88, closing a career spanning more than 75 years. Through his Tramp persona and films such as The Kid, City Lights and Modern Times, he became one of cinema's defining figures, blending comedy with pathos and social criticism in images recognised around the world.",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
     }
   ]
 }
