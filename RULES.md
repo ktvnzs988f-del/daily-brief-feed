@@ -145,15 +145,15 @@ Rules:
 - "rating" is verified at runtime (Open Library); null when no rating exists — never invented.
 - File must stay under 16,000 bytes; valid JSON or do not push.
 
-## france.json — French culture fact and hidden gem (added 25 Dec 2026)
+## france.json — French culture fact, hidden gem, unsolved mystery, dark history (added 25 Dec 2026)
 
-Format: {"at": ISO8601 UTC, "fun_fact": {"title", "text" (2–3 sentences, own words), "image_url" (stable Wikimedia image or ""), "source_url"}, "hidden_gem": {"name", "place", "country", "text" (2–3 sentences: what is nice about it, best time or how to get there briefly), "image_url", "url"}}.
+Format: {"at": ISO8601 UTC, "fun_fact": {"title", "text" (2–3 sentences, own words), "image_url" (stable Wikimedia image or ""), "source_url"}, "hidden_gem": {"name", "place", "country", "text" (2–3 sentences: what is nice about it, best time or how to get there briefly), "image_url", "url"}, "unsolved_mystery": {"title", "text" (3–4 sentences: what happened, what is known, what remains unknown), "image_url", "source_url"}, "dark_history": {"title", "text" (3–4 sentences), "image_url", "source_url"}}.
 
 Rules:
-- Daily file, one fun fact about French culture or France (food, a story from the past, a cultural habit, a symbol, a place) and one hidden gem to visit in France or elsewhere in Europe.
+- Daily file, four cards: one fun fact about French culture or France (food, a story from the past, a cultural habit, a symbol, a place), one hidden gem to visit in France or elsewhere in Europe, one unsolved mystery, and one dark-history story (strange true historical event). Mystery and dark history are factual and tasteful: no sensationalism, no gore detail.
 - Just state the fact and the gem: never mention nationality, naturalisation, applications, exams or why the reader should know it. No personal context.
 - Verify each item on one reliable source (Wikipedia preferred); never invent a fact, place or date. Images only from Wikimedia/Wikipedia (upload.wikimedia.org), verified to load; otherwise "".
-- No repeat of a fact title or gem name within 180 days (cache in run state).
+- No repeat of any card title or gem name within 180 days (cache in run state).
 - File must stay under 16,000 bytes; valid JSON or do not push.
 
 ## REQUESTS.md — changes the app has to follow (added 20 Dec 2026)
