@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T13:53:12Z",
+  "at": "2026-12-25T13:59:18Z",
   "fun_fact": {
     "title": "The baguette has a law",
     "text": "A \"baguette de tradition\" is defined by a 1993 French decree: only wheat flour, water, salt and yeast or sourdough, no additives, and it must never have been frozen. In 2022 UNESCO added the craft and culture of baguette bread to its intangible heritage list.",
@@ -13,5 +13,17 @@
     "text": "A medieval village of stone and timber houses clinging to a limestone cliff about 100 metres above a bend in the Lot river, listed among France's most beautiful villages. Go in spring or early autumn, early in the day, and walk the cliff-cut towpath along the river below.",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Saint-Cyrq-Lapopie_51.jpg",
     "url": "https://en.wikipedia.org/wiki/Saint-Cirq-Lapopie"
+  },
+  "unsolved_mystery": {
+    "title": "The Voynich manuscript",
+    "text": "A hand-written illustrated book from the early 15th century, probably made around southern Germany, Switzerland or northern Italy, in a script nobody has ever deciphered. Its drawings show plants, stars and strange diagrams, suggesting a herbal or medical work. Six centuries of cryptographers have failed to read a single word, and its author and purpose remain unknown.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Voynich_Manuscript_%2832%29.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+  },
+  "dark_history": {
+    "title": "The London Beer Flood",
+    "text": "On 17 October 1814 a huge wooden vat of fermenting porter burst at a London brewery, knocking out other vessels and releasing up to 323,000 imperial gallons of beer into the streets. The wave demolished houses in a poor neighbourhood and killed eight people. A court ruled it an act of God, so the brewery paid no compensation.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Horseshoe_Brewery%2C_London%2C_c._1800.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/London_Beer_Flood"
   }
 }
