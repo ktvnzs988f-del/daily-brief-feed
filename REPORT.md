@@ -29,3 +29,7 @@ No problems.
 ## tech.json
 
 No problems.
+
+## france.json
+
+No problems.
