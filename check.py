@@ -18,10 +18,12 @@ from zoneinfo import ZoneInfo
 
 # The longest time between two updates, in hours
 FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "paris-history.json": 26,
-         "playstation.json": 76, "tech.json": 26}  # PlayStation runs on Monday, Wednesday and Friday
+         "playstation.json": 76, "tech.json": 26, "france.json": 26}  # PlayStation runs on Monday, Wednesday and Friday
 NEW = {"tech.json"}  # may still be missing, until its first run
 TECH = ["rumor", "launch", "platform", "company"]
 WINDOW = r"(?:(?:Early|Spring|Mid|Summer|Autumn|Late|Winter) )?20\d\d"
+FRANCE = {"fun_fact": ["title", "text", "source_url"], "hidden_gem": ["name", "place", "country", "text", "url"],
+          "unsolved_mystery": ["title", "text", "source_url"], "dark_history": ["title", "text", "source_url"]}
 MOST = 40  # games in `upcoming`
 STATUS = ["Announced", "On sale", "Selling fast", "Sold out"]
 DEAD = "Link does not open: "
@@ -316,7 +318,33 @@ def top(found, report, past):
             report.check.append(f"`top_games`: {len(new)} of {len(found)} games are new since commit {commit}. Is it still the ranking of the French PlayStation Store?")
 
 
-CHECKS = {"news.json": news, "ai.json": ai, "tech.json": tech, "music.json": music, "paris.json": paris, "paris-history.json": paris_history, "playstation.json": playstation}
+def france(data, today, report, past):
+    for key, fields in FRANCE.items():
+        card = data.get(key)
+        if not isinstance(card, dict):
+            report.fix.append(f"`{key}` is missing")
+            continue
+        missing = [f for f in fields if not text(card.get(f))]
+        if missing:
+            report.fix.append(f"`{key}`: no {', '.join(missing)}")
+        link, image = text(card.get(fields[-1])), card.get("image_url")
+        if link and not link.startswith("https://"):
+            report.fix.append(f"`{key}`: {fields[-1]} does not start with https://")
+        if not isinstance(image, str) or image and not image.startswith("https://upload.wikimedia.org/"):
+            report.fix.append(f"`{key}`: image_url must be on https://upload.wikimedia.org/, or \"\"")
+        # Another version of the same day is not a repeat
+        title = text(card.get(fields[0]))
+        for old in past:
+            at, was = moment(old.get("at")), old.get(key)
+            day = at and at.astimezone(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d")
+            if title and day and day < today and isinstance(was, dict) and plain(text(was.get(fields[0]))) == plain(title):
+                report.fix.append(f"`{key}`: {name(title)} was already there on {day}. No repeat within 180 days")
+                break
+    if len(json.dumps(data, ensure_ascii=False, indent=2).encode()) >= 16000:
+        report.fix.append("The file is 16,000 bytes or more")
+
+
+CHECKS = {"news.json": news, "ai.json": ai, "tech.json": tech, "music.json": music, "paris.json": paris, "paris-history.json": paris_history, "playstation.json": playstation, "france.json": france}
 
 
 def git(*args):
@@ -339,7 +367,7 @@ def history(file):
 def links(value):
     """Every link of a file, except to X, which answers the same for every address."""
     if isinstance(value, dict):
-        own = [text(value["url"])] if text(value.get("url")).startswith("https://") else []
+        own = [text(value[k]) for k in ("url", "source_url", "image_url") if text(value.get(k)).startswith("https://")]
         return own + [u for v in value.values() for u in links(v)]
     if isinstance(value, list):
         return [u for v in value for u in links(v)]
