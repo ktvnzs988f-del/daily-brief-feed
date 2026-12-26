@@ -185,6 +185,9 @@ def paris(data, today, report, past):
                 report.fix.append(f"{title}: announced is in the future")
             if not text(event.get("details")):
                 report.fix.append(f"{title}: no details")
+            image = event.get("image", "")
+            if not isinstance(image, str) or image and not image.startswith("https://"):
+                report.fix.append(f"{title}: image must be an https link or \"\"")
             if text(event.get("onsale")) and not re.fullmatch(r"\d{4}-\d\d-\d\d(T([01]\d|2[0-3]):[0-5]\d)?", text(event["onsale"])):
                 report.fix.append(f"{title}: onsale is not YYYY-MM-DD or YYYY-MM-DDTHH:MM")
     picked = {(text(e.get("title")), text(e.get("day"))) for e in alerts + upcoming if e.get("pick") is True}
