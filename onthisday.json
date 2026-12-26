@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-25T05:56:53Z",
-  "date": "12-25",
+  "at": "2026-12-26T05:56:36Z",
+  "date": "12-26",
   "items": [
     {
-      "year": 1991,
-      "title": "Gorbachev resigns as Soviet president",
+      "year": 2004,
+      "title": "Indian Ocean tsunami devastates 14 countries",
       "category": "World",
-      "details": "Mikhail Gorbachev resigned as president of the Soviet Union in a televised address, saying the office had effectively ceased to exist. The Soviet Union was formally dissolved the next day, ending the Cold War superpower, closing decades of East-West confrontation and leaving fifteen republics to build independent states, with Russia as its main successor.",
-      "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+      "details": "A magnitude 9.2–9.3 undersea earthquake off Aceh, Indonesia, sent tsunamis across the Indian Ocean, devastating coastal communities in 14 countries and killing an estimated 227,898 people. It remains one of the deadliest natural disasters in recorded history and led to major improvements in tsunami warning systems and disaster preparedness across the region.",
+      "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
     },
     {
-      "year": 800,
-      "title": "Charlemagne crowned emperor in Rome",
+      "year": 1893,
+      "title": "Mao Zedong, founder of modern China, is born",
       "category": "World",
-      "details": "Pope Leo III crowned Charlemagne, king of the Franks, as emperor in St Peter's Basilica in Rome. He was the first ruler recognised as emperor in the West since the fall of the Western Roman Empire more than three centuries earlier. His Carolingian Empire united much of western Europe and shaped medieval France and Germany.",
-      "url": "https://en.wikipedia.org/wiki/Charlemagne"
+      "details": "Mao Zedong was born in Shaoshan, Hunan, in Qing China. He later led the Chinese Communist Party to victory in the Chinese Civil War and founded the People's Republic of China in 1949, ruling as its paramount leader until 1976. His policies reshaped China and influenced communist movements worldwide, at immense human cost.",
+      "url": "https://en.wikipedia.org/wiki/Mao_Zedong"
     },
     {
-      "year": 1990,
-      "title": "First web browser completed at CERN",
+      "year": 1898,
+      "title": "Curies announce the discovery of radium",
       "category": "Science",
-      "details": "At CERN, Tim Berners-Lee completed WorldWideWeb, the first web browser and web page editor, running on a NeXT computer. Together with his first web server, HTML, HTTP and URLs, it proved the World Wide Web could work. Within a few years that system transformed communication, commerce, media and everyday access to information.",
-      "url": "https://en.wikipedia.org/wiki/WorldWideWeb"
+      "details": "At the French Academy of Sciences in Paris, Pierre and Marie Curie announced the discovery of radium, a new radioactive element they had identified in pitchblende residues. Coming months after their polonium discovery, it helped launch the study of radioactivity, later transforming physics, chemistry and medicine while revealing radiation's serious dangers.",
+      "url": "https://en.wikipedia.org/wiki/Radium"
     },
     {
-      "year": 1920,
-      "title": "Communists split at the Congress of Tours",
+      "year": 1805,
+      "title": "Peace of Pressburg redraws Central Europe",
       "category": "France",
-      "details": "At Tours, the majority of France's socialist SFIO voted to join the Communist International, splitting the French left. The new movement became the French Communist Party in 1921, while the minority kept the socialist name. That divide shaped French politics for decades, through the Popular Front, the Resistance and the Cold War.",
-      "url": "https://en.wikipedia.org/wiki/Tours_Congress"
+      "details": "France and Austria signed the Peace of Pressburg after Napoleon's victory at Austerlitz. Austria ceded territories in Italy and Germany, recognised French client states and paid a large indemnity, while Bavaria and Württemberg gained land and status. The settlement weakened the Habsburgs, redrew Central Europe and hastened the Holy Roman Empire's dissolution in 1806.",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Pressburg_(1805)"
     },
     {
-      "year": 1977,
-      "title": "Charlie Chaplin dies aged 88",
+      "year": 1606,
+      "title": "First known performance of King Lear",
       "category": "Culture",
-      "details": "Charlie Chaplin died in Switzerland at the age of 88, closing a career spanning more than 75 years. Through his Tramp persona and films such as The Kid, City Lights and Modern Times, he became one of cinema's defining figures, blending comedy with pathos and social criticism in images recognised around the world.",
-      "url": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+      "details": "The first known performance of William Shakespeare's King Lear took place before King James I at Whitehall Palace in London. Written in late 1605 or early 1606, the tragedy of an ageing king who divides his kingdom among his daughters became one of Shakespeare's greatest works, still staged worldwide for its exploration of power, blindness and madness.",
+      "url": "https://en.wikipedia.org/wiki/King_Lear"
     }
   ]
 }
