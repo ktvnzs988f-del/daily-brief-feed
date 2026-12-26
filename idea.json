@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-25T05:59:08Z",
-  "date": "2026-12-25",
+  "at": "2026-12-26T05:59:18Z",
+  "date": "2026-12-26",
   "idea": {
-    "author": "Pete Walker",
-    "work": "Complex PTSD: From Surviving to Thriving",
-    "title": "The inner critic is a learned voice",
+    "author": "Viktor Frankl",
+    "work": "Man's Search for Meaning",
+    "title": "The last of the human freedoms",
     "quote": "",
-    "paragraph": "Pete Walker argues that the harsh inner critic many people hear is not the truth about who they are, but a learned voice, often formed early when criticism, neglect, or fear taught a child to attack themselves first. In adult life it can sound like constant self-doubt at work, shame after a small mistake, or the feeling that rest must be earned. Walker suggests this voice can be noticed, answered, and gradually softened, while grief for what was missing makes room for a kinder, steadier way of speaking to yourself.",
-    "try_today": "When self-criticism appears today, pause and answer it as you would a good friend."
+    "paragraph": "Frankl wrote from an extreme place, but the idea reaches ordinary days too. We cannot always choose what happens: a hard message at work, a lonely evening, a plan that falls apart, or a wave of self-doubt. Yet between the event and our response there is still a small space, and in that space we can choose our attitude. That choice does not erase pain or pretend things are fine. It means deciding what this moment will ask of us: patience instead of bitterness, one honest step instead of giving up, kindness toward ourselves instead of contempt.",
+    "try_today": "When something stings today, pause and name one attitude you choose before responding."
   },
   "book": {
-    "title": "Self-Compassion",
-    "author": "Kristin Neff",
-    "about": "Kristin Neff explains how treating yourself with kindness, rather than harsh judgment, can build resilience and emotional steadiness. Drawing on research and practical exercises, it is for anyone whose inner critic makes setbacks, loneliness, or self-doubt harder than they need to be.",
-    "rating": 4.5,
+    "title": "Pensées",
+    "author": "Blaise Pascal",
+    "about": "Pascal's unfinished notes on human restlessness, reason, faith and our search for meaning. Short, sharp fragments rather than a smooth treatise, they suit readers who like philosophy they can dip into, argue with, and return to slowly.",
+    "rating": 4.0,
     "rating_source": "Open Library",
-    "url": "https://openlibrary.org/works/OL25328122W"
+    "url": "https://openlibrary.org/works/OL1262495W"
   }
 }
