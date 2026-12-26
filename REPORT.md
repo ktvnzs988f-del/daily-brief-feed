@@ -4,7 +4,9 @@ Written by `check.py` after each push. What to do with it is in `RULES.md`.
 
 ## news.json
 
-No problems.
+**Check**
+
+- Sudan: 'declaration of war': the url is an X search. Use the exact post, or an article
 
 ## ai.json
 
