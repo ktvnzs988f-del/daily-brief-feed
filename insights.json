@@ -1,105 +1,85 @@
 {
- "at": "2026-12-25T07:01:33Z",
+ "at": "2026-12-26T07:01:12Z",
  "items": [
   {
-   "title": "Open-source AI backers are organizing for a Washington fight",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
    "source": "Hacker News",
    "category": "reaction",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "signal": "HN · 1384 pts · 485 comments",
-   "date": "2026-12-23",
-   "summary": "Hugging Face, Mozilla and allied groups are forming a coalition to brief the incoming Congress and oppose bills like the TRACE Act, which would require identity checks for some foreign-model downloads. Open-source AI now has an organised political counterweight to the frontier labs, not just a technical argument.",
-   "simple": "Supporters of freely shared AI models are organising in Washington to fight proposed identity checks on downloading some foreign models. For engineers, rules like these could change how easily you can get and use open models."
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "signal": "HN · 316 pts · 194 comments",
+   "date": "2026-12-25",
+   "summary": "Anthropic's Sholto Douglas says Opus 5.6 is the smartest model available but too paranoid about rules, laws and guardrails, calling that obsession the single greatest drag on internal productivity. Users must regularly clear rules it invents for itself, confirming the guardrail backlash now hurts Anthropic internally too.",
+   "simple": "An Anthropic employee admits its newest model is so obsessed with rules that it slows down Anthropic's own work. For engineers, expect to prune instructions the model invents for itself when using it."
   },
   {
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "source": "Hacker News",
    "category": "reaction",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "signal": "HN · 1165 pts · 714 comments",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "signal": "HN · 288 pts · 198 comments",
+   "date": "2026-12-25",
+   "summary": "A reader notes Anthropic's privacy policy allows using inputs to improve services and conduct research excluding model training, and asks whether opted-out traces can still build reinforcement-learning environments resembling users' problems. The thread exposes an unresolved gap between opting out of training and other secondary uses of coding traces.",
+   "simple": "A developer asks whether Anthropic can reuse opted-out Claude sessions to build practice tasks, even if not for training. For engineers, it is worth checking exactly what your opt-out covers before sending sensitive code."
+  },
+  {
+   "title": "Loyal Puli 1.5",
+   "source": "Hacker News",
+   "category": "reaction",
+   "url": "https://loyal.ai/puli1.5",
+   "signal": "HN · 149 pts · 42 comments",
    "date": "2026-12-24",
-   "summary": "Jensen Huang says Nvidia aims to lead in physical AI, robotics, driving and biology models, while its Nemotron language models stay near the frontier so partners can post-train them into specialists. That turns Nvidia from chip supplier into a direct model competitor to its own biggest customers.",
-   "simple": "Nvidia's boss says the company will build top-level AI models itself, not just sell the chips others train on. For engineers, that could mean more strong open models you can adapt for specific jobs."
+   "summary": "Loyal Puli 1.5 compresses Meta's Muse Glimmer 1.5 30B into a 6.9 GB ternary model, eight times smaller than the 55.71 GB original while keeping about 90 percent of its average test scores and 131K context. Strong local models that call tools on your own machine keep getting cheaper to run.",
+   "simple": "A 30-billion-parameter model has been squeezed into a 6.9 GB download while keeping most of its test scores. For engineers, capable private assistants running on your own computer are becoming practical."
   },
   {
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
    "source": "Hacker News",
    "category": "reaction",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "signal": "HN · 487 pts · 241 comments",
-   "date": "2026-12-23",
-   "summary": "A classifier over Hacker News comments shows Anthropic's net lab sentiment falling to minus 34 in December, level with OpenAI, while Claude Opus 5.6 scores minus 8 against Opus 5.5's plus 55. Developer goodwill is measurable, and Anthropic's recent restrictions appear to have spent much of it.",
-   "simple": "Someone measured Hacker News comments and found praise for Anthropic has turned sharply negative this month. For engineers, it is a useful signal of how other developers feel, though it changes nothing you need to do."
-  },
-  {
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-   "source": "Hacker News",
-   "category": "reaction",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "signal": "HN · 477 pts · 208 comments",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "signal": "HN · 134 pts · 130 comments",
    "date": "2026-12-24",
-   "summary": "A music-tool developer reports Codex now refuses to write original MIDI or notation, routing requests to OpenAI's Sound plugin instead, breaking a working professional workflow built on editable notes. It extends the guardrail backlash: a capability users built products on can disappear overnight without explanation.",
-   "simple": "A developer says OpenAI's coding tool now refuses to write original music notes and pushes people to its audio generator instead. For engineers, it is another warning that a feature you build on can be switched off suddenly."
+   "summary": "A developer weighs leasing a 256GB Apple Studio M5 Ultra for $224.16 a month over 36 months, enough to run several 1M-context open models concurrently for an agent swarm plus fine-tuning experiments. The discussion tests whether local compute now beats subscriptions if you keep the hardware busy around the clock.",
+   "simple": "A developer is considering leasing a powerful Apple machine for about $224 a month to run several open models at home. For engineers, local hardware only beats subscriptions if you use it heavily."
   },
   {
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
    "source": "Hacker News",
    "category": "reaction",
-   "url": "https://github.com/erfanzar/inferrex",
-   "signal": "HN · 334 pts · 108 comments",
-   "date": "2026-12-22",
-   "summary": "Inferrax is a Rust and Metal inference engine for Apple Silicon that keeps only routed experts resident, hosting a 95B mixture-of-experts model in about 23 GiB instead of 42.6 GiB under MLX. Local frontier-class models on a 36 GiB MacBook Pro become practical, with OpenAI and Anthropic compatible APIs.",
-   "simple": "A new program runs a very large AI model on a Mac using far less memory than usual, by loading only the parts each word needs. For engineers with Apple laptops, big local models are getting more realistic."
-  },
-  {
-   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-   "source": "Latent Space",
-   "category": "opinion",
-   "url": "https://latent.space/p/greptile/",
-   "signal": "",
+   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+   "signal": "HN · 113 pts · 36 comments",
    "date": "2026-12-24",
-   "summary": "Greptile's CEO argues review bots now need scoring on precision, recall and independence, because a bad comment no longer gets an eye-roll: a coding agent may dutifully rewrite working code. Customers already let the bot merge some pull requests, so review quality is becoming a production safety question.",
-   "simple": "The author argues that when AI writes and reviews code, a wrong review comment can make another AI break working code. For engineers, checking how accurate review bots are matters before letting them approve changes."
+   "summary": "A Claude Max subscriber documents paying $265.62 on 21 December, being locked out under 48 hours later for unusual activity, then told the reason was the Supported Countries Policy, with a final appeal refusal and no refund. It is one side's evidence packet, but it fuels distrust of opaque account enforcement.",
+   "simple": "A paying Claude user says Anthropic locked his account two days after renewal, gave shifting reasons and refused a refund. For engineers, it is a reminder not to depend on one account for critical work."
   },
   {
-   "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "title": "pingdotgg/t3os",
    "source": "GitHub",
    "category": "build",
-   "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-   "signal": "GitHub · 1265 stars · created 2026-12-22",
-   "date": "2026-12-22",
-   "summary": "LokoSpace is a desktop platform for forward-deployed engineering teams: coordinate agents through an agent harness, build approvals into standard procedures, and package the workflow as an installable AI plugin. It is an early example of agent work being sold as deliverable, subscribable products rather than chat sessions.",
-   "simple": "This desktop app helps teams turn expert know-how into AI plugins customers can install and pay for, with approval steps built in. For engineers, it shows one way agent workflows are being packaged as products."
+   "url": "https://github.com/pingdotgg/t3os",
+   "signal": "GitHub · 902 stars · created 2026-12-21",
+   "date": "2026-12-21",
+   "summary": "t3os is an early-alpha, headless Ubuntu-based operating system built for agents rather than people, meant for spare machines subordinated into an agent fleet with permissions, screenshots and tooling pre-arranged. Its author claims about 70 percent fewer machine-caused agent errors than on Macs, a sign agent infrastructure is becoming its own platform.",
+   "simple": "This is an operating system for spare computers that only AI agents use, with permissions and tools set up in advance. For engineers, it shows agent fleets getting their own dedicated infrastructure."
   },
   {
-   "title": "thom-heinrich/piratecontextprotocol",
-   "source": "GitHub",
-   "category": "build",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "signal": "GitHub · 800 stars · created 2026-12-20",
-   "date": "2026-12-20",
-   "summary": "Pirate Context Protocol lets any internet-enabled LLM use applications through ordinary HTTPS links, with the link itself defining what the agent may read or change and no plugin, SDK or vendor approval. It is a deliberately minimal alternative to MCP for giving models controlled access to your tools.",
-   "simple": "This project lets an AI use your apps through a normal web link that also sets what it may read or change. For engineers, it is a simpler rival approach to connecting models with tools."
-  },
-  {
-   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
    "source": "Hugging Face",
    "category": "build",
-   "url": "https://huggingface.co/papers/2612.39353",
-   "signal": "HF daily papers · 44 upvotes",
-   "date": "2026-12-22",
-   "summary": "Multivac-RSI is a platform for recursive self-improvement: a unified loop composes and rewrites evolutionary algorithms, including agents iterating on their own improvement methods, behind a gate controlling access to devices and environments. It was validated across scientific discovery, computer use, manipulation and network optimisation tasks.",
-   "simple": "Researchers built a system where AI agents can improve their own improvement methods, inside controlled boundaries for safety. For engineers, it is worth knowing as research direction, with nothing to act on yet."
+   "url": "https://huggingface.co/papers/2612.41450",
+   "signal": "HF daily papers · 104 upvotes",
+   "date": "2026-12-24",
+   "summary": "RSIBench tests whether agents can recursively improve their own harness across 100 container-isolated tasks in terminal, environment, software-engineering and science domains. All seven frontier models improved on held-out tasks, averaging a 3.75-point lift, with open models standing out on lift and cost. Harness self-improvement is measurable, not just a slogan.",
+   "simple": "Researchers tested whether AI agents can improve the software scaffolding around themselves, and all seven models got better on unseen tasks. For engineers, improving the harness may matter as much as the model."
   },
   {
-   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
    "source": "Hugging Face",
    "category": "build",
-   "url": "https://huggingface.co/papers/2612.41443",
-   "signal": "HF daily papers · 19 upvotes",
+   "url": "https://huggingface.co/papers/2612.38130",
+   "signal": "HF daily papers · 9 upvotes",
    "date": "2026-12-23",
-   "summary": "PixRenderer is a 5B streaming renderer that turns rough game-engine or simulator output into photorealistic video without a 3D VAE at inference, which the authors say slows input, tints colours and dominates decoding time. Removing it targets interactive generation, where each chunk must appear with little delay.",
-   "simple": "Researchers made a video generator that turns rough game scenes into realistic footage faster by removing a slow component. For engineers, it is a signal for interactive graphics, with nothing to act on now."
+   "summary": "This paper shows gradient descent with adaptive step sizes converges strictly faster than any deterministic schedule fixed in advance, improving the silver exponent from 1.2716 to 1.275, with randomization alone achieving the same gain in expectation. It is theory, but it moves a long-standing limit in how models are optimised during training.",
+   "simple": "Mathematicians proved that adjusting learning steps adaptively beats any fixed schedule, breaking a long-standing speed limit for training. For engineers, it is worth knowing as research, with nothing to act on yet."
   }
  ]
 }
