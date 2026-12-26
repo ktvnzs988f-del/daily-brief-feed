@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-25T13:59:18Z",
+  "at": "2026-12-26T05:58:46Z",
   "fun_fact": {
-    "title": "The baguette has a law",
-    "text": "A \"baguette de tradition\" is defined by a 1993 French decree: only wheat flour, water, salt and yeast or sourdough, no additives, and it must never have been frozen. In 2022 UNESCO added the craft and culture of baguette bread to its intangible heritage list.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Baguettes%2C_Paris%2C_France_-_panoramio.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Baguette"
+    "title": "The croissant is not quite French",
+    "text": "The croissant takes its crescent shape from the Austrian kipferl, and its name is simply French for crescent. French bakers transformed it in the early 20th century, swapping the kipferl's brioche dough for yeast-leavened dough laminated with layers of butter. That folding and rolling is what gives the modern croissant its flaky, shattering layers.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Croissant-Petr_Kratochvil.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Croissant"
   },
   "hidden_gem": {
-    "name": "Saint-Cirq-Lapopie",
-    "place": "Lot, Occitanie",
-    "country": "France",
-    "text": "A medieval village of stone and timber houses clinging to a limestone cliff about 100 metres above a bend in the Lot river, listed among France's most beautiful villages. Go in spring or early autumn, early in the day, and walk the cliff-cut towpath along the river below.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Saint-Cyrq-Lapopie_51.jpg",
-    "url": "https://en.wikipedia.org/wiki/Saint-Cirq-Lapopie"
+    "name": "Albarracín",
+    "place": "Teruel, Aragon",
+    "country": "Spain",
+    "text": "A small medieval town of pink-red sandstone houses climbing a hill above a river gorge, declared a national monument in 1961. Its narrow lanes, old walls and castle ruins feel almost unchanged, and the surrounding red cliffs are popular with boulderers. Spring and autumn are the most pleasant times to visit; it is about a 40-minute drive from the city of Teruel.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Albarrac%C3%ADn%2C_Teruel%2C_Espa%C3%B1a%2C_2014-01-10%2C_DD_120.JPG",
+    "url": "https://en.wikipedia.org/wiki/Albarrac%C3%ADn"
   },
   "unsolved_mystery": {
-    "title": "The Voynich manuscript",
-    "text": "A hand-written illustrated book from the early 15th century, probably made around southern Germany, Switzerland or northern Italy, in a script nobody has ever deciphered. Its drawings show plants, stars and strange diagrams, suggesting a herbal or medical work. Six centuries of cryptographers have failed to read a single word, and its author and purpose remain unknown.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Voynich_Manuscript_%2832%29.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+    "title": "D. B. Cooper",
+    "text": "On 24 November 1971, a man using the alias Dan Cooper hijacked a flight from Portland to Seattle, collected $200,000 in ransom and four parachutes, then parachuted from the aircraft's rear stairs over the forests of southwest Washington. In 1980, $6,000 of the ransom money was found on the banks of the Columbia River, but the rest was never recovered. The FBI investigated for 45 years before suspending the active case in 2016. His true identity, and whether he survived the jump, remain unknown.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/CompositeB-FBI-1973.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/D._B._Cooper"
   },
   "dark_history": {
-    "title": "The London Beer Flood",
-    "text": "On 17 October 1814 a huge wooden vat of fermenting porter burst at a London brewery, knocking out other vessels and releasing up to 323,000 imperial gallons of beer into the streets. The wave demolished houses in a poor neighbourhood and killed eight people. A court ruled it an act of God, so the brewery paid no compensation.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Horseshoe_Brewery%2C_London%2C_c._1800.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/London_Beer_Flood"
+    "title": "The dancing plague of 1518",
+    "text": "In July 1518 in Strasbourg, a woman began dancing in the street and could not stop; within weeks, somewhere between 50 and 400 people had joined her, dancing for days on end. The episode lasted until September, and some accounts say dancers collapsed from exhaustion, though the number of deaths is unknown. Proposed explanations range from ergot poisoning to stress-induced mass hysteria. No single cause has ever been proven.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dancingplague2_%28alt%29.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
   }
 }
