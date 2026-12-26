@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T20:00:13Z",
+ "at": "2026-12-26T20:46:01Z",
  "day": "2026-12-26",
  "waiting": [],
  "news": [
@@ -242,6 +242,118 @@
    "note": "Town at risk of isolation as Paraguay River rises with El Nino.",
    "details": "Paraguay is evacuating a town of 7,500 people at risk of being cut off by the rising Paraguay River, with flood levels attributed to the El Nino phenomenon. Authorities moved residents on Saturday as waters threatened the town's access routes.\n\nEl Nino is driving extreme weather across parts of South America this season, with deadly landslides and flooding reported in neighbouring countries. River communities in Paraguay are especially exposed when the Paraguay River rises quickly.",
    "url": "https://www.arabnews.com/world/paraguay-evacuates-town-of-7500-amid-floods-linked-to-el-nino-3017857"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-26",
+   "title": "Search widens for missing Joy",
+   "note": "250 volunteers join hunt for Joy Valentin, 15, in Meurthe-et-Moselle.",
+   "details": "About 250 volunteers joined gendarmes on Saturday in a search for Joy Valentin, 15, missing from Bauzemont in Meurthe-et-Moselle since the night of 23 to 24 December. She left home around 3am; her scooter and e-cigarette were found, the scooter in the canal crossing the village, and a national missing-person notice has been issued.\n\nSixty gendarmes, divers, a dog team, a sonar boat and a helicopter are deployed, and a judicial investigation is open under the Nancy prosecutor. Officials say no line of inquiry is being ruled out, including an accident.",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-25",
+   "title": "Pope pleads for children",
+   "note": "Leo laments Ukraine, Gaza and Sudan in Christmas message.",
+   "details": "Pope Leo XIV called for an awakening of conscience in his Christmas Day Urbi et Orbi message, lamenting the darkness and cold suffered by children in Ukraine, Gaza and Sudan. He decried civilian casualties, insufficient aid to Gaza and Sudan's seemingly endless war.\n\nAddressing about 25,000 people in St Peter's Square, the first American pope warned against grave violations of international law. His message put children, rather than governments, at the centre of the conflicts.",
+   "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl?cid=external-feeds_iluminar_meta"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-26",
+   "title": "Florida stabbing kills 4",
+   "note": "Woman and three children stabbed dead in apartment Saturday.",
+   "details": "A man stabbed a woman and three children to death in a Florida apartment on Saturday morning and then tried to kill himself, police said. Two other children were also involved in the incident, according to initial reports, though their condition was not immediately clear.\n\nThe killings, in the middle of the Christmas holiday period, are under police investigation, and the motive was not yet known. Such family attacks repeatedly raise questions about warning signs and protection for children at home.",
+   "url": "https://www.arabnews.com/world/four-killed-including-three-children-in-stabbing-in-florida-apartment-3017869"
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-26",
+   "title": "BHV Paris in final weekend",
+   "note": "170-year-old store closes for good Sunday at 19:00; 650 jobs go.",
+   "details": "The BHV Marais department store in Paris, opposite the Hôtel de Ville, is in its final weekend and will close for good on Sunday at 19:00, along with BHV Parly 2 in Yvelines. Management announced the accelerated closure on 24 December after rescue offers failed; about 650 employees will lose their jobs.\n\nFounded in 1856, the BHV is one of Paris's oldest department stores. A court is due to rule on liquidation on 11 January, and the future of its landmark building, owned by Brookfield, remains undecided.",
+   "url": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-25",
+   "title": "Beirut airport site hacked",
+   "note": "Hezbollah-like emblem appeared; no claim or flight impact.",
+   "details": "Beirut airport's official website was hacked on Friday evening, with a yellow image bearing a green emblem resembling Hezbollah's logo shown on its homepage, Lebanese media reported. The site later went offline and reports of a second breach were unconfirmed.\n\nNo group claimed responsibility and authorities had not commented in the reports. There was no sign flights or air navigation were affected. The defacement came as protests resumed in Beirut, adding to tension around state institutions.",
+   "url": "https://www.annahar.com/lebanon/378317/قرصنة-موقع-مطار-بيروت-ظهور-شعار-مرتبط-بـحزب-الله"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-26",
+   "title": "Chad drone toll rises to 8",
+   "note": "Four children among dead in Tibesti gold region, militia says.",
+   "details": "The death toll from a drone strike in Chad's arid Tibesti region has risen to eight, including four children, a local militia said on Saturday. The strike hit the restive northern gold-mining area, where armed groups and smuggling networks operate far from state control.\n\nIt was not immediately clear who carried out the strike. The deaths add to Chad's security strains a day after Boko Haram killed 56 soldiers in the Lake Chad region, underlining pressure on several fronts at once.",
+   "url": "https://www.arabnews.com/world/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia-3017872"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-26",
+   "title": "Houthi missile downed",
+   "note": "Coalition says air defences intercepted cruise missile on Saturday.",
+   "details": "Saudi-led coalition air defences intercepted and destroyed a Houthi cruise missile targeting Riyadh on Saturday, a coalition spokesperson said. The attack is part of a recent escalation by the Iran-backed group against civilians and critical infrastructure in Saudi Arabia.\n\nYemeni forces also reported hundreds of targeting operations against Houthi positions. The renewed missile fire shows the Yemen conflict's regional spillover risk remains high despite years of fighting and repeated truce efforts.",
+   "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-down-houthi-cruise-missile-targeting-riyadh-3017843"
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-25",
+   "title": "Rio hits top heat alert",
+   "note": "First level 5 warning; 4,086 treated for heat effects.",
+   "details": "Rio de Janeiro spent Christmas under the highest heat alert it has ever issued, as a heatwave baked much of Brazil. Temperatures reached 36.7 degrees at midday on Friday, with a forecast high of 41 and a heat index possibly reaching 44.\n\nRio reached level five, the top of its scale, for the first time since 2024. Health officials said 4,086 people had been treated for possibly heat-related complications since the heatwave began, while warnings covered 16 states.",
+   "url": "https://www.annahar.com/international/378347/موجة-حر-تضرب-البرازيل-في-يوم-عيد-الميلاد"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-26",
+   "title": "Iran urges calm in Iraq",
+   "note": "Tehran calls for unity after Kataib Hezbollah embassy warning.",
+   "details": "Iran's foreign ministry on Saturday voiced concern over developments in Iraq and called on all parties to keep calm, preserve national unity and avoid inflammatory statements. The appeal followed Kataib Hezbollah's warning to residents near the US embassy in Baghdad and Iraq's vow to respond with an iron fist.\n\nIran is the main backer of Iraq's pro-Iran armed factions, so its public call for restraint carries weight. It also signals Tehran wants to avoid a confrontation that could draw in the United States.",
+   "url": "https://www.annahar.com/international/iran/378505/إيران-تدعو-إلى-التهدئة-في-العراق-والحفاظ-على-الوحدة-الوطنية"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-26",
+   "title": "Shiite voices back state arms",
+   "note": "Lebanese Shiite signatories support restricting weapons to state.",
+   "details": "A group of Lebanese Shiites issued a statement on Saturday declaring the Lebanese state the guarantor of their community's security and Lebanon the basis of their identity and loyalty. They voiced full support for the government's decision to restrict weapons to the state, calling it a sovereign rather than political decision grounded in the Taif constitution.\n\nThe statement also described referring the explosives file to the Judicial Council as a purely legal matter not targeting the Shiite community. It offers a counterpoint to Hezbollah's street protests against the same decisions.",
+   "url": "https://www.annahar.com/lebanon/politics/378412/بيان-اللبنانيين-الشيعة-الدولة-مصدر-أمان-الشيعة-والوطن-أساس-ولائهم"
+  },
+  {
+   "kind": "Tech",
+   "day": "2026-12-25",
+   "title": "King warns on AI power",
+   "note": "Charles says technology must not eclipse humanity.",
+   "details": "King Charles used his Christmas broadcast to warn that the white heat of technology must never eclipse the light of humanity. Recording from Highgrove for the first time, he said new technologies have almost limitless potential for tremendous good and great harm.\n\nHe argued selfless humanity cannot be written in computer code or embedded in a microchip. The message follows his meetings with AI leaders and reflects growing public unease about rapid technological change.",
+   "url": "https://www.annahar.com/international/europe/378338/الملك-تشارلز-يحذر-من-الذكا-الاصطناعي-ويؤكد-نور-الإنسانية"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-26",
+   "title": "Syria: 874 ISIS suspects held",
+   "note": "Counter-terrorism says 216 ISIS operations foiled in 10 months.",
+   "details": "Syria's counter-terrorism service said on Saturday it had arrested 874 wanted people, dismantled 38 cells and foiled 216 Islamic State operations over the past 10 months, according to state news agency SANA citing a general intelligence report.\n\nThe figures, which could not be independently verified, are presented as evidence the new authorities are containing the group's remnants. Islamic State cells remain active in parts of Syria and neighbouring Iraq, and neighbouring Lebanon watches cross-border militancy closely.",
+   "url": "https://www.annahar.com/syria-news/378497/سوريا-مكافحة-الإرهاب-توقف-874-مطلوبا-وتحبط-216-عملا-لـداعش-في-10-أشهر"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-26",
+   "title": "Hezbollah on port indictment",
+   "note": "Group calls Beirut port charges selective and unconstitutional.",
+   "details": "Hezbollah said on Saturday that the indictment in the Beirut port explosion case revealed selective charging and constitutional violations in how officials are pursued and tried. It argued the decision confirmed the disaster resulted from functional and administrative negligence by successive authorities, not a deliberate criminal explosion.\n\nSix years after the blast, the group said uncovering the truth requires an impartial investigation and respect for constitutional mechanisms for trying presidents and ministers. The statement adds to the political tension surrounding the long-delayed port case.",
+   "url": "https://www.annahar.com/lebanon/378389/حزب-الله-القرار-الاتهامي-كشف-استنسابية-في-الاتهام-وتجاوزا-للدستور-في-ملف-انفجار-المرفأ"
+  },
+  {
+   "kind": "Sport",
+   "day": "2026-12-25",
+   "title": "Wembanyama stars on Xmas",
+   "note": "French star scores 41 as Spurs edge Knicks 93-91.",
+   "details": "Victor Wembanyama scored 41 points, including 18 in the fourth quarter, as the San Antonio Spurs beat the New York Knicks 93-91 on Christmas Day in a rematch of the NBA Finals. He added 13 rebounds and made 19 of 22 free throws.\n\nThe French star's late four-point play helped seal the win at Madison Square Garden after New York erased a 16-point deficit. San Antonio improved to an NBA-best 27-6, underlining Wembanyama's MVP-level season.",
+   "url": "https://www.arabnews.com/sport/wembanyama-has-41-points-to-lead-spurs-past-knicks-in-christmas-nba-finals-rematch-3017795"
   }
  ],
  "ai": [
