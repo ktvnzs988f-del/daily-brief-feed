@@ -1,25 +1,15 @@
 {
-  "at": "2026-12-25T19:56:26Z",
+  "at": "2026-12-26T19:56:46Z",
   "posts": [
     {
       "day": "2026-12-25",
-      "title": "Rumored: iPhone 20 Pro curved glass",
-      "note": "Leaked glass hints at a bezel-free redesign for next year.",
-      "details": "Per leaker Ice Universe via 9to5Mac, images said to show quad-curved cover glass for a higher-end iPhone 20 Pro have surfaced, with the account claiming they come from Apple supply-chain partner Foxconn. The glass would wrap around all sides, making the phone look almost bezel-free. Reports also point to slightly larger screens, about 6.4 and 7 inches, on the high-end models expected next year, while other Pro models may keep a more familiar design. Apple has not confirmed any of this, and names, sizes and timing could still change.",
-      "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
-      "source": "9to5Mac",
-      "kind": "rumor",
-      "simple": "Unconfirmed: leaked glass suggests next year's high-end iPhone may wrap its screen around all sides with almost no bezels. Nothing is announced yet, so there is nothing to buy or change today."
-    },
-    {
-      "day": "2026-12-24",
-      "title": "iOS 27 adds Sync Immediately photos",
-      "note": "New option prioritizes iCloud photo uploads for one day.",
-      "details": "iOS 27 adds a Sync Immediately option in Photos that tells an iPhone to prioritize uploading new photos and videos to iCloud for the rest of the day. It is switched on from Collections by tapping the profile picture, and it turns itself off after one day. Apple says it covers items added after activation and is also available on iPad and Vision Pro running version 27 or later. The trade-off is higher battery and cellular data use, and syncing can still pause in Low Power Mode or Low Data Mode.",
-      "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+      "title": "Walmart Apple Pay returns online",
+      "note": "Full online and in-app rollout is expected by early 2027.",
+      "details": "Apple Pay has started reappearing for Walmart online orders after vanishing last month, shortly after the retailer first added it in the fall. Walmart updated its August announcement on December 4 to confirm that both Walmart and Sam's Club are rolling out Apple Pay and Google Pay for website and in-app purchases, with completion expected by early 2027. That is separate from the in-store rollout targeted for the end of December, while contactless payment at fuel stations is expected by mid-2027. Availability may still vary by order until the rollout finishes.",
+      "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
       "source": "9to5Mac",
       "kind": "platform",
-      "simple": "iOS 27 can now push new photos and videos to iCloud right away for the rest of the day. It helps them appear sooner on your other Apple devices, but may use more battery and mobile data."
+      "simple": "Walmart is bringing Apple Pay back for online and app orders, with the full rollout expected by early 2027. If you shop there, you may soon pay with your iPhone instead of typing card details."
     }
   ]
 }
