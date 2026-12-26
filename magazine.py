@@ -87,7 +87,7 @@ def news(found):
             else:
                 all_.append({"item": item, "place": place, "run": run, "runs": {run}})
     all_.sort(key=lambda s: (s["place"] - 3 * (len(s["runs"]) - 1) - (1 if s["item"].get("kind") in ("Breaking", "Death") else 0), -s["run"]))
-    return [s["item"] for s in all_][:30]
+    return [s["item"] for s in all_][:45]  # three runs of 15: none is left out
 
 
 def once(found, key):
