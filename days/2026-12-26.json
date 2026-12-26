@@ -1,9 +1,7 @@
 {
- "at": "2026-12-26T19:58:58Z",
+ "at": "2026-12-26T20:00:13Z",
  "day": "2026-12-26",
- "waiting": [
-  "AI"
- ],
+ "waiting": [],
  "news": [
   {
    "kind": "Breaking",
@@ -246,7 +244,26 @@
    "url": "https://www.arabnews.com/world/paraguay-evacuates-town-of-7500-amid-floods-linked-to-el-nino-3017857"
   }
  ],
- "ai": [],
+ "ai": [
+  {
+   "who": "Muse",
+   "day": "2026-12-26",
+   "title": "Return prompt example",
+   "note": "A sample prompt asks Muse to find return deadlines from order email.",
+   "details": "Muse shared a sample prompt for holiday returns: ask it to help return a product using the order email, find the return deadline and instructions, and set a reminder before the deadline. The post notes that businesses and products shown are generated suggestions. It is a practical example of delegating a multi-step errand, combining email lookup, deadline extraction and a reminder, rather than an announcement of a new feature. It affects Muse users who want a ready-made wording for return help.",
+   "simple": "Muse shared an example message you can copy to get help returning a gift, using your order email to find the deadline. It is a handy template, not a new feature to act on.",
+   "url": "https://x.com/Muse/status/2136839466065273148"
+  },
+  {
+   "who": "Muse",
+   "day": "2026-12-26",
+   "title": "Holiday returns help",
+   "note": "Muse can track holiday return deadlines and instructions for you.",
+   "details": "Muse promoted help with holiday returns, suggesting users ask it to manage returns and keep track of deadlines. The idea is to hand the assistant the tedious part of post-holiday shopping: remembering which items can still be sent back, by when, and under what conditions. It is a seasonal use-case post rather than a new feature launch, aimed at people with gifts to return in late December. Nothing in the post announces a product change, pricing change or new capability beyond using Muse for return tracking.",
+   "simple": "Muse is suggesting you let it keep track of holiday gift returns and their deadlines. Nothing new to install or learn; it is just a seasonal idea for using the assistant you already have.",
+   "url": "https://x.com/Muse/status/2136839465457135800"
+  }
+ ],
  "insights": [
   {
    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
