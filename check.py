@@ -113,11 +113,14 @@ def ranks(found, where, report):
 def news(data, today, report, past):
     found = items(data, "items", report, ["day", "kind", "url"])
     days(found, "items", "day", report)
-    if len(found) > 15:
-        report.fix.append(f"`items` has {len(found)} stories; the app shows 15")
+    if len(found) > 25:
+        report.fix.append(f"`items` has {len(found)} stories; the app shows 25")
     for item in found:
         if not text(item.get("details")):
             report.fix.append(f"{name(item['title'])} (`items`): no details")
+        image = item.get("image_url")
+        if image is not None and (not isinstance(image, str) or image and not image.startswith("https://")):
+            report.fix.append(f"{name(item['title'])} (`items`): image_url must start with https://, or be \"\"")
         if text(item.get("url")).startswith("https://x.com/search"):
             report.check.append(f"{name(item['title'])}: the url is an X search. Use the exact post, or an article")
 
