@@ -166,6 +166,16 @@ Rules:
 - No repeat of any card title or gem name within 180 days (cache in run state).
 - File must stay under 16,000 bytes; valid JSON or do not push.
 
+## podcasts.json — latest podcast episodes (added 27 Dec 2026)
+
+Format: {"at": ISO8601 UTC, "shows": [{"show", "artwork_url", "latest": {"title", "published" (ISO8601 UTC), "duration_seconds" (whole number or null), "description" (plain text, at most ~300 characters), "audio_url" (direct audio enclosure from the feed), "episode_url" (episode page or "")}}]}.
+
+Rules:
+- One entry per show, the latest episode only, shows sorted by "published" newest first. The eight shows are fixed in the task instructions; each is read from its official RSS feed only.
+- "audio_url" is the feed's audio enclosure exactly as published, so the app can play it; never a guessed, shortened or re-hosted link. "artwork_url" is the episode artwork when the feed gives one, else the show artwork.
+- Checked twice a day (11:15 and 19:15 Europe/Paris, after the shows' usual publish times). The file is republished only when a latest episode changed; "at" is the time of that publish, so it may stay unchanged over a quiet weekend. If one feed fails, keep that show's previous entry; if every feed fails, change nothing.
+- File must stay under 16,000 bytes; valid JSON or do not push.
+
 ## REQUESTS.md — changes the app has to follow (added 20 Dec 2026)
 
 Muse tells Claude, who looks after the app, about changes here. It is not a data file.
