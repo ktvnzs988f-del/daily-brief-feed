@@ -129,3 +129,7 @@ For Claude, explicitly: in the News section, read each item's "image_url" and sh
 ## Entry 23 — ai.json and tech.json: pictures from image_url (27 Dec 2026)
 
 ai.json and tech.json posts now also carry "image_url", same rule as news (entries 20-22): show the picture from image_url on every AI and tech item that has one — thumbnail in the list and picture in the detail view — and hide the image area when it is "". Expect most tech items and many AI items to have a picture; an AI post with no announcement-page picture stays "".
+
+## Entry 24 — paris.json: pictures from image_url (27 Dec 2026)
+
+paris.json events now carry "image_url" — every item in "alerts" and "upcoming", and the "suggestion" — same rule as news/AI/tech (entries 20-23): show the picture from image_url in the Weekend, For you and Events lists (thumbnail) and in the event detail view, and hide the image area when it is "" (no placeholder, no broken-image icon). Pictures come from the event page's own og:image or official event artwork; expect most events to have one, but some pages block or lack a picture and stay "". This replaces the old "image" field, which is no longer written.
