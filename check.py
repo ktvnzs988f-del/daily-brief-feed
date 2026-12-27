@@ -128,9 +128,13 @@ def news(data, today, report, past):
             report.check.append(f"{name(item['title'])}: the url is an X search. Use the exact post, or an article")
 
 
-def image_url(item, key, report):
+def image_url(item, key, report, required=False):
+    if "image_url" not in item:
+        if required:
+            report.fix.append(f"{name(item['title'])} (`{key}`): no image_url; every item carries image_url, \"\" when no picture was found")
+        return
     image = item.get("image_url")
-    if image is not None and (not isinstance(image, str) or image and not image.startswith("https://")):
+    if not isinstance(image, str) or image and not image.startswith("https://"):
         report.fix.append(f"{name(item['title'])} (`{key}`): image_url must start with https://, or be \"\"")
 
 def ai(data, today, report, past):
@@ -198,10 +202,9 @@ def paris(data, today, report, past):
                 report.fix.append(f"{title}: announced is in the future")
             if not text(event.get("details")):
                 report.fix.append(f"{title}: no details")
-            image = event.get("image", "")
-            if not isinstance(image, str) or image and not image.startswith("https://"):
-                report.fix.append(f"{title}: image must be an https link or \"\"")
-            image_url(event, key, report)
+            if "image" in event:
+                report.fix.append(f"{title}: remove `image`; the picture goes in `image_url`")
+            image_url(event, key, report, required=True)
             if text(event.get("onsale")) and not re.fullmatch(r"\d{4}-\d\d-\d\d(T([01]\d|2[0-3]):[0-5]\d)?", text(event["onsale"])):
                 report.fix.append(f"{title}: onsale is not YYYY-MM-DD or YYYY-MM-DDTHH:MM")
     picked = {(text(e.get("title")), text(e.get("day"))) for e in alerts + upcoming if e.get("pick") is True}
@@ -221,8 +224,8 @@ def paris(data, today, report, past):
     idea = data.get("suggestion")
     if not isinstance(idea, dict) or not text(idea.get("title")):
         report.fix.append("`suggestion` is missing")
-    elif "image_url" in idea:
-        image_url(idea, "suggestion", report)
+    else:
+        image_url(idea, "suggestion", report, required=True)
 
 
 def dormant_flag(event, title, report):
