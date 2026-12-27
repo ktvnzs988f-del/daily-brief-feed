@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-26T05:56:36Z",
-  "date": "12-26",
+  "at": "2026-12-27T05:56:30Z",
+  "date": "12-27",
   "items": [
     {
-      "year": 2004,
-      "title": "Indian Ocean tsunami devastates 14 countries",
-      "category": "World",
-      "details": "A magnitude 9.2–9.3 undersea earthquake off Aceh, Indonesia, sent tsunamis across the Indian Ocean, devastating coastal communities in 14 countries and killing an estimated 227,898 people. It remains one of the deadliest natural disasters in recorded history and led to major improvements in tsunami warning systems and disaster preparedness across the region.",
-      "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
-    },
-    {
-      "year": 1893,
-      "title": "Mao Zedong, founder of modern China, is born",
-      "category": "World",
-      "details": "Mao Zedong was born in Shaoshan, Hunan, in Qing China. He later led the Chinese Communist Party to victory in the Chinese Civil War and founded the People's Republic of China in 1949, ruling as its paramount leader until 1976. His policies reshaped China and influenced communist movements worldwide, at immense human cost.",
-      "url": "https://en.wikipedia.org/wiki/Mao_Zedong"
-    },
-    {
-      "year": 1898,
-      "title": "Curies announce the discovery of radium",
+      "year": 1831,
+      "title": "Darwin sails aboard HMS Beagle",
       "category": "Science",
-      "details": "At the French Academy of Sciences in Paris, Pierre and Marie Curie announced the discovery of radium, a new radioactive element they had identified in pitchblende residues. Coming months after their polonium discovery, it helped launch the study of radioactivity, later transforming physics, chemistry and medicine while revealing radiation's serious dangers.",
-      "url": "https://en.wikipedia.org/wiki/Radium"
+      "details": "HMS Beagle sailed from Plymouth with young naturalist Charles Darwin aboard for a survey voyage around South America and beyond. His observations of species, fossils and geology during the nearly five-year journey later underpinned his theory of evolution by natural selection, transforming biology and humanity's understanding of its place in nature.",
+      "url": "https://en.wikipedia.org/wiki/HMS_Beagle"
     },
     {
-      "year": 1805,
-      "title": "Peace of Pressburg redraws Central Europe",
-      "category": "France",
-      "details": "France and Austria signed the Peace of Pressburg after Napoleon's victory at Austerlitz. Austria ceded territories in Italy and Germany, recognised French client states and paid a large indemnity, while Bavaria and Württemberg gained land and status. The settlement weakened the Habsburgs, redrew Central Europe and hastened the Holy Roman Empire's dissolution in 1806.",
-      "url": "https://en.wikipedia.org/wiki/Peace_of_Pressburg_(1805)"
+      "year": 1945,
+      "title": "International Monetary Fund is created",
+      "category": "World",
+      "details": "The International Monetary Fund came into existence after 29 nations signed the Bretton Woods agreement, creating a lender and referee for the postwar monetary system. It still shapes how countries handle currency crises, debt and economic reforms, with 191 member countries relying on its loans, surveillance and policy advice.",
+      "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund"
     },
     {
-      "year": 1606,
-      "title": "First known performance of King Lear",
+      "year": 537,
+      "title": "Hagia Sophia is inaugurated",
       "category": "Culture",
-      "details": "The first known performance of William Shakespeare's King Lear took place before King James I at Whitehall Palace in London. Written in late 1605 or early 1606, the tragedy of an ageing king who divides his kingdom among his daughters became one of Shakespeare's greatest works, still staged worldwide for its exploration of power, blindness and madness.",
-      "url": "https://en.wikipedia.org/wiki/King_Lear"
+      "details": "The rebuilt Hagia Sophia was inaugurated in Constantinople under Emperor Justinian, its vast pendentive dome making it the world's largest interior space. A cathedral for nearly a millennium, then a mosque and later a museum before becoming a mosque again, it remains an icon of Byzantine architecture in Istanbul.",
+      "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+    },
+    {
+      "year": 1822,
+      "title": "Louis Pasteur is born in Dole",
+      "category": "France",
+      "details": "Louis Pasteur was born in Dole, in eastern France. He would pioneer germ theory, pasteurization and vaccines against rabies and anthrax, laying foundations for hygiene, public health and modern medicine. His work is credited with saving millions of lives, and the institute bearing his name still leads research in Paris.",
+      "url": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+    },
+    {
+      "year": 1979,
+      "title": "Soviet forces storm Kabul palace",
+      "category": "World",
+      "details": "Soviet special forces stormed the Tajbeg Palace outside Kabul, killing Afghan president Hafizullah Amin and installing Babrak Karmal. The assault opened a decade-long Soviet war in Afghanistan against mujahideen fighters backed by the United States and others, a conflict whose consequences still shape Afghanistan and the region today.",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
     }
   ]
 }
