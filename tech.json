@@ -1,15 +1,27 @@
 {
-  "at": "2026-12-26T19:56:46Z",
+  "at": "2026-12-27T19:56:38Z",
   "posts": [
     {
-      "day": "2026-12-25",
-      "title": "Walmart Apple Pay returns online",
-      "note": "Full online and in-app rollout is expected by early 2027.",
-      "details": "Apple Pay has started reappearing for Walmart online orders after vanishing last month, shortly after the retailer first added it in the fall. Walmart updated its August announcement on December 4 to confirm that both Walmart and Sam's Club are rolling out Apple Pay and Google Pay for website and in-app purchases, with completion expected by early 2027. That is separate from the in-store rollout targeted for the end of December, while contactless payment at fuel stations is expected by mid-2027. Availability may still vary by order until the rollout finishes.",
-      "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
-      "source": "9to5Mac",
-      "kind": "platform",
-      "simple": "Walmart is bringing Apple Pay back for online and app orders, with the full rollout expected by early 2027. If you shop there, you may soon pay with your iPhone instead of typing card details."
+      "day": "2026-12-27",
+      "title": "SK Hynix starts HBM4E output early",
+      "note": "Eight-layer AI memory enters production ahead of Samsung.",
+      "details": "SK Hynix has started mass production of its next-generation HBM4E high-bandwidth memory ahead of schedule, beginning with an eight-layer 32GB version for AI accelerators. The company says the chips run at over 16 gigabits per second per pin and are more than 20% more power-efficient than HBM4, figures it has not yet had independently verified. Starting early lets it supply production-grade units to global customers for qualification. The move defends its lead against Samsung, which plans its own HBM4E production in 2027; customer names, volumes and shipment dates remain undisclosed.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "image_url": "",
+      "source": "Bloomberg Technology",
+      "kind": "launch",
+      "simple": "SK Hynix has started making its next generation of memory chips for AI computers earlier than planned. That could help AI systems run faster, but there is nothing for phone or computer buyers to act on."
+    },
+    {
+      "day": "2026-12-27",
+      "title": "Vodafone cyberattack hits customers",
+      "note": "Fewer than 25,000 UK customers had limited data accessed.",
+      "details": "Vodafone says an unauthorised third party accessed limited information about some customers in a cyberattack on 22 December. Fewer than 25,000 customers were affected, according to the company, which runs the United Kingdom's largest mobile phone network. Vodafone said it notified affected customers directly, explaining what may have been accessed and steps they can take, and also informed law enforcement and regulators. It said it has detected no further suspicious activity since the incident. Exactly what information was accessed for each customer has not been made public in the report.",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "kind": "company",
+      "simple": "Hackers accessed limited information about fewer than 25,000 Vodafone customers in the UK on 22 December. Vodafone says it told affected customers directly, so anyone not contacted likely needs to do nothing new."
     }
   ]
 }
