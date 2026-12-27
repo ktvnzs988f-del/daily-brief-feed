@@ -121,6 +121,9 @@ def news(data, today, report, past):
         image = item.get("image_url")
         if image is not None and (not isinstance(image, str) or image and not image.startswith("https://")):
             report.fix.append(f"{name(item['title'])} (`items`): image_url must start with https://, or be \"\"")
+        video = item.get("video_url")
+        if video is not None and (not isinstance(video, str) or video and not video.startswith("https://")):
+            report.fix.append(f"{name(item['title'])} (`items`): video_url must start with https://, or be \"\"")
         if text(item.get("url")).startswith("https://x.com/search"):
             report.check.append(f"{name(item['title'])}: the url is an X search. Use the exact post, or an article")
 
