@@ -198,6 +198,7 @@ def paris(data, today, report, past):
             image = event.get("image", "")
             if not isinstance(image, str) or image and not image.startswith("https://"):
                 report.fix.append(f"{title}: image must be an https link or \"\"")
+            image_url(event, key, report)
             if text(event.get("onsale")) and not re.fullmatch(r"\d{4}-\d\d-\d\d(T([01]\d|2[0-3]):[0-5]\d)?", text(event["onsale"])):
                 report.fix.append(f"{title}: onsale is not YYYY-MM-DD or YYYY-MM-DDTHH:MM")
     picked = {(text(e.get("title")), text(e.get("day"))) for e in alerts + upcoming if e.get("pick") is True}
@@ -217,6 +218,8 @@ def paris(data, today, report, past):
     idea = data.get("suggestion")
     if not isinstance(idea, dict) or not text(idea.get("title")):
         report.fix.append("`suggestion` is missing")
+    elif "image_url" in idea:
+        image_url(idea, "suggestion", report)
 
 
 def dormant_flag(event, title, report):
