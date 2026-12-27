@@ -10,7 +10,9 @@ Written by `check.py` after each push. What to do with it is in `RULES.md`.
 
 ## ai.json
 
-No problems.
+**Fix**
+
+- Gemini crypto safeguards: the url is not on https://x.com/
 
 ## music.json
 
