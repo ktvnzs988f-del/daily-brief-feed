@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 
 # The longest time between two updates, in hours
 FILES = {"news.json": 26, "ai.json": 26, "music.json": 26, "paris.json": 26, "paris-history.json": 26,
-         "playstation.json": 76, "tech.json": 26, "france.json": 26}  # PlayStation runs on Monday, Wednesday and Friday
+         "playstation.json": 76, "tech.json": 26, "france.json": 26, "podcasts.json": 120}  # PlayStation runs on Monday, Wednesday and Friday
 NEW = {"tech.json"}  # may still be missing, until its first run
 TECH = ["rumor", "launch", "platform", "company"]
 WINDOW = r"(?:(?:Early|Spring|Mid|Summer|Autumn|Late|Winter) )?20\d\d"
@@ -363,7 +363,44 @@ def france(data, today, report, past):
         report.fix.append("The file is 16,000 bytes or more")
 
 
-CHECKS = {"news.json": news, "ai.json": ai, "tech.json": tech, "music.json": music, "paris.json": paris, "paris-history.json": paris_history, "playstation.json": playstation, "france.json": france}
+def podcasts(data, today, report, past):
+    shows = data.get("shows")
+    if not isinstance(shows, list) or not shows:
+        report.fix.append("`shows` is missing or empty")
+        return
+    seen = set()
+    for entry in shows:
+        if not isinstance(entry, dict):
+            report.fix.append("a show entry is not an object")
+            continue
+        show = text(entry.get("show"))
+        if not show or show in seen:
+            report.fix.append(f"show {name(show)} is missing or repeated")
+        seen.add(show)
+        art = entry.get("artwork_url")
+        if not isinstance(art, str) or art and not art.startswith("https://"):
+            report.fix.append(f"{name(show)}: artwork_url must be https:// or \"\"")
+        latest = entry.get("latest")
+        if not isinstance(latest, dict):
+            report.fix.append(f"{name(show)}: `latest` is missing")
+            continue
+        if not text(latest.get("title")):
+            report.fix.append(f"{name(show)}: latest has no title")
+        if not moment(text(latest.get("published"))):
+            report.fix.append(f"{name(show)}: published is not a moment")
+        dur = latest.get("duration_seconds")
+        if dur is not None and not (isinstance(dur, int) and dur > 0):
+            report.fix.append(f"{name(show)}: duration_seconds must be a positive whole number or null")
+        if not text(latest.get("audio_url")).startswith("https://"):
+            report.fix.append(f"{name(show)}: audio_url does not start with https://")
+        ep = latest.get("episode_url")
+        if not isinstance(ep, str) or ep and not ep.startswith("https://"):
+            report.fix.append(f"{name(show)}: episode_url must be https:// or \"\"")
+    if len(json.dumps(data, ensure_ascii=False, indent=2).encode()) >= 16000:
+        report.fix.append("The file is 16,000 bytes or more")
+
+
+CHECKS = {"news.json": news, "ai.json": ai, "tech.json": tech, "music.json": music, "paris.json": paris, "paris-history.json": paris_history, "playstation.json": playstation, "france.json": france, "podcasts.json": podcasts}
 
 
 def git(*args):
