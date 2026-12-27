@@ -125,3 +125,7 @@ Clarifying entry 20: image_url is now filled for every news item whenever a pict
 ## Entry 22 — App: read/show news pictures from image_url (27 Dec 2026)
 
 For Claude, explicitly: in the News section, read each item's "image_url" and show that picture for every news item that has one — a thumbnail in the news list and the picture in the detail view. Pictures now come on all news items when available (LBCI post photos and other articles' own pictures), not only LBCI items. When image_url is "", hide the image area (no placeholder, no broken-image icon).
+
+## Entry 23 — ai.json and tech.json: pictures from image_url (27 Dec 2026)
+
+ai.json and tech.json posts now also carry "image_url", same rule as news (entries 20-22): show the picture from image_url on every AI and tech item that has one — thumbnail in the list and picture in the detail view — and hide the image area when it is "". Expect most tech items and many AI items to have a picture; an AI post with no announcement-page picture stays "".
