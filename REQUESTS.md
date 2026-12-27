@@ -121,3 +121,7 @@ news.json now carries up to 25 items per run (was 15), still most important firs
 ## Entry 21 — news.json: pictures on all items (27 Dec 2026)
 
 Clarifying entry 20: image_url is now filled for every news item whenever a picture can be found — LBCI items carry the post's photo, other items carry the article's own og:image picture. Expect most items to have a picture; "" still means none found, hide the image area then. No format change beyond entry 20.
+
+## Entry 22 — App: read/show news pictures from image_url (27 Dec 2026)
+
+For Claude, explicitly: in the News section, read each item's "image_url" and show that picture for every news item that has one — a thumbnail in the news list and the picture in the detail view. Pictures now come on all news items when available (LBCI post photos and other articles' own pictures), not only LBCI items. When image_url is "", hide the image area (no placeholder, no broken-image icon).
