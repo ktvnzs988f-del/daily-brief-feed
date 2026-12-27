@@ -43,7 +43,7 @@ Every item of `items` and every post of `posts` also has `details`. It is requir
 
 `items`: at most 25, the most important first. Each has `day`, `kind`, `title`, `note`, `details`, `url`, `image_url`. The file must stay under 26,000 bytes; if it would not fit, shorten `details` toward 60 words before dropping any item.
 
-`image_url` is on every item: the story's picture URL when one was actually seen, or `""` when there is none. Never guess or build an image URL.
+`image_url` is on every item and is filled for every item when a picture can be found: the LBCI post photo for LBCI items, otherwise the article page's og:image / twitter:image (or the RSS media thumbnail) extracted by script from the item's own `url`. Never guess, build, stock or generate an image URL. Prefer https; skip tiny icons/logos under 200px wide when dimensions are known. If the fetch fails or the page has no image tag, `""` is correct.
 
 The `url`, in this order:
 
@@ -56,7 +56,7 @@ Never build or guess a post link: use only one you have actually seen.
 Sources include the LBCI News Telegram channel (`https://t.me/LBCI_NEWS`, read through its public preview `https://t.me/s/LBCI_NEWS`), alongside the existing wire, France 24, An-Nahar and Arab News sources:
 
 - At most 8 of the 25 items come from LBCI, so the channel cannot flood the file. The Lebanon floor (2–3 genuine Lebanon/MENA stories when they exist) is unchanged, and filling empty slots to the cap from An-Nahar still applies after LBCI selection.
-- LBCI posts are in Arabic: translate `title`, `note` and `details` into English, as with An-Nahar. When the post carries a photo, that photo is the item's `image_url`; when it does not, `image_url` is `""`.
+- LBCI posts are in Arabic: translate `title`, `note` and `details` into English, as with An-Nahar. When the post carries a photo, that photo is the item's `image_url`; when it does not, fall back to the og:image extraction above, else `""`.
 - LBCI items are not limited to politics: important non-political stories count too — society, incidents, economy, weather and disasters, notable deaths. Still excluded everywhere: celebrity gossip, routine market ticks, opinion presented as news, and duplicates.
 - No duplicated news: the same story from LBCI, An-Nahar, Arab News or a wire is one item only, never two. Keep the most detailed or earliest version; when versions merge, keep the LBCI photo as `image_url` when there is one.
 
