@@ -117,3 +117,7 @@ france.json (daily 07:00 Paris time, entry 18) now carries two more cards: "unso
 ## Entry 20 — news.json: up to 25 items, LBCI source, image_url (27 Dec 2026)
 
 news.json now carries up to 25 items per run (was 15), still most important first, still new-only between runs. The LBCI News Telegram channel is now one of the sources, so some items are LBCI stories translated into English, including important non-political ones; the same story from two sources appears only once. Every item now also carries "image_url": show the picture in the news list and/or detail view when it is a URL, and hide the image area when it is "" (no placeholder). LBCI items carry the post's photo when the post had one; other items carry a picture only when one was actually seen. Dedupe/read state stays as before (by url/title). The file may now be up to 26,000 bytes.
+
+## Entry 21 — news.json: pictures on all items (27 Dec 2026)
+
+Clarifying entry 20: image_url is now filled for every news item whenever a picture can be found — LBCI items carry the post's photo, other items carry the article's own og:image picture. Expect most items to have a picture; "" still means none found, hide the image area then. No format change beyond entry 20.
