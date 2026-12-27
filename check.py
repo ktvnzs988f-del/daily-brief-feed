@@ -125,6 +125,11 @@ def news(data, today, report, past):
             report.check.append(f"{name(item['title'])}: the url is an X search. Use the exact post, or an article")
 
 
+def image_url(item, key, report):
+    image = item.get("image_url")
+    if image is not None and (not isinstance(image, str) or image and not image.startswith("https://")):
+        report.fix.append(f"{name(item['title'])} (`{key}`): image_url must start with https://, or be \"\"")
+
 def ai(data, today, report, past):
     found = items(data, "posts", report, ["day", "who", "url"], empty=True)
     days(found, "posts", "day", report)
@@ -135,6 +140,7 @@ def ai(data, today, report, past):
             report.fix.append(f"{name(post['title'])}: the url is not on https://x.com/")
         if not text(post.get("details")):
             report.fix.append(f"{name(post['title'])} (`posts`): no details")
+        image_url(post, "posts", report)
 
 
 def tech(data, today, report, past):
@@ -152,6 +158,7 @@ def tech(data, today, report, past):
             report.fix.append(f"{title}: `simple` of a rumor starts with \"Unconfirmed:\"")
         if is_day(text(post.get("day"))) and text(post["day"]) > today:
             report.fix.append(f"{title}: day is in the future")
+        image_url(post, "posts", report)
 
 
 def music(data, today, report, past):
