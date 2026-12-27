@@ -133,3 +133,7 @@ ai.json and tech.json posts now also carry "image_url", same rule as news (entri
 ## Entry 24 — paris.json: pictures from image_url (27 Dec 2026)
 
 paris.json events now carry "image_url" — every item in "alerts" and "upcoming", and the "suggestion" — same rule as news/AI/tech (entries 20-23): show the picture from image_url in the Weekend, For you and Events lists (thumbnail) and in the event detail view, and hide the image area when it is "" (no placeholder, no broken-image icon). Pictures come from the event page's own og:image or official event artwork; expect most events to have one, but some pages block or lack a picture and stay "". This replaces the old "image" field, which is no longer written.
+
+## Entry 25 — news.json: video_url, playable LBCI videos (27 Dec 2026)
+
+news.json items now also carry "video_url" on every item. When it is a URL (an LBCI video post), the item's "image_url" is that video's thumbnail: show the thumbnail with a play button in the news list/detail, and on tap play "video_url" (a direct MP4) inside the app, e.g. with AVPlayer — no need to open X/Telegram. When "video_url" is "", there is no video: show "image_url" as a plain picture as in entries 20-22, with no play button. A thumbnail with a play-button look now only appears when a playable video_url comes with it.
