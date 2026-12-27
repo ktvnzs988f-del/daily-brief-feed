@@ -202,9 +202,9 @@ def paris(data, today, report, past):
                 report.fix.append(f"{title}: announced is in the future")
             if not text(event.get("details")):
                 report.fix.append(f"{title}: no details")
-            if "image" in event:
-                report.fix.append(f"{title}: remove `image`; the picture goes in `image_url`")
-            image_url(event, key, report, required=True)
+            for field in ("image_url", "image"):
+                if field in event:
+                    report.fix.append(f"{title}: remove `{field}`; Paris events carry no pictures, the app chooses its own")
             if text(event.get("onsale")) and not re.fullmatch(r"\d{4}-\d\d-\d\d(T([01]\d|2[0-3]):[0-5]\d)?", text(event["onsale"])):
                 report.fix.append(f"{title}: onsale is not YYYY-MM-DD or YYYY-MM-DDTHH:MM")
     picked = {(text(e.get("title")), text(e.get("day"))) for e in alerts + upcoming if e.get("pick") is True}
@@ -225,7 +225,9 @@ def paris(data, today, report, past):
     if not isinstance(idea, dict) or not text(idea.get("title")):
         report.fix.append("`suggestion` is missing")
     else:
-        image_url(idea, "suggestion", report, required=True)
+        for field in ("image_url", "image"):
+            if field in idea:
+                report.fix.append(f"`suggestion`: remove `{field}`; Paris events carry no pictures, the app chooses its own")
 
 
 def dormant_flag(event, title, report):
@@ -255,6 +257,9 @@ def paris_history(data, today, report, past):
             dormant_flag(item, title, report)
         elif "dormant" in item:
             report.fix.append(f"{title}: only an item from `alerts` carries `dormant`")
+        for field in ("image_url", "image"):
+            if field in item:
+                report.fix.append(f"{title}: remove `{field}`; Paris events carry no pictures, the app chooses its own")
         if not is_day(archived):
             report.fix.append(f"{title}: archived is not YYYY-MM-DD")
         else:
