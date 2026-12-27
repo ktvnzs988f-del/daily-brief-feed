@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-26T05:59:18Z",
-  "date": "2026-12-26",
+  "at": "2026-12-27T05:59:13Z",
+  "date": "2026-12-27",
   "idea": {
-    "author": "Viktor Frankl",
-    "work": "Man's Search for Meaning",
-    "title": "The last of the human freedoms",
+    "author": "Dostoevsky",
+    "work": "Notes from Underground",
+    "title": "Spite as a defense of freedom",
     "quote": "",
-    "paragraph": "Frankl wrote from an extreme place, but the idea reaches ordinary days too. We cannot always choose what happens: a hard message at work, a lonely evening, a plan that falls apart, or a wave of self-doubt. Yet between the event and our response there is still a small space, and in that space we can choose our attitude. That choice does not erase pain or pretend things are fine. It means deciding what this moment will ask of us: patience instead of bitterness, one honest step instead of giving up, kindness toward ourselves instead of contempt.",
-    "try_today": "When something stings today, pause and name one attitude you choose before responding."
+    "paragraph": "Dostoevsky's Underground Man would rather act against his own interest than feel completely explained by reason, habit, or other people's expectations. His spite is ugly, but it points to something recognisable: the wish to remain a person, not a predictable mechanism. We may reject good advice, delay what we want, or pick a pointless argument simply to prove we are free. Dostoevsky does not celebrate that impulse; he shows its cost in isolation and self-contempt. The useful question is quieter: where is resistance protecting real freedom, and where is it only defending pride?",
+    "try_today": "Notice one small act of resistance today and ask what freedom it is trying to protect."
   },
   "book": {
-    "title": "Pensées",
-    "author": "Blaise Pascal",
-    "about": "Pascal's unfinished notes on human restlessness, reason, faith and our search for meaning. Short, sharp fragments rather than a smooth treatise, they suit readers who like philosophy they can dip into, argue with, and return to slowly.",
-    "rating": 4.0,
-    "rating_source": "Open Library",
-    "url": "https://openlibrary.org/works/OL1262495W"
+    "title": "A Confession",
+    "author": "Leo Tolstoy",
+    "about": "Tolstoy's short, searching memoir of a crisis of meaning, written after fame and success failed to answer why he should live. It follows his turn toward faith and simple moral practice. For readers wrestling with purpose, emptiness, or belief, it is brief, direct, and unsettling.",
+    "rating": null,
+    "rating_source": "",
+    "url": "https://openlibrary.org/works/OL10413757W"
   }
 }
