@@ -43,7 +43,7 @@ Every item of `items` and every post of `posts` also has `details`. It is requir
 
 `items`: at most 25, the most important first. Each has `day`, `kind`, `title`, `note`, `details`, `url`, `image_url`. The file must stay under 26,000 bytes; if it would not fit, shorten `details` toward 60 words before dropping any item.
 
-`image_url` is on every item and is filled for every item when a picture can be found: the LBCI post photo for LBCI items, otherwise the article page's og:image / twitter:image (or the RSS media thumbnail) extracted by script from the item's own `url`. Never guess, build, stock or generate an image URL. Prefer https; skip tiny icons/logos under 200px wide when dimensions are known. If the fetch fails or the page has no image tag, `""` is correct.
+`image_url` is on every item and is filled for every item when a picture can be found: the LBCI post photo for LBCI items, otherwise the article page's og:image / twitter:image (or the RSS media thumbnail) extracted by script from the item's own `url`. Never guess, build, stock or generate an image URL. Prefer https; skip tiny icons/logos under 200px wide when dimensions are known. If the fetch fails or the page has no image tag, `""` is correct. Never use a video thumbnail or any image with a play-button overlay: for LBCI posts, a full-width link-preview image (style `padding-top:56.125%` with no width) is an X video thumbnail — skip it and use a photo post of the same story if one was seen, else `""`; photo previews carry a width (e.g. `width:56.25%`) or `link_preview_right_image`. Likewise skip og:image URLs that are video thumbnails (e.g. pbs.twimg.com amplify_video_thumb / ext_tw_video_thumb).
 
 The `url`, in this order:
 
