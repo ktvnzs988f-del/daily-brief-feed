@@ -8,9 +8,7 @@ No problems.
 
 ## ai.json
 
-**Fix**
-
-- Gemini crypto safeguards: the url is not on https://x.com/
+No problems.
 
 ## music.json
 
