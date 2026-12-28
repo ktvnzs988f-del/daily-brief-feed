@@ -1,10 +1,28 @@
 {
- "at": "2026-12-28T19:59:14Z",
+ "at": "2026-12-28T20:01:26Z",
  "day": "2026-12-28",
- "waiting": [
-  "News"
- ],
+ "waiting": [],
  "news": [
+  {
+   "kind": "Breaking",
+   "day": "2026-12-28",
+   "title": "Tanker hit leaving Hormuz",
+   "note": "Unknown projectile wounds a crew member off Oman, UKMTO says.",
+   "details": "A tanker completing its outbound transit of the Strait of Hormuz was struck on the starboard side of its bridge by an unknown projectile, nine nautical miles east of Kumzar in Oman, the UK Maritime Trade Operations centre reported on Monday. One crew member was injured, no environmental damage was reported, and the vessel continued under its own power.\n\nThe attacker was not identified. The strait is the world's most important oil chokepoint, so even a single hit raises shipping, insurance and energy-price risks far beyond the Gulf, including for Europe.",
+   "url": "https://x.com/LBCI_NEWS/status/2137592126527414376",
+   "image_url": "https://cdn4.telesco.pe/file/mFpdImMl1LS1pz9PDHXtUFjxjmKEJAD_Sx5WqkGZevPC2-SkCyb_CuQCuuK5HelBTHpzSBW2uPIMgBKqRvgugxZH2x4usdYRbMdRh7g9Gc8StN4yIxbzbfq9nnhf3bYFVCNZBocMmkbUZj2w2v2WzSOJNm4IkHBDLP8p4UYQupgKm5XpvfRn-PpOEEuU2JEd4IfwXTNyjQ-HADAEk0t3l18m7tJpDQBZG-_kLvE6lr7PwckmzYEjIG8k_nPkDwvcmcbWx4vkLwBgVhdeWrDGDgHH_dK5s0QJz0IvnNWDvjPmKX9X7Th6VSesvgz-5XtbWdgOiclXHl7Lvfp7vfDo_w.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-28",
+   "title": "Cuba severs ties with US",
+   "note": "Havana breaks relations after the shipyard strike, denies weapons.",
+   "details": "Cuba announced on Monday that it was severing diplomatic relations with the United States after American airstrikes hit a naval shipyard in Havana and injured one person. Foreign Minister Bruno Rodriguez, dressed in military fatigues, rejected President Donald Trump's claim that the facility stored drones able to threaten the United States.\n\nThe strike followed months of US pressure aimed at toppling Cuba's communist leadership. Breaking ties is a major escalation: it removes the main channel for managing a crisis that both sides say could still grow, and Havana has also demanded an emergency UN Security Council meeting.",
+   "url": "https://www.arabnews.com/world/cuba-severs-ties-with-us-after-shipyard-strike-denies-having-offensive-weapons-3018058",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798471708095-9532e7ebb8af786c.jpg",
+   "video_url": ""
+  },
   {
    "kind": "Breaking",
    "day": "2026-12-28",
@@ -56,6 +74,16 @@
    "video_url": ""
   },
   {
+   "kind": "France",
+   "day": "2026-12-28",
+   "title": "Trump mocks Macron on Cuba",
+   "note": "Trump tells Macron to focus on the French revolution instead.",
+   "details": "President Donald Trump told Emmanuel Macron to focus on the French revolution he said seems to be under way now, rather than on Cuba, after the French president condemned the US strikes on Havana as a violation of international law. Writing on Truth Social, Trump called Macron a soon-to-be former president with no connection to Cuba.\n\nTrump said he, unlike Macron, was doing what needed to be done, including helping Europe over Ukraine and keeping the Strait of Hormuz open. The exchange shows the Cuba strike straining relations between Washington and a close European ally.",
+   "url": "https://www.annahar.com/international/united-states/379123/ترامب-يدعو-ماكرون-إلى-التركيز-على-الثورة-الفرنسية-بدلا-من-كوبا",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/QESM3JUI2FNAPFBKKU75RJOXNY_211848.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
    "kind": "Politics",
    "day": "2026-12-28",
    "title": "Aoun: state project will win",
@@ -63,6 +91,16 @@
    "details": "President Joseph Aoun said on Monday that the state project will prevail or Lebanon will fall, insisting freedom of expression does not mean chaos and democracy does not mean paralysing institutions. He said Lebanon must stop serving as an arena for regional rivalries and reassert state control over war and peace.\n\nThe remarks came amid Hezbollah street protests, the airport-road blockade and Israeli strikes. Parliament Speaker Nabih Berri separately said halting Israeli attacks and ending occupation must be Lebanon's top national priority.",
    "url": "https://www.naharnet.com/stories/en/324691-aoun-says-lebanon-shouldn-t-be-an-arena-for-others-conflicts",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-28",
+   "title": "Zelensky warns of big strike",
+   "note": "Ukraine expects about 70 Russian missiles before the truce.",
+   "details": "President Volodymyr Zelensky said on Monday evening that Russia was preparing a new large-scale strike on Ukrainian infrastructure with dozens of missiles, about 70, aimed at energy, vital infrastructure and water systems. He said he had ordered senior negotiators to raise the expected attacks with their American counterparts.\n\nThe warning came before the second of three holiday ceasefires, due over New Year, after both sides reported clashes during the Christmas pause. A strike of that size would test the truce and deepen blackouts Ukrainians already face through winter.",
+   "url": "https://www.annahar.com/international/europe/379133/زيلينسكي-روسيا-تستعد-لشن-هجمات-واسعة-جديدة-على-البنية-التحتية",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/112345566712_215536.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
   },
   {
@@ -88,6 +126,16 @@
   {
    "kind": "Politics",
    "day": "2026-12-28",
+   "title": "Putin admits Finland missile",
+   "note": "Moscow blames a technical fault for the Kh-101 incursion.",
+   "details": "President Vladimir Putin confirmed on Monday that a Russian cruise missile crossed into Finland last week, calling it an unintentional incident caused by a technical malfunction. He spoke after phoning Finnish President Alexander Stubb, promised an investigation and said Moscow would do everything possible to prevent a repeat.\n\nFinnish jets shot the Kh-101 down over forest near an ammunition depot, in what Finland said was its first fire on a hostile target at home since the Second World War. The admission lowers, but does not remove, fears of a NATO-Russia incident.",
+   "url": "https://www.military.com/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
+   "image_url": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/ap26362610966239.jpg?w=1600&h=900&fit=crop",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-28",
    "title": "Syria troop offer for Lebanon",
    "note": "Report says Damascus renewed a deployment proposal.",
    "details": "Syria has renewed a proposal to deploy military forces into Lebanon to fight Hezbollah, two sources familiar with the matter told the Jerusalem Post, amid mounting tension between Hezbollah and the Lebanese government. Neither government has confirmed an agreement or any troop movement.\n\nLebanon previously rejected the idea, partly fearing renewed sectarian strife, and Israel is also wary of Syrian forces near its northern border. President Ahmed al-Sharaa has said any role would depend on Lebanese government approval, so the report remains unconfirmed by officials.",
@@ -103,6 +151,26 @@
    "details": "Radomir Saicic, a 65-year-old chemistry professor backed by Serbia's student-led movement, has won the presidential election with about 85 percent of the vote, preliminary official results showed early on Monday. Turnout was only about 33 percent, less than half the level in October's parliamentary election.\n\nThe vote completes a remarkable political upheaval two months after students toppled long-ruling Aleksandar Vucic. Saicic promised to be president for all Serbians, but his movement has yet to form a government and the country is still reeling from a deadly munitions factory explosion.",
    "url": "https://www.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl?cid=external-feeds_iluminar_meta",
    "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-27t201533z-1614522158-rc2kgpazwjnc-rtrmadp-3-serbia-election-president.jpg?c=16x9&q=w_800,c_fill",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-28",
+   "title": "Japan executes care killer",
+   "note": "Uematsu hanged for murdering 19 disabled residents in 2016.",
+   "details": "Japan executed two death-row inmates on Monday, including Satoshi Uematsu, 36, who killed 19 disabled people and injured 26 at the Yamayuri-en care centre near Tokyo in 2016, the deadliest mass attack in postwar Japan. The former employee had said he felt no regret; the Supreme Court rejected his retrial requests.\n\nThe second man hanged was Shozo Nishiyama, 73, convicted of a 1992 murder-robbery. Justice Minister Takashi Yamashita said 97 people remain on death row, as secrecy around executions keeps fuelling debate in Japan.",
+   "url": "https://www.cnn.com/2026/12/28/asia/japan-execution-care-home-killer-intl-hnk?cid=external-feeds_iluminar_meta",
+   "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/200316194339-satoshi-uematsu.jpg?c=16x9&q=w_800,c_fill",
+   "video_url": ""
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-28",
+   "title": "Grenade wounds 8 police",
+   "note": "Military grenade thrown at riot police in Hamra, forces say.",
+   "details": "Lebanon's Internal Security Forces said on Monday that the device thrown at riot police during a pro-Hezbollah protest in Beirut's Hamra district on Sunday evening was a military-type defensive hand grenade, one of the most dangerous kinds. Eight officers were wounded on Bliss Street, and an explosives expert removed shrapnel from their bodies.\n\nThe finding raises the stakes of the street protests: a battlefield weapon used against police in the capital points to a risk of wider clashes if demonstrations continue and security forces respond more forcefully.",
+   "url": "https://www.arabnews.com/middle-east/military-grade-grenade-wounded-8-riot-police-officers-in-beirut-authorities-say-3018059",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798470515405-dc4f7a4a147f5929.jpg",
    "video_url": ""
   },
   {
@@ -128,6 +196,16 @@
   {
    "kind": "Politics",
    "day": "2026-12-28",
+   "title": "Hezbollah blocks Beirut roads",
+   "note": "Supporters cut Ring, Mar Elias and other streets Monday night.",
+   "details": "Hezbollah supporters renewed their street protests on Monday evening, blocking roads across Beirut including the Ring bridge, Mar Elias street, Salim Salam road and parts of Bechara el-Khoury, according to An-Nahar. Protesters also set off powerful fireworks in front of the Hermel serail in the Bekaa.\n\nThe roadblocks came a day after a grenade wounded eight riot police in Hamra and amid Israeli escalation. Cutting the capital's main arteries pressures the government, but it also disrupts daily life for residents and risks confrontations with other Lebanese.",
+   "url": "https://www.annahar.com/lebanon/379128/حزب-الله-يواصل-تحركاته-في-الشارع-ما-هي-الطرقات-المقطوعة",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/WhatsAppImage20261228at8.38.01PM_213447.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-28",
    "title": "Iran sets terms for US talks",
    "note": "Tehran wants sanctions and naval blockade lifted first.",
    "details": "Iran said it received a US message seeking direct negotiations, but will not talk unless sanctions are lifted and the naval blockade ended, according to a senior Iranian official reported on Monday. Tehran had earlier left a US letter unanswered, and the new statement sets explicit preconditions.\n\nThe standoff matters for Lebanon and the wider region, where US pressure on Iran is linked to Hezbollah's position and Israeli strikes. Whether Washington accepts any easing, or Tehran softens its terms, remains unknown.",
@@ -143,6 +221,16 @@
    "details": "Russia will not agree to a permanent ceasefire with Ukraine because Kyiv would use it to regroup and restore its forces, Foreign Minister Sergei Lavrov told the TASS agency in remarks released on Monday. He said Moscow seeks a lasting peace on its own terms instead.\n\nThe rejection comes between three short holiday truces brokered by the United States, with a New Year pause due next. It closes the door, for now, on extending those pauses into a longer halt, so fighting is expected to resume between each brief ceasefire.",
    "url": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-28",
+   "title": "Syria rules out Lebanon role",
+   "note": "Shaibani says Lebanon's security is Beirut's responsibility.",
+   "details": "Syrian Foreign Minister Asaad al-Shaibani dismissed reports of a possible Syrian military intervention in Lebanon, saying security and stability there are the responsibility of the Lebanese government, army and security forces. Syria would not take the government's role, he said in Damascus beside Egypt's foreign minister, but would help in agreement and coordination with Beirut.\n\nThe remarks narrow earlier reports that Damascus had renewed an offer to send troops against Hezbollah. They signal support for Beirut without a Syrian deployment, while stressing that Lebanon's instability also threatens Syria.",
+   "url": "https://lebaneselobby.net/a/syria-says-it-will-not-act-in-place-of-lebanon-s-government",
+   "image_url": "https://lebaneselobby.net/uploads/social/e728b810978fe8a3f1f8c05753393707edc4b2edfca3a20737dc444948ab6ed9.png",
    "video_url": ""
   },
   {
@@ -186,6 +274,16 @@
    "video_url": ""
   },
   {
+   "kind": "Incident",
+   "day": "2026-12-28",
+   "title": "Leverkusen toll rises to two",
+   "note": "About ten people still missing after the block collapsed.",
+   "details": "Rescuers recovered a second body from the rubble of the four-storey apartment building that collapsed in Leverkusen's Alkenrath district early on Monday, German officials said in the afternoon. Three people were pulled out alive and taken to hospital, a fourth escaped unaided, and about ten people were still estimated missing.\n\nNeighbours reported a loud explosion at about 3:33 a.m., but the building had no gas connection and the cause is unknown. Criminal police are investigating while about 300 emergency workers search the unstable rubble.",
+   "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/28/block-of-flats-collapses-in-germany-11-missing/1564604/?refer-section=world",
+   "image_url": "https://image-service.radiocms.mwcradio.com/resize/1200/https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/28/2026-12-28T072053Z_2_LYNXMPEMBR0C1_RTROPTP_3_GERMANY-COLLAPSE.JPG?upscale=False",
+   "video_url": ""
+  },
+  {
    "kind": "Politics",
    "day": "2026-12-28",
    "title": "Hasina denied entry home",
@@ -203,6 +301,16 @@
    "details": "Cuba's foreign minister Bruno Rodriguez rejected President Donald Trump's claim that Cuba is a military threat, saying the island is a nation of peace but has a legitimate right to defend itself. Trump had told Fox News the United States has a chance to free Cuba and criticised its drones and missiles.\n\nUnited States lawmakers warned against military action as tanker planes moved to Florida, a warship sat off Cuba and troops trained near Guantanamo Bay. Trump said he would decide within weeks whether action is necessary.",
    "url": "https://www.bangsar.net.my/us-lawmakers-warn-trump-against-military-action-on-cuba-as-forces-build-up/",
    "image_url": "https://www.bangsar.net.my/wp-content/uploads/2026/12/381831.webp",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-28",
+   "title": "China, Russia seek UN meeting",
+   "note": "Emergency Security Council session sought over Cuba strike.",
+   "details": "China and Russia requested an emergency UN Security Council meeting to discuss the US bombing of Cuba, An-Nahar and LBCI reported on Monday evening. Cuba's own UN ambassador had earlier demanded emergency meetings of both the Security Council and the General Assembly, denying Havana planned any attack on the United States.\n\nThe move puts the strike before the UN's top body, where Washington holds a veto but would face public condemnation. It also shows Beijing and Moscow using the crisis to challenge US military action in its own hemisphere.",
+   "url": "https://www.annahar.com/international/379129/الصين-وروسيا-تطلبان-اجتماعا-طارئا-لمجلس-الأمن-لبحث-قصف-كوبا",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/112345566711_214211.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
   },
   {
@@ -226,6 +334,16 @@
    "video_url": ""
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-28",
+   "title": "Fico holds Kremlin talks",
+   "note": "Slovak PM discusses Ukraine and energy with Putin.",
+   "details": "Slovak Prime Minister Robert Fico held informal Kremlin talks with President Vladimir Putin on Monday, discussing the war in Ukraine and energy supplies. Putin said the visit could help lay groundwork for restoring relations with European countries as a whole.\n\nSlovakia, an EU member, still buys Russian oil through the Druzhba pipeline and gas through TurkStream, and Fico opposes EU plans to end Russian energy imports. His fifth such meeting since 2022 underlines divisions inside Europe over how to deal with Moscow.",
+   "url": "https://www.reuters.com/world/slovak-pm-fico-putin-discuss-ukraine-energy-supplies-informal-kremlin-talks-2026-12-28/",
+   "image_url": "",
+   "video_url": ""
+  },
+  {
    "kind": "World",
    "day": "2026-12-28",
    "title": "Hezbollah vows more protests",
@@ -243,6 +361,16 @@
    "details": "Authorities in Cameroon have detained the organisers of a concert in Yaounde where 21 people died in a crowd crush, the communications minister said. Fans were entering the Ngoa-Ekelle military stadium on Saturday to see French rapper Tiakola when the crush happened at the entrance, injuring 31 others.\n\nMinister Rene Emmanuel Sadi blamed tensions between security arrangements and ticket holders, saying an unofficial ticketing system let far more people come than the 5,000-capacity stadium could hold. Tiakola's label cancelled the rest of his Africa tour.",
    "url": "https://nporeports.com/organisers-detained-after-21-die-at-tiakola-concert-crush-in-cameroon/",
    "image_url": "https://nporeports.com/wp-content/uploads/2026/12/600bcfa0-0251-11f2-857b-116d6e26972c.jpg_.webp",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-28",
+   "title": "Malaysia king steadies govt",
+   "note": "Government to stay until parliament is dissolved, palace says.",
+   "details": "Malaysia's government will remain in place until parliament is dissolved before the end of its term, the national palace said on Monday, after King Sultan Ibrahim persuaded the Barisan Nasional bloc not to pull its ministers from Prime Minister Anwar Ibrahim's cabinet. The king approved ministers resuming duties and a minor reshuffle.\n\nThe turmoil began when the bloc withdrew support last week, fuelling talk of an early election. The intervention restores short-term stability, but analysts say tensions inside the coalition, including over the deputy premiership, remain unresolved.",
+   "url": "https://bworldonline.com/world/2026/12/28/803498/malaysias-king-says-ministers-to-resume-duties-government-to-stay-until-parliament-dissolved/",
+   "image_url": "",
    "video_url": ""
   },
   {
@@ -266,6 +394,16 @@
    "video_url": ""
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-28",
+   "title": "Saddam Haftar takes command",
+   "note": "Eastern Libya army chief sworn in, succeeding his father.",
+   "details": "Saddam Haftar was sworn in on Monday as commander-in-chief of eastern Libya's army, replacing his 83-year-old father Khalifa and consolidating the family's influence. The younger Haftar, believed to be about 35, rose from deputy commander and vowed before eastern lawmakers to preserve the country's unity and security.\n\nLibya split in 2014 between the Haftar-run east and an internationally recognised government in Tripoli. A father-to-son handover at the top of the eastern army matters for any effort to reunify the country and its armed forces.",
+   "url": "https://www.arabnews.com/middle-east/new-commander-in-chief-of-eastern-libyas-army-sworn-in-3018078",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798475329430-e3891f7668a92fc0.png",
+   "video_url": ""
+  },
+  {
    "kind": "Incident",
    "day": "2026-12-28",
    "title": "Car hits crowd in Hangzhou",
@@ -283,6 +421,16 @@
    "details": "The BHV department store opposite Paris City Hall closed for good on Sunday evening after 170 years, along with its Parly 2 branch. Staff were applauded as they left the rue de Rivoli flagship, which opened in 1856 and long mixed hardware, home goods and fashion.\n\nAbout 650 employees face losing their jobs after a court rejected a takeover offer and liquidation looms, with a ruling due on 11 January. The closure ends a Paris institution and underlines the pressure on department stores from debt and online shopping.",
    "url": "https://theeurotimes.com/story/45234/paris-department-store-bhv-closes-after-170-years",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-28",
+   "title": "MSF suspends South Sudan work",
+   "note": "Threat of clashes empties a clinic serving 30,000 patients.",
+   "details": "Doctors Without Borders said on Monday it had suspended operations in a conflict-hit region of South Sudan after threats of armed clashes forced residents and staff to flee its primary health centre in Pieri, Jonglei state, on 24 December. Patients recovering from surgery, children and pregnant women were among those displaced.\n\nThe facility handled more than 30,000 cases this year for people who travel over 20 kilometres to reach it. Its closure leaves a poor, aid-dependent region without basic care as ethnic and political violence continues.",
+   "url": "https://www.arabnews.com/world/msf-suspends-operations-in-conflict-hit-ssudan-region-3018089",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798486047030-0d788f406215b7c3.jpg",
    "video_url": ""
   },
   {
@@ -306,6 +454,16 @@
    "video_url": ""
   },
   {
+   "kind": "World",
+   "day": "2026-12-28",
+   "title": "Yemen army claims 872 Houthis",
+   "note": "1,021 operations reported across several front lines.",
+   "details": "Yemen's armed forces said on Monday they had carried out 1,021 operations against Houthi forces, claiming 872 commanders and fighters killed or wounded and 78 military assets destroyed or disabled. The Dawn of Yemen campaign covered Taiz, Marib, Jouf, Hajjah, Lahj, Shabwa and Al-Dhale, with airstrikes, artillery, drones and rockets.\n\nThe figures are the army's own and were not independently verified. Even as a claim, they point to a sharp intensification of a war that has already devastated Yemen and repeatedly threatened Red Sea shipping.",
+   "url": "https://www.arabnews.com/middle-east/yemeni-army-claims-872-houthis-killed-or-wounded-in-more-than-1000-operations-across-front-lines-3018082",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798478859046-470f601fc642a667.png",
+   "video_url": ""
+  },
+  {
    "kind": "Economy",
    "day": "2026-12-28",
    "title": "EU to ban Russian LNG",
@@ -316,13 +474,13 @@
    "video_url": ""
   },
   {
-   "kind": "Incident",
+   "kind": "Politics",
    "day": "2026-12-28",
-   "title": "Japan executes two inmates",
-   "note": "Care-home mass killer among two hanged on Monday.",
-   "details": "Japan executed two death-row inmates on Monday, including Satoshi Uematsu, who killed 19 people and injured 26 in a 2016 stabbing rampage at a care home for people with disabilities in Sagamihara. The second man, Shozo Nishiyama, murdered and robbed an 87-year-old woman in 1992 while on parole.\n\nIt was the second round of executions under Prime Minister Sanae Takaichi. Justice Minister Takashi Yamashita said the victims' pain and fear were immeasurable, while campaigners again questioned Japan's secretive use of the death penalty.",
-   "url": "https://www.ottumwacourier.com/news/national_news/japan-executes-2-death-row-inmates-including-2016-care-home-killer/article_3fcfcf79-572e-5ef5-94db-3495ea599b35.html",
-   "image_url": "https://bloximages.chicago2.vip.townnews.com/ottumwacourier.com/content/tncms/assets/v3/editorial/3/79/37941e2b-cff6-58bc-abc0-c1ff624b2eff/6b31c0658b5c7.image.jpg?crop=1681%2C883%2C0%2C175&resize=1200%2C630&order=crop%2Cresize",
+   "title": "Palestinians doubt shift",
+   "note": "Presidency says settlement expansion continues under Eisenkot.",
+   "details": "The Palestinian Presidency questioned on Monday whether Israeli policy has truly changed under Prime Minister Gadi Eisenkot, saying his government continues the settlement expansion and escalatory practices of its far-right predecessor. It warned such policies bring neither side security and undermine regional and international peace efforts.\n\nThe statement cited a Gaza death toll of 74,999 since October 2023. It suggests Ramallah sees little difference on the ground despite the new government's declarations to the world, complicating any renewed diplomacy.",
+   "url": "https://www.arabnews.com/middle-east/palestinian-presidency-doubts-israeli-policy-shift-under-new-pm-3018091",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798486531262-8a7ec22f31b1cc47.jpg",
    "video_url": ""
   },
   {
@@ -342,6 +500,16 @@
    "note": "Satilla River passes 1948 mark; hundreds rescued.",
    "details": "Floodwater in southern Georgia pushed the Satilla River near Waycross past its 1948 record on Sunday, after up to a foot of Christmas rain flooded homes and washed out roads. About 250 rescues were carried out in Cook County alone, and at least one person died in Coffee County.\n\nGovernor Brian Kemp's state of emergency runs until 31 December, with seven bridges and eight state highways closed. Officials warn rivers will keep rising into the week, so the danger is not over even though the rain has stopped.",
    "url": "https://barlekhatoday.com/en/news/bn-20261228-27666",
+   "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-28",
+   "title": "Guterres warns Sudan border",
+   "note": "UN chief demands end to cross-border attacks from Ethiopia side.",
+   "details": "UN Secretary-General Antonio Guterres urged on Monday an immediate cessation of cross-border attacks in Sudan, expressing grave concern over Rapid Support Forces ground offensives and drone strikes in Gedaref State. Sudan has accused Ethiopia of allowing paramilitaries to launch attacks from its territory.\n\nGuterres warned that further regionalisation of the war would devastate civilians and threaten peace across the Horn of Africa. A Sudan-Ethiopia confrontation would widen a conflict that has already displaced millions and strained every neighbour.",
+   "url": "https://www.arabnews.com/middle-east/uns-guterres-says-cross-border-attacks-in-sudan-must-stop-3018073",
    "image_url": "",
    "video_url": ""
   },
@@ -366,6 +534,16 @@
    "video_url": ""
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-28",
+   "title": "Netanyahu urges more protests",
+   "note": "Ex-PM tells supporters to keep demonstrating against Eisenkot.",
+   "details": "Former Israeli prime minister Benjamin Netanyahu on Monday urged supporters to continue protesting against successor Gadi Eisenkot's government, despite violence at recent demonstrations. Speaking to Likud lawmakers, he called for a just struggle for democracy without violence, blaming clashes on a small handful of opportunists.\n\nThousands protested in Tel Aviv for a third straight week, with some chanting racist slogans, amid attacks on Arab Israelis. The new government accuses Netanyahu of incitement, which he denies, deepening Israel's internal crisis.",
+   "url": "https://www.annahar.com/international/israeli-issues/379113/رغم-أعمال-العنف-نتنياهو-يدعو-لمواصلة-التظاهرات-ضد-حكومة-يزنكوت",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/11234556678_204503.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
    "kind": "World",
    "day": "2026-12-28",
    "title": "Cold snap, snow for Lebanon",
@@ -383,6 +561,16 @@
    "details": "Artillery shelling targeted the Marjayoun plain in southern Lebanon on Sunday night, LBCI reported. No casualty figures were given in the brief report, and it was not immediately clear who fired or what was hit.\n\nThe shelling came hours after Israel killed Hezbollah's military chief near Beirut and struck eastern Lebanon, while supporters blocked roads in the capital. Southern villages near the border remain exposed whenever the confrontation between Israel and Hezbollah escalates.",
    "url": "https://x.com/LBCI_NEWS/status/2137277831680000378",
    "image_url": "https://cdn4.telesco.pe/file/JesGEjmgE1dCardzL_QTb8XCyefqrLEiDhzzfsMeBOxYJ6jopXaT-rdVxdPj2EZIq1ocQJhb33KCZ2DvLsbVO5BKFRZBdBnmbUxjOJ40_SoejE6lBwCgtjLVtudxI6_RV2SybyTIKRM2azq0MKDx4fxZPbgzGhkLyYidNuwTIggdkRHwiMc2XeaSubzN7g7DbANge4fD5u8rgDzSK5ihEHBaEndEVg_XiXN3OgpbnxYwEenTB8BjQWIUEiHeg9bHeHjeKQ9CYMPq23KXkET40GxxjzIebo3jnJKHS7lTWOstZ-xN6xZAsO-esYNgAFqgyYGD0_9QdcaXI7hwL-DBwg.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-28",
+   "title": "Expo 2030 awards $640m deals",
+   "note": "Riyadh contracts cover Saudi pavilion and The Icon tower.",
+   "details": "Expo 2030 Riyadh awarded construction contracts worth SR2.4 billion, about $640 million, for the Saudi Arabia Pavilion and The Icon, two landmarks of the six-million-square-metre site. A joint venture of Saudi contractor Albawani and Belgium-based Six Construct will deliver both projects.\n\nThe pavilion, drawing on Salmani architecture, is meant to remain after the six-month exhibition from October 2030 to March 2031, while The Icon will hold a vertical garden. The awards show building moving from plans to contracts.",
+   "url": "https://www.arabnews.com/saudi-arabia/expo-2030-riyadh-awards-sr24bn-construction-contracts-for-two-landmark-projects-3018085",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798481052677-74a72160ed481c84.jpeg",
    "video_url": ""
   },
   {
@@ -406,6 +594,26 @@
    "video_url": ""
   },
   {
+   "kind": "World",
+   "day": "2026-12-28",
+   "title": "Ukraine-Russia swap set Wed",
+   "note": "Next exchange to include 700 Ukrainian prisoners, Kyiv says.",
+   "details": "Ukraine's chief negotiator David Arakhamia said on Monday that the next prisoner exchange with Russia will take place on Wednesday and include 700 Ukrainian prisoners of war. Earlier this month, joint Emirati and American mediation produced an exchange of 500 prisoners from each side, 1,000 in total.\n\nThose mediations have now exchanged 9,537 prisoners between the two countries. Even amid missile warnings and a fragile holiday truce, the swaps remain one of the few working channels between Kyiv and Moscow, and bring hundreds of families news.",
+   "url": "https://www.annahar.com/international/europe/379102/عملية-تبادل-أسرى-جديدة-بين-أوكرانيا-وروسيا-كم-أسيرا-ستشمل-ومتى",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/AFP__20261216__E2QH3KD__v1__MidRes__BelarusUkraineRussiaConflictWar_132636_large_195546.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Death",
+   "day": "2026-12-28",
+   "title": "Sunderland legend Kerr dies",
+   "note": "FA Cup-winning captain Bobby Kerr was 79, club announces.",
+   "details": "Sunderland announced on Monday the death of former captain Bobby Kerr at 79, the Scot who led the then second-division side to a famous 1-0 win over Leeds United in the 1973 FA Cup final at Wembley. Kerr joined at 15 in 1963, played 433 matches and helped the club win promotion in 1976.\n\nChief executive Kyril Louis-Dreyfus said Kerr was part of a generation that gave supporters memories for a lifetime. For Sunderland fans, the Little General remains the face of their greatest modern triumph.",
+   "url": "https://www.annahar.com/sports/football/379100/وفاة-أسطورة-سندرلاند-بوبي-كير-بطل-كأس-إنكلترا-عن-79-عاما",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/HaogkC9W0AA93OB_195801.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
    "kind": "Trending",
    "day": "2026-12-28",
    "title": "Lebanese actress in Potter",
@@ -413,16 +621,6 @@
    "details": "Lebanese-Palestinian actress Serine Saba appears in the new television version of Harry Potter as Professor Pomona Sprout, An-Nahar reported. The HBO production brings together a leading cast to revive the magical world and characters audiences have known for years.\n\nFor Lebanese and Palestinian viewers, Saba's casting is a rare high-profile role in a global franchise. It also adds to a growing list of Arab actors breaking into major international productions, where visibility has long been limited.",
    "url": "https://www.annahar.com/annahar-pedia/378847/من-هي-اللبنانية-الفلسطينية-سيرين-صبا-التي-دخلت-عالم-هاري-بوتر",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/2f888c006b2145e1ab134708d9cbdb0c_093624.webp?width=1416&height=805&mode=crop&scale=both",
-   "video_url": ""
-  },
-  {
-   "kind": "Incident",
-   "day": "2026-12-27",
-   "title": "Tanker hit off Oman coast",
-   "note": "Unknown projectile strikes tanker near Khasab, crew safe.",
-   "details": "A tanker was hit by an unidentified projectile near Khasab in Oman, the United Kingdom Maritime Trade Operations centre said on Sunday. All crew members were reported safe, and no details were given about damage or who fired the projectile.\n\nKhasab sits near the Strait of Hormuz, the narrow waterway carrying much of the Gulf's oil exports. Any attack on shipping there raises fears of wider disruption to energy supplies and higher prices, especially amid current regional tensions.",
-   "url": "https://www.arabnews.com/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-3017985",
-   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261121/35f34e893d8b-Strait_of_Hormuz_Swimmer_3_274--6c5a0.jpg",
    "video_url": ""
   },
   {
@@ -446,6 +644,16 @@
    "video_url": ""
   },
   {
+   "kind": "Sport",
+   "day": "2026-12-28",
+   "title": "Ronaldo: stop the wars",
+   "note": "Globe Soccer award winner makes peace plea in Dubai.",
+   "details": "Cristiano Ronaldo used the Globe Soccer awards in Dubai on Monday to call on world leaders to stop wars and make peace as 2027 approaches. Accepting a greatest-of-all-time award, he said people need peace and to enjoy life, especially the young, without more anxiety.\n\nRonaldo said everywhere he goes he sees people living in worry because of war, and hoped leaders would decide on peace in the coming year. The plea, from football's most followed player, quickly became the ceremony's most shared moment.",
+   "url": "https://www.annahar.com/sports/379110/رونالدو-يتصدر-مشهد-غلوب-سوكر-2026-برسالة-إنسانية-إلى-قادة-العالم",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/123_201852.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
    "kind": "World",
    "day": "2026-12-28",
    "title": "East Sudan battles widen risk",
@@ -466,6 +674,16 @@
    "video_url": ""
   },
   {
+   "kind": "Economy",
+   "day": "2026-12-28",
+   "title": "Syria visitors top 6.2m",
+   "note": "Tourism up 118 percent in nine months, official figures show.",
+   "details": "More than 6.2 million Syrian, Arab and foreign visitors came to Syria in the first nine months of 2026, up 118 percent from 2.85 million a year earlier, official figures reported on Monday show. Foreign visitors grew 415 percent and Arab visitors 106 percent, with third-quarter arrivals up 129 percent.\n\nArab and foreign guests together exceeded 2.5 million, about 41 percent of arrivals, and Damascus was chosen Arab summer capital for 2028. The surge is a rare economic bright spot, though from a very low base.",
+   "url": "https://www.annahar.com/syria-news/379025/حركة-القدوم-السياحي-إلى-سوريا-تواصل-زخمها-62-مليون-زائر-خلال-تسعة-أشهر-ونمو-يتسارع-إلى-129-في-الربع-الثالث",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/WhatsAppImage20261228at4.57.03PM_160037.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
    "kind": "Politics",
    "day": "2026-12-28",
    "title": "Taiwan rejects Trump remarks",
@@ -483,6 +701,16 @@
    "details": "Japan's education minister Yoshihiro Seki resigned on Monday after months of criticism over his political fundraising activities, An-Nahar reported. He had admitted inviting government officials in connection with donation events, becoming the second minister to leave Prime Minister Sanae Takaichi's cabinet.\n\nThe donations scandal keeps dogging the government and distracts from its agenda. Each departure raises questions about vetting and ethics rules for ministers, and opposition parties are likely to press Takaichi on who knew what.",
    "url": "https://www.annahar.com/international/asia/378812/فضيحة-التبرعات-تتواصل-في-اليابان-وزير-التعليم-يستقيل",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/WhatsAppImage20261228at6.47.24AM_064753.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-28",
+   "title": "Khalde truck held furniture",
+   "note": "Choueifat municipality calms rumours after army inspection.",
+   "details": "Choueifat municipality said on Monday evening that a closed truck stopped in Khalde during a routine municipal police patrol contained only household furniture, after inspection with Lebanese army intelligence. Nothing suspicious was found, and the municipality urged people not to spread rumours or inaccurate information.\n\nIn a tense week of blasts, protests and roadblocks, even an ordinary truck drew alarm. The statement, praising coordination with army intelligence, was meant to stop speculation before it could spark panic or confrontation in the area south of Beirut.",
+   "url": "https://www.annahar.com/lebanon/politics/379082/شاحنة-تثير-البلبلة-في-خلدة-وبيان-لبلدية-الشويفات-يحسم-الجدل-بشأنها",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/WhatsAppImage20261228at6.39.01PM_184542.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
   },
   {
