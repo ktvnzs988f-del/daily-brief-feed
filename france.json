@@ -1,1 +1,29 @@
-{"at":"2026-12-27T05:58:51Z","dark_history":{"image_url":"https://upload.wikimedia.org/wikipedia/commons/4/44/Codex_Manesse_Heinrich_VI._%28HRR%29.jpg","source_url":"https://en.wikipedia.org/wiki/Erfurt_latrine_disaster","text":"On 26 July 1184, nobles gathered in the German city of Erfurt for a Hoftag, an assembly held by King Henry VI. Their combined weight caused the floor of the building to collapse through the ground floor into the latrine cesspit below. Around sixty of the attendees died in the fall and its aftermath. The disaster is remembered as one of the strangest accidents of the medieval period.","title":"The Erfurt latrine disaster of 1184"},"fun_fact":{"image_url":"https://upload.wikimedia.org/wikipedia/en/thumb/4/46/KingCake.jpg/330px-KingCake.jpg","source_url":"https://en.wikipedia.org/wiki/King_cake","text":"In France, the galette des rois is eaten around Epiphany, the celebration of the Twelfth Night after Christmas. A small charm called a fève is hidden inside the cake before it is cut. Whoever finds the fève in their slice wins a prize.","title":"A hidden charm in the galette des rois"},"hidden_gem":{"country":"Italy","image_url":"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Civita_%28Bagnoregio%29_-_Panorama.jpg/330px-Civita_%28Bagnoregio%29_-_Panorama.jpg","name":"Civita di Bagnoregio","place":"Near Bagnoregio, Lazio","text":"This small village in central Italy is counted among the country's most beautiful villages, yet its eroding foundations have earned it the nickname \"the city that dies\". It lies about 120 kilometres north of Rome. The only way in is on foot, across a footbridge from the nearby town of Bagnoregio.","url":"https://en.wikipedia.org/wiki/Civita_di_Bagnoregio"},"unsolved_mystery":{"image_url":"https://upload.wikimedia.org/wikipedia/en/4/4f/Stephen_Missal-Isdal_woman.jpg","source_url":"https://en.wikipedia.org/wiki/Isdal_Woman","text":"On 29 November 1970, an unidentified woman was found dead in Isdalen, a valley near Bergen in Norway. Police at the time ruled that she had most likely taken her own life, but the circumstances of the case kept speculation and investigation going for years. More than half a century later, it remains one of Norway's most profound cold cases. Who she was, and why she was in Isdalen, is still unknown.","title":"The Isdal Woman"}}
+{
+  "at": "2026-12-28T05:59:05Z",
+  "fun_fact": {
+    "title": "Marianne, symbol of the Republic",
+    "text": "Marianne has been the national personification of the French Republic since the French Revolution. She is an emblem of liberty, equality, fraternity and reason, and also a portrayal of the Goddess of Liberty.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/MariannedeTheodoreDoriot.JPG",
+    "source_url": "https://en.wikipedia.org/wiki/Marianne"
+  },
+  "hidden_gem": {
+    "name": "Giethoorn",
+    "place": "Overijssel",
+    "country": "Netherlands",
+    "text": "This small village southwest of Steenwijk is often called the Dutch Venice for its canals. It is a popular destination within the Netherlands and abroad, and is at its calmest outside the summer peak, reached via Steenwijk.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Giethoorn_Netherlands_flckr05.jpg",
+    "url": "https://en.wikipedia.org/wiki/Giethoorn"
+  },
+  "unsolved_mystery": {
+    "title": "The Phaistos Disc",
+    "text": "This disc of fired clay from Crete, possibly from the middle or late Minoan Bronze Age, bears a text in an unknown script and language. Its purpose and its original place of manufacture remain disputed. It is now on display at the archaeological museum of Heraklion, still undeciphered.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Phaistos_Disc_%E2%80%94_Side_A.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+  },
+  "dark_history": {
+    "title": "The Cadaver Synod of 897",
+    "text": "In January 897 in Rome, Pope Stephen VI put his predecessor Formosus on trial, although Formosus had been dead for about nine months. Formosus was accused of perjury, of having acceded to the papacy illegally, and of presiding over more than one diocese at the same time. He was pronounced guilty, and his papacy was retroactively declared null.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Cadaver_Synod"
+  }
+}
