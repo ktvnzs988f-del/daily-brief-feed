@@ -4,9 +4,7 @@ Written by `check.py` after each push. What to do with it is in `RULES.md`.
 
 ## news.json
 
-**Check**
-
-- Syria renews troop offer: the url is an X search. Use the exact post, or an article
+No problems.
 
 ## ai.json
 
