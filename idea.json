@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-27T05:59:13Z",
-  "date": "2026-12-27",
+  "at": "2026-12-28T05:59:04Z",
+  "date": "2026-12-28",
   "idea": {
-    "author": "Dostoevsky",
-    "work": "Notes from Underground",
-    "title": "Spite as a defense of freedom",
+    "author": "Nietzsche",
+    "work": "Thus Spoke Zarathustra",
+    "title": "Become who you are",
     "quote": "",
-    "paragraph": "Dostoevsky's Underground Man would rather act against his own interest than feel completely explained by reason, habit, or other people's expectations. His spite is ugly, but it points to something recognisable: the wish to remain a person, not a predictable mechanism. We may reject good advice, delay what we want, or pick a pointless argument simply to prove we are free. Dostoevsky does not celebrate that impulse; he shows its cost in isolation and self-contempt. The useful question is quieter: where is resistance protecting real freedom, and where is it only defending pride?",
-    "try_today": "Notice one small act of resistance today and ask what freedom it is trying to protect."
+    "paragraph": "Nietzsche urged us to become who we are, not by discovering a fixed true self waiting inside, but by actively shaping one. Much of what we call our values, tastes and limits was inherited from family, school, culture or old wounds, often without our choosing it. Self-overcoming means questioning those borrowed rules, letting go of what keeps us small, and creating values we can stand behind. It is uncomfortable, because growth asks more of us than comfort does. Yet each honest choice, repeated over time, turns a life that merely happened to us into one we are deliberately making our own.",
+    "try_today": "Notice one inherited rule today, and ask whether you would choose it yourself."
   },
   "book": {
-    "title": "A Confession",
-    "author": "Leo Tolstoy",
-    "about": "Tolstoy's short, searching memoir of a crisis of meaning, written after fame and success failed to answer why he should live. It follows his turn toward faith and simple moral practice. For readers wrestling with purpose, emptiness, or belief, it is brief, direct, and unsettling.",
-    "rating": null,
-    "rating_source": "",
-    "url": "https://openlibrary.org/works/OL10413757W"
+    "title": "Existentialism Is a Humanism",
+    "author": "Jean-Paul Sartre",
+    "about": "Sartre's short, clear defence of existentialism, arguing that we are condemned to be free and become what we make of ourselves through our choices. A good first Sartre for readers curious about freedom, responsibility and living without ready-made excuses.",
+    "rating": 3.4,
+    "rating_source": "Open Library",
+    "url": "https://openlibrary.org/works/OL1161181W"
   }
 }
