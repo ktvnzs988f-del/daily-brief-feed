@@ -1,25 +1,4 @@
 {
-  "at": "2026-12-27T20:02:10Z",
-  "posts": [
-    {
-      "day": "2026-12-27",
-      "who": "Google DeepMind",
-      "title": "Gemini crypto safeguards",
-      "note": "New guardrails block using Gemini to break widely used cryptography.",
-      "details": "Google DeepMind says it is rolling out dedicated safeguards on its latest Gemini models to prevent them being used to break widely used cryptographic schemes, weaken the hardness assumptions behind cryptography, or narrow complexity gaps in ways that affect it. Its prohibited-use policy will also state this ban more explicitly, following a December advisory urging faster migration to post-quantum encryption.\n\nDefensive work should still be allowed: porting code to post-quantum cryptography, using cryptographic libraries, security reviews, textbook study and mathematical proofs. DeepMind expects only a limited number of specific requests to be affected, while acknowledging occasional unnecessary refusals.",
-      "simple": "Gemini is getting extra guardrails so people cannot use it to crack the encryption that protects private messages and payments. For engineers, normal defensive security work should still work, but borderline cryptography requests may be refused.",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "image_url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw"
-    },
-    {
-      "day": "2026-12-27",
-      "who": "Muse",
-      "title": "Muse does circling back",
-      "note": "A short post suggests letting Muse handle follow-up messages.",
-      "details": "Muse posted a short message saying to let your Muse do the circling back, alongside a picture. The post gives no further explanation, example prompt, feature name, availability date or rollout details, so it is not clear whether it announces anything new or simply promotes an existing ability to help with follow-ups.\n\nRead plainly, it is a reminder-style suggestion: instead of personally chasing replies and reopening stalled threads, ask the agent to handle that follow-up work. Anything beyond that reading is unconfirmed from this post alone.",
-      "simple": "Muse posted a short reminder suggesting you let it chase follow-ups instead of doing that yourself. Nothing to act on for engineering work, since the post announces no new feature or date.",
-      "url": "https://x.com/Muse/status/2137194288631161306",
-      "image_url": "https://ton-0.twimg.com/media/HaQCLw_W0AAHAqZ.jpg"
-    }
-  ]
+  "at": "2026-12-28T06:42:50Z",
+  "posts": []
 }
