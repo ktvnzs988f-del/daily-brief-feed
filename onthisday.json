@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-27T05:56:30Z",
-  "date": "12-27",
+  "at": "2026-12-28T05:56:28Z",
+  "date": "12-28",
   "items": [
     {
-      "year": 1831,
-      "title": "Darwin sails aboard HMS Beagle",
-      "category": "Science",
-      "details": "HMS Beagle sailed from Plymouth with young naturalist Charles Darwin aboard for a survey voyage around South America and beyond. His observations of species, fossils and geology during the nearly five-year journey later underpinned his theory of evolution by natural selection, transforming biology and humanity's understanding of its place in nature.",
-      "url": "https://en.wikipedia.org/wiki/HMS_Beagle"
-    },
-    {
-      "year": 1945,
-      "title": "International Monetary Fund is created",
-      "category": "World",
-      "details": "The International Monetary Fund came into existence after 29 nations signed the Bretton Woods agreement, creating a lender and referee for the postwar monetary system. It still shapes how countries handle currency crises, debt and economic reforms, with 191 member countries relying on its loans, surveillance and policy advice.",
-      "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund"
-    },
-    {
-      "year": 537,
-      "title": "Hagia Sophia is inaugurated",
-      "category": "Culture",
-      "details": "The rebuilt Hagia Sophia was inaugurated in Constantinople under Emperor Justinian, its vast pendentive dome making it the world's largest interior space. A cathedral for nearly a millennium, then a mosque and later a museum before becoming a mosque again, it remains an icon of Byzantine architecture in Istanbul.",
-      "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
-    },
-    {
-      "year": 1822,
-      "title": "Louis Pasteur is born in Dole",
+      "year": 1895,
+      "title": "Lumière brothers hold first paid film screening",
       "category": "France",
-      "details": "Louis Pasteur was born in Dole, in eastern France. He would pioneer germ theory, pasteurization and vaccines against rabies and anthrax, laying foundations for hygiene, public health and modern medicine. His work is credited with saving millions of lives, and the institute bearing his name still leads research in Paris.",
-      "url": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+      "details": "In Paris, Auguste and Louis Lumière showed ten short films to a paying audience at the Grand Café on the Boulevard des Capucines, using their Cinématographe projector. The evening is widely treated as the birth of commercial cinema, turning moving pictures from a laboratory novelty into a public art and industry that reshaped storytelling worldwide.",
+      "url": "https://en.wikipedia.org/wiki/Lumi%C3%A8re_brothers"
     },
     {
-      "year": 1979,
-      "title": "Soviet forces storm Kabul palace",
+      "year": 1895,
+      "title": "Röntgen publishes discovery of X-rays",
+      "category": "Science",
+      "details": "German physicist Wilhelm Röntgen published his paper on a new kind of radiation he had detected weeks earlier, later called X-rays. The rays could pass through flesh and reveal bones, transforming medical diagnosis within months and opening fields from crystallography to airport security. Röntgen received the first Nobel Prize in Physics in 1901 for the discovery.",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+    },
+    {
+      "year": 1908,
+      "title": "Messina earthquake devastates southern Italy",
       "category": "World",
-      "details": "Soviet special forces stormed the Tajbeg Palace outside Kabul, killing Afghan president Hafizullah Amin and installing Babrak Karmal. The assault opened a decade-long Soviet war in Afghanistan against mujahideen fighters backed by the United States and others, a conflict whose consequences still shape Afghanistan and the region today.",
-      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+      "details": "A magnitude 7.1 earthquake struck near Messina in Sicily before dawn, followed by a tsunami that battered both sides of the strait. At least 75,000 people died, making it one of Europe's deadliest earthquakes, and Messina and Reggio Calabria were largely destroyed. The disaster drove stricter building rules and a major international relief effort.",
+      "url": "https://en.wikipedia.org/wiki/1908_Messina_earthquake"
+    },
+    {
+      "year": 1885,
+      "title": "Indian National Congress is founded",
+      "category": "World",
+      "details": "The Indian National Congress held its first session in Bombay, bringing together delegates from across British India to seek a greater voice in government. Over the following decades it became the central movement for Indian independence, led in later years by figures such as Gandhi and Nehru, and after 1947 formed India's first government.",
+      "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+    },
+    {
+      "year": 1065,
+      "title": "Westminster Abbey is consecrated",
+      "category": "Culture",
+      "details": "Edward the Confessor's new Romanesque church at Westminster Abbey in London was consecrated, days before the king's death. Rebuilt over later centuries, the abbey became the coronation church of English and British monarchs and the burial place of kings, poets and scientists, remaining one of Britain's most recognisable landmarks and a working church today.",
+      "url": "https://en.wikipedia.org/wiki/Westminster_Abbey"
     }
   ]
 }
