@@ -1,27 +1,82 @@
 {
-  "at": "2026-12-27T19:56:38Z",
+  "at": "2026-12-28T19:57:29Z",
   "posts": [
     {
-      "day": "2026-12-27",
-      "title": "SK Hynix starts HBM4E output early",
-      "note": "Eight-layer AI memory enters production ahead of Samsung.",
-      "details": "SK Hynix has started mass production of its next-generation HBM4E high-bandwidth memory ahead of schedule, beginning with an eight-layer 32GB version for AI accelerators. The company says the chips run at over 16 gigabits per second per pin and are more than 20% more power-efficient than HBM4, figures it has not yet had independently verified. Starting early lets it supply production-grade units to global customers for qualification. The move defends its lead against Samsung, which plans its own HBM4E production in 2027; customer names, volumes and shipment dates remain undisclosed.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
-      "image_url": "",
-      "source": "Bloomberg Technology",
-      "kind": "launch",
-      "simple": "SK Hynix has started making its next generation of memory chips for AI computers earlier than planned. That could help AI systems run faster, but there is nothing for phone or computer buyers to act on."
+      "day": "2026-12-28",
+      "title": "WhatsApp adds post-quantum encryption",
+      "note": "Stronger encryption is rolling out to individual and some group chats.",
+      "details": "WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade, according to WABetaInfo via 9to5Mac. The change is meant to keep messages unreadable even if future quantum computers become powerful enough to break today's encryption methods. Apple added similar protection to iMessage nearly three years ago. The topic has returned to attention after researchers identified weaknesses in some existing cryptography and the US government pushed for faster adoption. It is not yet clear how quickly the upgrade will reach every user.",
+      "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-06.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5Mac",
+      "kind": "platform",
+      "simple": "WhatsApp is adding stronger encryption that should resist future quantum computers, starting with individual chats and some groups. There is nothing to switch on yourself; the protection arrives with the app's rollout."
+    },
+    {
+      "day": "2026-12-28",
+      "title": "Apple wins OpenAI document order",
+      "note": "Judge partly grants Apple's request in its trade-secret lawsuit.",
+      "details": "A US judge has partly granted Apple's request to make OpenAI and former Apple executive Tang Tan hand over documents in Apple's trade-secret lawsuit, while also ordering Apple to narrow its search terms. Apple sued OpenAI, two former employees and Jony Ive's io Products in July, alleging confidential information was shared during recruitment. Apple claims Tan, who once oversaw iPhone and Apple Watch design and now leads OpenAI's hardware work, copied his work Mac before leaving and kept accessing confidential files. The allegations remain unproven, and the case continues.",
+      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5Mac",
+      "kind": "company",
+      "simple": "A judge told OpenAI to hand over some documents in Apple's trade-secret lawsuit, but Apple must narrow what it asks for. This is a court fight between companies, so there is nothing for users to do."
+    },
+    {
+      "day": "2026-12-28",
+      "title": "Springer Nature sites down after attack",
+      "note": "Nature publisher investigates attack detected on 24 December.",
+      "details": "Springer Nature, the publisher behind Nature and BioMed Central, has kept its websites offline for three days after detecting a cyberattack on 24 December. The company said it proactively suspended some systems while investigating and that there is currently no evidence customer data was impacted. The outage has cut researchers off from thousands of widely cited peer-reviewed articles. Springer Nature plans to bring its platforms back online in phases, but it has not said when full access will return or who was behind the attack.",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
+      "kind": "company",
+      "simple": "Springer Nature took its journal websites offline after a cyberattack, cutting researchers off from Nature and other publications for days. The publisher says there is no evidence customer data was affected so far."
     },
     {
       "day": "2026-12-27",
-      "title": "Vodafone cyberattack hits customers",
-      "note": "Fewer than 25,000 UK customers had limited data accessed.",
-      "details": "Vodafone says an unauthorised third party accessed limited information about some customers in a cyberattack on 22 December. Fewer than 25,000 customers were affected, according to the company, which runs the United Kingdom's largest mobile phone network. Vodafone said it notified affected customers directly, explaining what may have been accessed and steps they can take, and also informed law enforcement and regulators. It said it has detected no further suspicious activity since the incident. Exactly what information was accessed for each customer has not been made public in the report.",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
-      "source": "TechCrunch",
-      "kind": "company",
-      "simple": "Hackers accessed limited information about fewer than 25,000 Vodafone customers in the UK on 22 December. Vodafone says it told affected customers directly, so anyone not contacted likely needs to do nothing new."
+      "title": "Gmail to drop two import features",
+      "note": "Importing mail from other accounts ends in January 2027.",
+      "details": "In January 2027, Google will end two Gmail features for mail from other providers. 'Check mail from other accounts' will stop importing messages into Gmail on the web, though previously imported mail stays and new mail still arrives in the original inbox. Gmailify, which applies Gmail's spam filters and categories to linked Yahoo or Outlook accounts, is also ending. Google has not given exact dates. Access through Apple Mail and third-party accounts in the Gmail app are unaffected, and Google reversed an earlier plan to remove 'Send mail as' after feedback.",
+      "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
+      "image_url": "https://images.macrumors.com/t/1KYHoSL0Zrr97mP8pkwouUTC7og=/2240x/article-new/2026/12/gmail.png",
+      "source": "MacRumors",
+      "kind": "platform",
+      "simple": "In January, Gmail on the web will stop pulling in mail from other accounts and lose its Gmailify filters for linked inboxes. If you rely on that, set up forwarding in the other account before then."
+    },
+    {
+      "day": "2026-12-27",
+      "title": "Rumored: iPhone 20 Pro wider, bigger battery",
+      "note": "Leaker claims larger batteries for the September 2027 models.",
+      "details": "Apple's iPhone 20 Pro and Pro Max will be slightly wider than their predecessors and carry larger batteries, per leaker Fixed Focus Digital via MacRumors. The current iPhone 18 Pro is 71.9mm wide with a 4,288mAh battery; the Pro Max is 78mm with 5,567mAh. Extra width could make room for larger displays, and another leaker has claimed Apple is testing 6.4-inch and 7-inch screens. The models, reportedly codenamed V73 and V74, are expected in September 2027. None of this is confirmed by Apple.",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
+      "image_url": "https://images.macrumors.com/t/tmrvvR28gvbRXum6SxmipMJWjrw=/2500x/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
+      "source": "MacRumors",
+      "kind": "rumor",
+      "simple": "Unconfirmed: a leaker says the iPhone 20 Pro models will be slightly wider with bigger batteries, possibly making room for larger screens. Apple has announced nothing, so treat this as early speculation only."
+    },
+    {
+      "day": "2026-12-27",
+      "title": "Rumored: iPhone Duo 2 gets Pro camera",
+      "note": "Leaker says the next Duo borrows the 18 Pro camera module.",
+      "details": "The second-generation iPhone Duo will feature a rear camera module similar to the iPhone 18 Pro's, per leaker Fixed Focus Digital via MacRumors, who says confidence in the claim has increased. The current Duo has 48-megapixel Main and Ultra Wide cameras side by side, while the 18 Pro adds a dedicated Telephoto camera and LiDAR Scanner on a camera plateau. Whether the Duo 2 gains those extra sensors is unknown, and the leaker cautioned the device was still at an early prototype stage, so the design could change.",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
+      "image_url": "https://images.macrumors.com/t/0_CgLTWF_ue0AWkKHMW4oNWRpas=/2500x/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
+      "source": "MacRumors",
+      "kind": "rumor",
+      "simple": "Unconfirmed: a leaker is increasingly confident the next iPhone Duo will borrow the iPhone 18 Pro's rear camera design. Whether it also gains a telephoto camera is unknown, and the design could still change."
+    },
+    {
+      "day": "2026-12-28",
+      "title": "Rumored: iOS 27 Home Screen upgrades",
+      "note": "Tested editing tools were found hidden in iOS 27 code.",
+      "details": "Apple tested several Home Screen changes before launching iOS 27 but never released them, per leaker pdfu via MacRumors. Signs of the features sit in iOS 27 code added in the first beta. Tested ideas included a floating toolbar when rearranging the Home Screen, an undo option, and a Reflow toggle that stops icons moving to fill gaps when an app is dragged away. Other tests covered selecting multiple apps and previewing where icons would land. Whether any of this ships in a later update is unknown.",
+      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/",
+      "image_url": "https://images.macrumors.com/t/CtgEIC_yCnqJ5m3Gz8TNgtCd4R8=/1600x/article-new/2026/12/ios-27-home-screen-unreleased.jpg",
+      "source": "MacRumors",
+      "kind": "rumor",
+      "simple": "Unconfirmed: a leaker found Home Screen editing features Apple tested for iOS 27 but never released, including an undo button and a floating toolbar. They may never ship, so there is nothing to try yet."
     }
   ]
 }
