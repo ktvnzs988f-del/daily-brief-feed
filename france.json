@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-28T05:59:05Z",
+  "at": "2026-12-29T05:58:53Z",
   "fun_fact": {
-    "title": "Marianne, symbol of the Republic",
-    "text": "Marianne has been the national personification of the French Republic since the French Revolution. She is an emblem of liberty, equality, fraternity and reason, and also a portrayal of the Goddess of Liberty.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/MariannedeTheodoreDoriot.JPG",
-    "source_url": "https://en.wikipedia.org/wiki/Marianne"
+    "title": "France spans twelve time zones",
+    "text": "Metropolitan France keeps Central European Time, but its overseas territories stretch the country across 12 different time zones. That is more than any other country in the world, a quiet reminder of how far French territory reaches beyond Europe.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/France-Constituent-Lands.png",
+    "source_url": "https://en.wikipedia.org/wiki/Time_in_France"
   },
   "hidden_gem": {
-    "name": "Giethoorn",
-    "place": "Overijssel",
-    "country": "Netherlands",
-    "text": "This small village southwest of Steenwijk is often called the Dutch Venice for its canals. It is a popular destination within the Netherlands and abroad, and is at its calmest outside the summer peak, reached via Steenwijk.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Giethoorn_Netherlands_flckr05.jpg",
-    "url": "https://en.wikipedia.org/wiki/Giethoorn"
+    "name": "Pérouges",
+    "place": "Pérouges, Ain",
+    "country": "France",
+    "text": "A medieval walled town on a small hill above the Ain plain, Pérouges keeps its cobbled lanes and stone houses in a compact, walkable centre. It sits about 30 km northeast of Lyon, making it an easy day trip by car or regional train plus a short walk.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Cit%C3%A9_m%C3%A9di%C3%A9vale_de_P%C3%A9rouges_-_Marilou_Perino.jpg",
+    "url": "https://en.wikipedia.org/wiki/P%C3%A9rouges"
   },
   "unsolved_mystery": {
-    "title": "The Phaistos Disc",
-    "text": "This disc of fired clay from Crete, possibly from the middle or late Minoan Bronze Age, bears a text in an unknown script and language. Its purpose and its original place of manufacture remain disputed. It is now on display at the archaeological museum of Heraklion, still undeciphered.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Phaistos_Disc_%E2%80%94_Side_A.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+    "title": "The Somerton Man",
+    "text": "On 1 December 1948, an unidentified man was found dead on the beach at Somerton Park, near Adelaide in South Australia. A scrap of paper in his pocket read tamám shud, meaning 'It is over', torn from a copy of the Rubáiyát of Omar Khayyám that later revealed indentations resembling a coded message. Researchers in 2022 proposed an identity for him, but authorities have not settled the case. His identity, cause of death, and the meaning of the apparent code remain unresolved.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/SomertonMan2.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Somerton_Man"
   },
   "dark_history": {
-    "title": "The Cadaver Synod of 897",
-    "text": "In January 897 in Rome, Pope Stephen VI put his predecessor Formosus on trial, although Formosus had been dead for about nine months. Formosus was accused of perjury, of having acceded to the papacy illegally, and of presiding over more than one diocese at the same time. He was pronounced guilty, and his papacy was retroactively declared null.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Cadaver_Synod"
+    "title": "The Great Molasses Flood of 1919",
+    "text": "On 15 January 1919, a large storage tank in Boston's North End burst, releasing 2.3 million U.S. gallons of molasses. The wave rushed through the streets at an estimated 35 miles per hour, killing 21 people and injuring 150. Cleanup took about two weeks. For decades afterwards, residents said the area still smelled of molasses on hot summer days.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/BostonMolassesDisaster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
   }
 }
