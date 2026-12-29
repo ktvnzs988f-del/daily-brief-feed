@@ -77,7 +77,7 @@ Rumors are titled "Rumored: …" with the source named in `details` ("per leaker
 `charts`: each has `category`, `source` and `songs`. Each song has `rank`, `title`, `artist`, `image`, `artist_image`. Ranks go 1, 2, 3… without a gap.
 
 - `image` is the song cover art link and `artist_image` is the artist picture link. Both are links only, never image files in this repo. Carry the previous links over for songs and artists already known; never overwrite a known link with "".
-- `figure_url` (optional, only on songs whose artist has a figure): link to that artist's 3D-look figure WebP in `figures/`. `figures/index.json` maps each exact artist string to its figure filename; an artist in the index keeps the same figure on every run — never regenerate or rename it. Songs whose artist has no figure simply have no `figure_url` field; do not add it empty.
+- `figure_url` (optional, only on songs whose artist has a figure): link to that artist's 3D-look figure WebP in `figures/`. `figures/index.json` maps each exact artist string to its figure filename; an artist in the index keeps the same figure on every run — never regenerate or rename it, except when the user explicitly orders a regeneration; then the new figure gets a new `-v2` filename (never overwrite the old file) and `figures/index.json` plus `figure_url` are updated to it. Songs whose artist has no figure simply have no `figure_url` field; do not add it empty.
 
 ## paris.json
 
