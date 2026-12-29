@@ -145,3 +145,7 @@ New file podcasts.json with the latest episode of each of eight podcast shows (M
 ## Entry 27 — Podcasts tab in Play, latest episode replaces previous (27 Dec 2026)
 
 Building on entry 26: add a new tab in the Play section called "Podcasts", where the podcast episodes from podcasts.json live and play (artwork, show name, episode title, date, duration, description, in-app audio playback as in entry 26). For each show, show only its latest episode: when podcasts.json publishes a newer episode for a show, override/replace the episode shown for that show with the new one — do not stack or keep a list of older episodes per show.
+
+## Entry 28 — music.json: singer figures from figure_url (29 Dec 2026)
+
+Chart songs whose artist has a 3D-look singer figure now carry "figure_url": a link to a 1024x1536 WebP figure of that artist (whole body, holding a microphone, plain grey background) in the figures/ folder of this repo. In the app: show the figure from "figure_url" for a song when the field is present; when it is missing or empty, fall back to "artist_image" exactly as today. The same artist always keeps the same figure_url across runs. This is a pilot: only some chart artists have figures so far, and more will be added over time — the app must handle both cases per song. No other music.json fields changed.
