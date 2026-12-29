@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-28T05:56:28Z",
-  "date": "12-28",
+  "at": "2026-12-29T05:56:25Z",
+  "date": "12-29",
   "items": [
     {
-      "year": 1895,
-      "title": "Lumière brothers hold first paid film screening",
-      "category": "France",
-      "details": "In Paris, Auguste and Louis Lumière showed ten short films to a paying audience at the Grand Café on the Boulevard des Capucines, using their Cinématographe projector. The evening is widely treated as the birth of commercial cinema, turning moving pictures from a laboratory novelty into a public art and industry that reshaped storytelling worldwide.",
-      "url": "https://en.wikipedia.org/wiki/Lumi%C3%A8re_brothers"
+      "year": 1170,
+      "title": "Thomas Becket murdered in Canterbury Cathedral",
+      "category": "World",
+      "details": "Four knights serving King Henry II murdered Thomas Becket, Archbishop of Canterbury, inside his cathedral after a long clash over the Church's rights against royal power. The killing shocked medieval Europe, made Becket a saint and martyr, forced Henry into public penance, and turned Canterbury into one of Christendom's great pilgrimage destinations.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Becket"
     },
     {
-      "year": 1895,
-      "title": "Röntgen publishes discovery of X-rays",
+      "year": 1890,
+      "title": "Wounded Knee massacre of Lakota people",
+      "category": "World",
+      "details": "United States cavalry killed between 250 and 300 Lakota men, women and children near Wounded Knee Creek in South Dakota during an attempt to disarm their camp. Long called a battle, it is now widely recognised as a massacre and stands as a defining symbol of the violent dispossession of Native Americans.",
+      "url": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
+    },
+    {
+      "year": 1940,
+      "title": "Second Great Fire of London in the Blitz",
+      "category": "World",
+      "details": "A major Luftwaffe night raid during the Blitz set fires across London over an area larger than the Great Fire of 1666, prompting the name Second Great Fire of London. Fire watches saved St Paul's Cathedral, whose dome became an enduring image of British endurance under German bombing in the Second World War.",
+      "url": "https://en.wikipedia.org/wiki/Second_Great_Fire_of_London"
+    },
+    {
+      "year": 1959,
+      "title": "Feynman foresees nanotechnology at Caltech",
       "category": "Science",
-      "details": "German physicist Wilhelm Röntgen published his paper on a new kind of radiation he had detected weeks earlier, later called X-rays. The rays could pass through flesh and reveal bones, transforming medical diagnosis within months and opening fields from crystallography to airport security. Röntgen received the first Nobel Prize in Physics in 1901 for the discovery.",
-      "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+      "details": "Physicist Richard Feynman gave his lecture There's Plenty of Room at the Bottom at Caltech, arguing that individual atoms could be manipulated directly to build new materials and machines. Largely unnoticed at first, the talk is now seen as a founding vision of nanotechnology, which underpins modern electronics, medicine and materials science.",
+      "url": "https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom"
     },
     {
-      "year": 1908,
-      "title": "Messina earthquake devastates southern Italy",
-      "category": "World",
-      "details": "A magnitude 7.1 earthquake struck near Messina in Sicily before dawn, followed by a tsunami that battered both sides of the strait. At least 75,000 people died, making it one of Europe's deadliest earthquakes, and Messina and Reggio Calabria were largely destroyed. The disaster drove stricter building rules and a major international relief effort.",
-      "url": "https://en.wikipedia.org/wiki/1908_Messina_earthquake"
-    },
-    {
-      "year": 1885,
-      "title": "Indian National Congress is founded",
-      "category": "World",
-      "details": "The Indian National Congress held its first session in Bombay, bringing together delegates from across British India to seek a greater voice in government. Over the following decades it became the central movement for Indian independence, led in later years by figures such as Gandhi and Nehru, and after 1947 formed India's first government.",
-      "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
-    },
-    {
-      "year": 1065,
-      "title": "Westminster Abbey is consecrated",
-      "category": "Culture",
-      "details": "Edward the Confessor's new Romanesque church at Westminster Abbey in London was consecrated, days before the king's death. Rebuilt over later centuries, the abbey became the coronation church of English and British monarchs and the burial place of kings, poets and scientists, remaining one of Britain's most recognisable landmarks and a working church today.",
-      "url": "https://en.wikipedia.org/wiki/Westminster_Abbey"
+      "year": 1920,
+      "title": "French Communists split at Tours Congress",
+      "category": "France",
+      "details": "At the Tours Congress, the majority of France's socialist SFIO voted to join the Communist International, splitting the French left and creating the movement that became the French Communist Party. The division shaped French politics for decades, through the Popular Front, the Resistance, the Cold War and the long rivalry between Communists and Socialists.",
+      "url": "https://en.wikipedia.org/wiki/Tours_Congress"
     }
   ]
 }
