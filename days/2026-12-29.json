@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T20:01:06Z",
+ "at": "2026-12-29T22:48:53Z",
  "day": "2026-12-29",
  "waiting": [],
  "news": [
@@ -967,6 +967,7 @@
      "artist": "الشامي",
      "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/al-shami-13ac2c.webp",
      "from": 10
     }
    ],
@@ -983,7 +984,8 @@
      "title": "ليلكم",
      "artist": "الشامي",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/e9/ab/29e9ab33-0956-10be-4adc-51b5d52dee12/665096831633_cover.jpg/600x600bb.jpg",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296"
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/al-shami-13ac2c.webp"
     }
    ],
    "moved": [
@@ -1001,6 +1003,7 @@
      "artist": "اليانا",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/99/14/dd9914d2-3b10-08d7-025b-a9f4e6ac948c/ticket.xqyogcig.jpg/600x600bb.jpg",
      "artist_image": "https://i.scdn.co/image/ab6772690000dd22e86d2ee4cd81fb9d591f8680",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/elyanna-131075.webp",
      "from": 6
     },
     {
@@ -1017,6 +1020,7 @@
      "artist": "الشامي",
      "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/al-shami-13ac2c.webp",
      "from": 10
     },
     {
@@ -1033,6 +1037,7 @@
      "artist": "الشامي",
      "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/al-shami-13ac2c.webp",
      "from": 11
     },
     {
@@ -1065,6 +1070,7 @@
      "artist": "الوليد الحلاني",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/f3/08/8af3085b-86e3-df26-57d8-d1a09c561685/cover.jpg/600x600bb.jpg",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=223628107&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/walid-al-hallani-fbd291.webp",
      "from": 13
     },
     {
@@ -1089,6 +1095,7 @@
      "artist": "الشامي",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/e9/ab/29e9ab33-0956-10be-4adc-51b5d52dee12/665096831633_cover.jpg/600x600bb.jpg",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/al-shami-13ac2c.webp",
      "from": 0
     }
    ]
