@@ -1,9 +1,7 @@
 {
- "at": "2026-12-29T20:00:11Z",
+ "at": "2026-12-29T20:01:06Z",
  "day": "2026-12-29",
- "waiting": [
-  "News"
- ],
+ "waiting": [],
  "news": [
   {
    "kind": "Breaking",
@@ -23,6 +21,16 @@
    "details": "The Houthi-run health ministry said on Tuesday that a strike in the port city of Mokha killed at least 28 people and injured others. Its spokesperson blamed Saudi Arabia for Monday evening's strike on a district about a kilometre from the general hospital, which he said was damaged.\n\nThe claims could not be independently verified and Saudi officials did not immediately respond. Mokha, seized by the Houthis in September, matters for control of Red Sea shipping.",
    "url": "https://www.naharnet.com/stories/en/324722-at-least-28-people-killed-by-strike-in-yemen",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-29",
+   "title": "Israel strikes south Lebanon",
+   "note": "Lebanese media report 11 strikes near Mays al-Jabal and Mhaibib.",
+   "details": "Israeli warplanes carried out a wave of strikes on Tuesday on the outskirts of Mays al-Jabal and Mhaibib in southern Lebanon, with Lebanese reports putting the total at 11 raids and saying two missiles failed to detonate. No casualty figures were reported in the accounts carried by Lebanese media. The strikes came amid continuing Israeli attacks in the south despite the ceasefire arrangements, keeping border villages under repeated fire and raising fears of a wider escalation.",
+   "url": "https://lbn-news.com/en/news/24483-urgent-ten-airstrikes-hit-the-outskirts-of-mays-al-jabal-and-mhaybib",
+   "image_url": "https://media.lbn-news.com/51438/wm_photo_2026-12-29_13-38-37.jpg",
    "video_url": ""
   },
   {
@@ -48,11 +56,41 @@
   {
    "kind": "Politics",
    "day": "2026-12-29",
+   "title": "Dahieh blasts: sabotage claim",
+   "note": "Hezbollah suspects Israeli sabotage; it says nobody was injured.",
+   "details": "A source familiar with Hezbollah's initial information told AFP on Tuesday evening that the group suspects Israeli sabotage behind the fire and explosions in Hay Madi, in Beirut's southern suburbs, in a building housing a drone factory. Hezbollah's media office separately denied accounts circulated on television channels and said there were no human casualties. Other reports have blamed a munitions malfunction or a shoe-factory fire, so the cause remains disputed and unconfirmed.",
+   "url": "https://www.annahar.com/lebanon/379392/انفجارات-الضاحية-الجنوبية-هل-يشتبه-حزب-الله-بتورط-عميل-للموساد",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/AFP__20261228__E3GN9K8__v2__MidRes__TopshotLebanonPolitics_082308_large_190745.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-29",
+   "title": "Beirut roads blocked again",
+   "note": "Hezbollah supporters cut the Ring road and other Beirut streets.",
+   "details": "Hezbollah supporters blocked the Ring Bridge road and other main streets in Beirut again on Tuesday evening, with reports of burning tyres and trees set ablaze on the Ring. The renewed closures followed a pause in the protests during the holidays and came amid the dispute over the government's decisions on Hezbollah's military activities and the referral of an explosives-truck case to the Judicial Council. Further escalation on Wednesday was reported as possible but not confirmed.",
+   "url": "https://x.com/LBCI_NEWS/status/2137976518349664685",
+   "image_url": "https://cdn4.telesco.pe/file/AAvt3Ii6IqQfcQvYQ-LuItorvCCOqBEMGWGwaM2iF49BGhheTTWjZW7Cb0vrRj0s5Jk5KGheG3A3gN_BgZuAVtAftD2l3IpxQC9W3l5uDhGIziNP9UoAd-ccA_iRi2dZ2_6x6rvCmRYQ7yFGpRowJl3X54a5G-3KgLovPuqWfRpAQJihh6rej18VVZjMz12MbzbtvRcQV0dKAujg3v9xR66PB8rrpKd8XPcc88LjJeQhdp4cagPlV7ipSAacM6PmE8-DnVCOzbvtg8mR-q0SksXAfXGolE11dxEHrr6CKzkBbohI1FJeLoLLRALDdxmdRIdURxjIuMLipF8z7C9q9g.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-29",
    "title": "US allies distance on Cuba",
    "note": "Britain cannot support the Cuba strike; Italy and Japan urge diplomacy.",
    "details": "Britain said on Tuesday it could not support the US strike on Cuba because it had not seen evidence to justify it, while Italy and Japan urged Washington to pursue diplomacy instead of military action. The statements came as the UN Security Council prepared an emergency meeting.\n\nThe distancing shows a split between Washington and close partners after the Havana strikes, even as President Trump threatens further attacks and Cuba has severed diplomatic relations.",
    "url": "https://www.arabnews.com/world/us-allies-distance-themselves-from-cuba-strike-3018128",
    "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261228/5d61eb0d0003-2026-12-28T183152Z_1363791494_RC25HPAVXRS5_RTRMADP_3_CUBA-CRISIS-BRITAIN.JPG",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "UN Council: no Cuba action",
+   "note": "Members condemned the US strike; Washington defended it.",
+   "details": "The UN Security Council ended an emergency meeting on the US strike on Cuba on Tuesday without taking any action. Several members condemned the strike as a violation of international law, while the United States defended the operation against Cuban military facilities. The session, requested by Russia and China, exposed a sharp split among Council members but produced no resolution, leaving the diplomatic confrontation between Washington and Havana unresolved.",
+   "url": "https://www.arabnews.com/world/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us-defends-it-3018190",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261229/0d7f7de0800f-Cuba_US_64777--649e3.jpg",
    "video_url": ""
   },
   {
@@ -76,6 +114,16 @@
    "video_url": ""
   },
   {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "Cuba arrests opponents",
+   "note": "Rights groups say at least seven opponents were detained.",
+   "details": "Cuban authorities arrested at least seven opposition figures after the US bombing of Havana, human rights organisations said on Tuesday. The Miami-based Cubalex and the Mexico-based Justicia 11J documented the detentions, which followed the American strikes on military and naval facilities in the capital. The arrests add a domestic crackdown to the external crisis, and the condition and legal status of those detained were not immediately clear from the reports.",
+   "url": "https://x.com/LBCI_NEWS/status/2137974302876074359",
+   "image_url": "https://cdn4.telesco.pe/file/qg4RrtlS8JRLfGw9hlOqNroRJovA4bPqUamlSKwQq4YXRnjAe_lMrbhxL1aDbwDZqsA5jziuTI7EhPfBMS4BSYjZ2VZaj2I5GF1RVuPvE1yCeIXUmIJGs3-BmVctosvXZZFraSjvqH3QhLA_1xpdTrhESKzliFpI3leqcSxiiHxCBAypeXlZbX_fIGIBeMqLRfOFBk5Nrb3ygFb23XzpPnzwlVGFEQ2-fXn7ch50D7QevzD91G4LVyOEhVk0l7XScmrvt5yosSUIlNBZ12tU8txwa89ZtEKBh_AMUzKMmj7k-qjNvYQkWHKUuT3Jt4IS3miHJYpcXB9fQ74b2i37sw.jpg",
+   "video_url": ""
+  },
+  {
    "kind": "Politics",
    "day": "2026-12-29",
    "title": "Hezbollah rebuilt: NYT",
@@ -96,6 +144,16 @@
    "video_url": ""
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-29",
+   "title": "700-for-700 prisoner swap set",
+   "note": "Russia and Ukraine will exchange 700 prisoners each this week.",
+   "details": "Russia and Ukraine are poised to exchange 700 prisoners from each side on Wednesday, Ukrainian negotiator Davyd Arakhamia said on Tuesday, with Russia's Vladimir Medinsky confirming the swap would stretch over two days. It would complete the largest exchange of the nearly five-year war, with just over 3,400 prisoners swapped this month. The handover coincides with planned New Year pauses in fighting, even as Kyiv warns of a major Russian missile attack.",
+   "url": "https://www.military.com/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire",
+   "image_url": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/ap26363492988844.jpg?w=1600&h=900&fit=crop",
+   "video_url": ""
+  },
+  {
    "kind": "World",
    "day": "2026-12-29",
    "title": "Havana port damage seen",
@@ -113,6 +171,16 @@
    "details": "Several hundred people rallied at Place de la Republique in Paris on Monday evening against the US strikes on Havana, as thousands protested in European capitals including Berlin, Madrid and Athens. Communist, France Unbowed, Green and Socialist flags were seen, and Jean-Luc Melenchon addressed the Paris crowd.\n\nFrance's left united in condemning the attack and criticised President Emmanuel Macron for only urging restraint after he called the strikes a breach of international law.",
    "url": "https://www.arabnews.com/world/thousands-rally-in-europe-against-us-strikes-on-cuba-3018101",
    "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261228/f95d9a8f4b7a-Italy_Cuba_US_1257--3596e.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-29",
+   "title": "Leverkusen collapse: 4 dead",
+   "note": "Four people remain missing after the apartment block fell.",
+   "details": "Rescuers in Leverkusen recovered two more bodies on Tuesday evening, bringing the death toll from the collapsed apartment building to four, with four people still missing. The four-storey block in the Alkenrath district came down early on Monday after an explosion whose cause has not been established. Three people were rescued alive and taken to hospital, and search work was set to continue through the night in difficult, asbestos-contaminated rubble.",
+   "url": "https://news1.fr/news/germany-leverkusen-alkenrath-building-collapse-rescue-december-2026",
+   "image_url": "",
    "video_url": ""
   },
   {
@@ -148,11 +216,31 @@
   {
    "kind": "Politics",
    "day": "2026-12-29",
+   "title": "Trump: Iran deal near",
+   "note": "Trump says Iran wants a historic agreement but is stalling.",
+   "details": "US President Donald Trump said on Tuesday that Iran is eager to conclude an agreement that would be historic for the United States and the world, but accused Tehran of stalling because of Democratic threats. The claim, made on Truth Social, was not accompanied by details of any agreed terms. It comes while regional diplomacy over de-escalation continues and while separate reports say Washington is still weighing further military options against Iran.",
+   "url": "https://www.annahar.com/international/united-states/379349/ترامب-نحن-على-بعد-خطوة-واحدة-من-إبرام-اتفاق-مع-إيران",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/AFP__20261228__E3JL9NT__v1__MidRes__UsPresidentDonaldTrumpWorksFromHisMarALagoReside_165429.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-29",
    "title": "China slams Cuba strikes",
    "note": "Wang Yi calls US attack an arbitrary use of force.",
    "details": "Chinese Foreign Minister Wang Yi on Tuesday condemned the US military strikes on Cuba as an arbitrary use of force and renewed Beijing's support for the island's defence of its sovereignty. China had already joined Russia in seeking an emergency Security Council session.\n\nBeijing's language aligns it firmly with Havana against Washington. The stance also fits China's wider criticism of US military pressure in Latin America and elsewhere.",
    "url": "https://www.annahar.com/ar/379182/الصين-تصف-الضربات-الأميركية-على-كوبا-بأنها-استخدام-تعسفي-للقوة",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/AFP__20261228__E3K49T3__v2__MidRes__ComboCubaUsConflictStrike_072214.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "Ukraine secures interceptors",
+   "note": "Kyiv says several countries agreed to supply interceptor missiles.",
+   "details": "Ukraine has reached agreement with several countries on supplying new interceptor missiles for its air-defence systems, Foreign Minister Andriy Sybiha said on Tuesday, according to Interfax-Ukraine. The announcement matters because interceptors are central to defending Ukrainian cities and infrastructure against Russian missile and drone attacks. Which countries are supplying the missiles, how many, and when they will arrive were not specified in the report.",
+   "url": "https://www.annahar.com/international/europe/379422/أوكرانيا-اتفقنا-مع-عدة-دول-لتوريد-صواريخ-اعتراضية-جديدة",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/11234556674_211311.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
   },
   {
@@ -176,6 +264,16 @@
    "video_url": ""
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-29",
+   "title": "UNIFIL outlines withdrawal",
+   "note": "UNIFIL chief says a UN decision is due by 31 March 2027.",
+   "details": "UNIFIL commander Major General Diodato Abagnara said Lebanon will not be alone in the coming phase and that the Security Council intends to decide on the force's future by 31 March 2027 at the latest. He outlined five tasks for UNIFIL during its withdrawal from Lebanon. The timetable matters because any drawdown affects security in the south and the Lebanese Army's deployment into areas the peacekeepers leave.",
+   "url": "https://www.annahar.com/lebanon/379398/5-مهام-لـاليونيفيل-خلال-انسحابها-من-لبنان-وأبانيارا-يكشف-موعد-القرار-الأممي",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/c90d24db03e0489fb1f6b3dae02b22f8_191521.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
    "kind": "France",
    "day": "2026-12-29",
    "title": "TGV south-east delays",
@@ -196,6 +294,16 @@
    "video_url": ""
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-29",
+   "title": "Aoun-Berri ties restored",
+   "note": "A mediator is shuttling between the two presidencies, a source says.",
+   "details": "Relations between President Joseph Aoun and Speaker Nabih Berri have been restored through mediation by Mufti Sheikh Ahmad Taleb, a political source told Asharq al-Awsat. Berri is said to be reviewing ideas passed to him at Aoun's request and consulting Hezbollah, whose dialogue with Aoun has broken down. Berri is also seeking Arab and regional guarantees if consensus is reached, making the channel a possible route out of the current standoff.",
+   "url": "https://www.naharnet.com/stories/en/324731-aoun-berri-relation-restored-as-speaker-seeks-arab-and-regional-guarantees",
+   "image_url": "",
+   "video_url": ""
+  },
+  {
    "kind": "World",
    "day": "2026-12-29",
    "title": "Girl, 10, killed in Gaza",
@@ -203,6 +311,16 @@
    "details": "A 10-year-old Palestinian girl was killed by gunfire in northern Gaza, health officials said on Tuesday. Staff at Shifa Hospital said she was killed in Beit Lahiya, and the WAFA agency identified her as Rawan al-Marnakh, shot on Monday afternoon.\n\nGaza's health ministry says 1,851 Palestinians have been killed since the ceasefire began in October 2025. Her death underlines how fragile the truce remains for civilians near Israeli positions.",
    "url": "https://www.naharnet.com/stories/en/324723-israeli-fire-kills-10-year-old-in-gaza",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "Teen killed in West Bank",
+   "note": "Palestinians say Israeli troops shot a teenager dead.",
+   "details": "Israeli troops shot and killed a Palestinian teenager in the occupied West Bank on Tuesday, according to the Palestinian Authority. The Israeli army said its forces fired on a person it described as a terrorist. The differing accounts could not be immediately reconciled, and the killing adds to the continuing violence in the West Bank alongside the wider regional confrontations involving Israel.",
+   "url": "https://www.arabnews.com/middle-east/palestinians-say-israeli-troops-kill-teen-in-occupied-west-bank-3018208",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261229/2bc800387138-ADDITION_Israel_Palestinians_West_Bank_8933--e083a.jpg",
    "video_url": ""
   },
   {
@@ -227,6 +345,16 @@
   },
   {
    "kind": "World",
+   "day": "2026-12-29",
+   "title": "Sudan town destruction seen",
+   "note": "Satellite images show damage after an RSF offensive in Gallabat.",
+   "details": "Satellite images analysed by AFP confirm widespread destruction in Gallabat, in eastern Sudan, after an offensive by the paramilitary Rapid Support Forces that sent thousands fleeing. The Sudanese army says the attack originated from Ethiopia. Saudi Arabia on Tuesday condemned cross-border attacks on Sudanese territory and urged neighbouring countries to prevent armed incursions and military support across borders, as the war's regional spillover grows.",
+   "url": "https://www.arabnews.com/middle-east/satellite-images-show-destruction-after-rsf-offensive-in-eastern-sudan-afp-analysis-3018207",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798573026552-7e4bf4006ea21e0b.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
    "day": "2026-12-20",
    "title": "Mozambique church attack",
    "note": "Charity says 34 people died when gunmen stormed a church in Niassa.",
@@ -243,6 +371,16 @@
    "details": "Seven people from the Naga community were killed in India's Manipur state as ethnic violence flared again, officials and reports said on Tuesday. The northeastern region has been gripped by conflict driven by competing claims over land and political influence.\n\nManipur's violence has repeatedly displaced communities and strained relations between ethnic groups. The latest deaths suggest security forces have not contained the cycle of attacks.",
    "url": "https://www.arabnews.com/world/seven-killed-as-ethnic-violence-flares-in-indias-manipur-3018117",
    "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798523949371-bf687454f1355234.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-29",
+   "title": "Iraq moves on militia unit",
+   "note": "Baghdad says Al-Nujaba accepted detaching its 12th Brigade.",
+   "details": "Iraq's government said on Tuesday that the Al-Nujaba movement had responded to the state's decision to detach its 12th Brigade from its Iran-loyal command, with only steps remaining to control weapons. Prime Minister Ali al-Zaidi had ordered the brigade dismantled and integrated into approved forces. Separately, Iran was reported to be increasing arms and cash to Kataib Hezbollah to resist Baghdad's disarmament pressure, underlining the contest over armed factions.",
+   "url": "https://www.arabnews.com/middle-east/iraq-pm-orders-dismantling-of-iran-backed-brigade-3018180",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261218/a79908d007d6-2026-12-18T095709Z_1599184762_RC29APAJ9L6V_RTRMADP_3_IRAQ-SECURITY.JPG",
    "video_url": ""
   },
   {
@@ -263,6 +401,16 @@
    "details": "A powerful storm battered the US East Coast on Monday with heavy rain, snow and strong winds, killing at least three people when trees fell in Virginia and in a New York suburb. Hundreds of thousands of homes and businesses lost power and post-Christmas travel was disrupted.\n\nThe storm also brought heavy snow to western areas. Forecasters expected it to move away on Tuesday, leaving flooding and power repairs behind.",
    "url": "https://www.arabnews.com/world/powerful-us-storms-bring-heavy-rain-and-snow-to-the-east-and-west-coasts-3018108",
    "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798500883364-c4ab17385a79e69e.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "Migrant deaths to Spain soar",
+   "note": "An aid group says deaths on routes to Spain nearly doubled in 2026.",
+   "details": "More than 5,700 migrants died trying to reach Spain in 2026, nearly double the previous year's figure, an aid group reported on Tuesday. The Atlantic route from West Africa, particularly from The Gambia, was the deadliest. The toll highlights the risks of the sea crossings to Europe and the pressure on Spain and the European Union over migration, rescue at sea and agreements with departure countries.",
+   "url": "https://www.arabnews.com/world/over-5700-migrants-died-trying-to-reach-spain-in-2026-aid-group-3018194",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261127/4e75efbeed8e-Spain_Election_Main_Issues_27755--e6882.jpg",
    "video_url": ""
   },
   {
@@ -288,6 +436,16 @@
   {
    "kind": "Politics",
    "day": "2026-12-29",
+   "title": "Spain king nominates Feijoo",
+   "note": "Conservative leader Feijoo will face a vote for prime minister.",
+   "details": "Spain's King Felipe on Tuesday nominated conservative People's Party leader Alberto Nunez Feijoo to face a parliamentary vote for prime minister, lower house speaker Cayetana Alvarez de Toledo said. The nomination starts the formal investiture process, in which Feijoo must win enough support in parliament to form a government. Whether he can assemble a majority remains the open question after the nomination.",
+   "url": "https://www.arabnews.com/world/spanish-king-nominates-conservative-feijoo-for-premiership-bid-3018199",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261223/147dde5ecb41-2026-12-23T115043Z_1256170994_RC2NDPAEPIBQ_RTRMADP_3_SPAIN-ELECTION-PARLIAMENT.JPG",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-29",
    "title": "Geagea slams road blockages",
    "note": "Geagea says road closures resemble the scene before the port blast.",
    "details": "Lebanese Forces leader Samir Geagea said on Tuesday that what is happening with road blockages resembles what happened before the Beirut port explosion, criticising hesitation by the army and security agencies toward protesters blocking public roads.\n\nHezbollah supporters have repeatedly cut roads, including toward the airport, over government decisions against the group. Geagea's warning raises pressure on the state to reopen roads and assert its authority.",
@@ -303,6 +461,16 @@
    "details": "A British couple jailed in Iran during a round-the-world motorcycle trip, Craig and Lindsay Foreman, urged European governments, global bodies and the media on Monday to help secure their release. They are on hunger strike in prison.\n\nTheir appeal adds to pressure on Britain and European states over citizens detained in Iran. Families of detainees often say quiet diplomacy alone has failed to bring relatives home.",
    "url": "https://www.arabnews.com/world/british-couple-jailed-in-iran-appeal-for-international-help-3018093",
    "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798488358933-e6d212bf7edc00ae.png",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "Ivory Coast troops to Haiti",
+   "note": "Abidjan is sending 750 troops to help Haiti's police fight gangs.",
+   "details": "Ivory Coast began sending 750 troops on Tuesday to help Haiti's police fight armed gangs, state-run media reported, with the first elements of the contingent already deploying. The deployment adds African forces to the international effort to support Haiti's overstretched police. Gang violence has overwhelmed much of the capital and displaced large numbers of people, and the new contingent's exact tasks and timetable were not detailed.",
+   "url": "https://www.arabnews.com/world/ivory-coast-starts-sending-750-troops-to-fight-gangs-in-haiti-3018196",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261229/3e2ef06dae09-Ivory_Coast_Haiti_49412--f59e2.jpg",
    "video_url": ""
   },
   {
@@ -328,6 +496,16 @@
   {
    "kind": "Politics",
    "day": "2026-12-29",
+   "title": "Poland warns NATO divide",
+   "note": "Warsaw says Moscow treats allies differently to split NATO.",
+   "details": "Poland's prime minister warned on Tuesday that Moscow is trying to divide NATO allies by treating them differently, after President Vladimir Putin expressed regret to Finland over an airspace violation while denying other incidents. Warsaw's warning reflects eastern allies' concern that selective Russian gestures could weaken the alliance's unity. The remarks come as NATO members debate responses to repeated airspace incursions attributed to Russia.",
+   "url": "https://www.arabnews.com/world/poland-warns-of-russian-attempts-to-divide-nato-over-airspace-incursions-3018187",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261229/0a7f7254c340-2026-12-29T123352Z_41396388_RC269PA0FEJB_RTRMADP_3_UKRAINE-CRISIS-POLAND-RUSSIA.JPG",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-29",
    "title": "Iran-Iraq misunderstandings",
    "note": "Araqchi acknowledges friction as Iraq moves to disarm Iran allies.",
    "details": "Iranian foreign minister Abbas Araqchi acknowledged misunderstandings between Tehran and Baghdad on Tuesday, while offering help to solve Iraq's problems through dialogue and denying interference in its internal affairs. Iraq is moving to disarm Iran-allied armed groups.\n\nLBCI also reported prime minister Ali al-Zaidi ordered a Najaba Movement brigade decoupled from its Iran-loyal leadership. The moves test how far Baghdad can assert state control over armed factions.",
@@ -343,6 +521,16 @@
    "details": "Egyptian Foreign Minister Badr Abdelatty said during a visit to Damascus on Monday that Egypt's biggest companies are ready to help rebuild Syria, stressing the importance of boosting trade and investment between the two countries.\n\nReconstruction offers are becoming a contest for influence in post-war Syria. Arab states that engage early may gain contracts and political leverage as rebuilding slowly begins.",
    "url": "https://www.arabnews.com/middle-east/egyptian-fm-says-countrys-firms-ready-to-help-rebuild-syria-3018097",
    "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798490587063-95fb38d6224a9f3b.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-29",
+   "title": "Arab League Ramadan plan",
+   "note": "The League proposes a Ramadan ceasefire including Lebanon.",
+   "details": "The Arab League launched an initiative on Tuesday for a ceasefire in conflict zones in the Arab world and its regional surroundings throughout next Ramadan, starting 8 February 2027, with the possibility of extending the truce. The proposal, described as humanitarian, security and political, would cover Lebanon, Syria and Iran among others. Whether the parties to those conflicts accept the initiative remains to be seen.",
+   "url": "https://www.annahar.com/arab-world/379389/الجامعة-العربية-تطلق-مبادرة-لوقف-إطلاق-النار-في-رمضان-تشمل-لبنان-وسوريا-وإيران-ما-تفاصيلها",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/96de623884cd4fb48c2ec0f6fecf5eac_185316.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
   },
   {
@@ -363,6 +551,16 @@
    "details": "Nigeria has officially joined the Saudi-led Multinational Maritime Defense Coalition after defence talks in Riyadh, Saudi Arabia's Ministry of Defense said on Monday. A Nigerian navy official took part in the talks.\n\nThe move widens a coalition concerned with protecting shipping routes at a moment when tankers are being hit near the Strait of Hormuz. Maritime security partnerships are expanding as attacks on commercial vessels rise.",
    "url": "https://www.arabnews.com/saudi-arabia/nigeria-joins-maritime-defense-coalition-after-talks-in-riyadh-3018118",
    "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798523986772-503b5dd4b4392f0f.jpeg",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "Raids on Ras Isa port",
+   "note": "Houthi media report strikes on the Hodeidah-area port in Yemen.",
+   "details": "Media affiliated with Yemen's Houthi movement reported raids on Tuesday on the port of Ras Isa in Hodeidah province, in western Yemen. The reports did not immediately give casualty or damage figures, and responsibility was not confirmed in the initial accounts. Ras Isa is a Red Sea oil port, so any strike there risks further disruption to shipping and fuel supplies in a region already hit by repeated attacks.",
+   "url": "https://x.com/LBCI_NEWS/status/2137982685545160814",
+   "image_url": "https://cdn4.telesco.pe/file/Rx4YvIX7-petX_ejgvefytnNyOZ1F6VISASnMhux-qqsIY4ZVgmEE8bXJ1eBrHVj2bBKYgS544TQFATebNYYuT3yHniuBQ8aC_cGSziHiODLIrUeXPZct2Mbk67KHW5uPPen2HLJjkxExI866hURyx76ZRFZrkrd0WjH4CWmDwRrD6Fh71fZWZnuffG5q8WmGLdWuceNxecBgrn1Noz-DzU_GPBBVKankfgt6uQ1YL3KSrQzOcypJs92e7xEZj43JR2tv1tB2BKb-MXY7aKnolfeu_aidJnsmIPItaOPqtkKwIO8MVeneheIRfDgH_shY32zFECdIGfANNRp7YZMRw.jpg",
    "video_url": ""
   },
   {
@@ -388,6 +586,16 @@
   {
    "kind": "World",
    "day": "2026-12-29",
+   "title": "Boy, 11, leads Buddhists",
+   "note": "China criticised the enthronement of the young spiritual leader.",
+   "details": "An 11-year-old boy was enthroned on Tuesday as Mongolia's new spiritual leader in a religious ceremony with roots stretching back centuries, in a move that may renew tension with China over the selection of Tibetan Buddhist leaders. The televised ceremony drew Chinese criticism, with Beijing urging Mongolia to heed its views. The enthronement matters because religious succession in Tibetan Buddhism is politically sensitive for China.",
+   "url": "https://www.annahar.com/international/379425/طفل-في-الـ11-من-عمره-زعيما-روحيا-لمنغوليا-لماذا-يثير-تنصيبه-حفيظة-الصين",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/d859dc998a65916fbd4987b33c6ece2869a10f07b34de5f273fc3768563e2d1e_212810.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-29",
    "title": "Turkey sells helicopters",
    "note": "Bangladesh to receive six T129 Atak attack helicopters from Turkey.",
    "details": "Turkey signed a contract to supply Bangladesh's air force with six T129 Atak attack helicopters, Turkish Aerospace announced on Tuesday. The company promoted the deal on X as the Atak's next destination, without publishing the contract value.\n\nThe sale extends Turkey's defence exports in Asia and gives Bangladesh new attack capability. Turkish drones and helicopters have become a growing part of Ankara's foreign policy and arms industry.",
@@ -403,6 +611,16 @@
    "details": "Several Lebanese mountain roads were cut on Tuesday morning by accumulated snow, traffic authorities said, including Ainata to the Cedars, Kfardebian to Hadath Baalbek, and Hermel to Sir al-Dinniyeh.\n\nWinter closures regularly isolate mountain villages and complicate travel between the Bekaa, the north and the coast. Drivers were advised to check road conditions before setting out. Similar closures were reported on other high routes, and the Dahr al-Baidar and Tarshish-Zahle roads were passable for all vehicles earlier in the morning.",
    "url": "https://x.com/LBCI_NEWS/status/2137792291607830722",
    "image_url": "https://cdn4.telesco.pe/file/PckyGoxA2-YUGwLmerv0TygEi2uSAjCY_pUHDr16ziOTWO2nyZtW9iEAC5SEBL0nN-Q8rR6-wsF9zlsLTLKyua9lUa9aPDFITeTtW5t7lIQRmAWLU4zIiJ9nSmKAgmQYXEkRQ1A8BSq7jtnlmw-4olzmQ_mJRV4D8IOrd72qCW3SFcF4-LKKLl9ya0iNtJHWSHLKg-e7t3-3h07F4Kag8Pi42H2wYeY2Zvhx8B2Slit9lp9iqHwGaXPkN8A7UPp89guBSNVcQEUBnWVePumDH9Ati4mGDgGjTwpj-p5xDAoVb-y_AIDhTAofffqvsiNdZHEO2-JcdX9LfVWfGv2fuw.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Tech",
+   "day": "2026-12-29",
+   "title": "Google Gemini code stolen",
+   "note": "Google says a hacker stole code for two Gemini AI models.",
+   "details": "Google said on Tuesday that a hacker stole copies of the source code for two of its widely available artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. The company, owned by Alphabet, announced the theft without immediately detailing how the intruder gained access or what was done with the code. The breach raises questions about security around frontier AI models and the commercial value of their underlying code.",
+   "url": "https://www.annahar.com/technology/379423/اختراق-غوغل-متسلل-يسرق-الشيفرة-البرمجية-لنموذجين-من-جيميناي-للذكاء-الاصطناعي",
+   "image_url": "",
    "video_url": ""
   },
   {
@@ -426,6 +644,16 @@
    "video_url": ""
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-29",
+   "title": "Israeli division shifts north",
+   "note": "Channel 14 says Division 162 will move from Gaza toward Lebanon.",
+   "details": "Israel's Channel 14 reported that Division 162 will end its missions in the Gaza Strip and is expected to become a reserve force for the Northern Command, which is responsible for the Lebanon front. The reported move would shift a major formation from Gaza toward the north at a time of continuing strikes in southern Lebanon. The Israeli military's own confirmation and the timing of any redeployment were not given in the report.",
+   "url": "https://www.annahar.com/lebanon/379427/من-غزة-إلى-الجبهة-الشمالية-ما-دلالات-نقل-الفرقة-162-الإسرائيلية-إلى-جبهة-لبنان",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/Flickr__Israel_Defense_Forces__Chief_of_Staff_Lt._Gen._Benny_Gantz_Holds_a_Surprise_Training_Exercise_215109.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
    "kind": "World",
    "day": "2026-12-29",
    "title": "Miami warns Caribbean flyers",
@@ -446,6 +674,16 @@
    "video_url": ""
   },
   {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "Finland buys anti-drone radar",
+   "note": "Helsinki is investing 80 million euros in air defence radar.",
+   "details": "Finland is investing in an anti-drone radar system from a Dutch company to strengthen its air defences after a Russian missile incident, in a purchase valued at 80 million euros. The deal reflects frontline NATO members' push to detect and counter drones and other air threats. Details of the system's deployment timetable were not given in the initial public report.",
+   "url": "https://www.arabnews.com/world/finland-to-buy-anti-drone-radar-3018206",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798569592999-30f2679ae098d3a7.jpg",
+   "video_url": ""
+  },
+  {
    "kind": "Incident",
    "day": "2026-12-29",
    "title": "Red Cross ready for New Year",
@@ -463,6 +701,16 @@
    "details": "Singapore authorities have brought criminal charges against Megaspeed, accusing it of conspiring to illegally transfer servers containing advanced Nvidia artificial intelligence chips toward China, An-Nahar reported on Tuesday. The case enters a new judicial phase.\n\nExport controls on top-end AI chips are a central front in US-China technology rivalry. Prosecutions in transit hubs such as Singapore show enforcement is widening beyond the two countries.",
    "url": "https://www.annahar.com/technology/artificial-intelligence/378998/فضيحة-إنفيديا-تتوسع-اتهامات-جديدة-بتهريب-رقائق-الذكا-الاصطناعي",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/45_204402.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-29",
+   "title": "Syria clears mines at scale",
+   "note": "Teams carried out 3,968 mine-clearance operations in 11 months.",
+   "details": "Emergency teams in Syria carried out 3,968 mine-clearance and war-remnants removal operations between January and November, the Ministry of Emergency and Disaster Management said on Tuesday. The figure shows the scale of explosive hazards left across the country after years of war. Clearing mines and unexploded ordnance is essential for civilians returning home and for farming and rebuilding in formerly contested areas.",
+   "url": "https://www.arabnews.com/middle-east/syria-reports-almost-4000-mine-clearance-operations-in-11-months-3018185",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798562009393-4e8a9f0ab97793c1.jpg",
    "video_url": ""
   },
   {
