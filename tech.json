@@ -1,82 +1,93 @@
 {
-  "at": "2026-12-28T19:57:29Z",
+  "at": "2026-12-29T19:57:20Z",
   "posts": [
     {
-      "day": "2026-12-28",
-      "title": "WhatsApp adds post-quantum encryption",
-      "note": "Stronger encryption is rolling out to individual and some group chats.",
-      "details": "WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade, according to WABetaInfo via 9to5Mac. The change is meant to keep messages unreadable even if future quantum computers become powerful enough to break today's encryption methods. Apple added similar protection to iMessage nearly three years ago. The topic has returned to attention after researchers identified weaknesses in some existing cryptography and the US government pushed for faster adoption. It is not yet clear how quickly the upgrade will reach every user.",
-      "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
-      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-06.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5Mac",
+      "day": "2026-12-29",
+      "title": "Anthropic pulls Claude device scan",
+      "note": "Undisclosed test collected device data Dec 15-27",
+      "details": "Anthropic has removed an undisclosed fraud-detection test called Umber Finch from its Claude desktop app after users called it spyware. Running from December 15 to 27, it collected computer IDs, hardware serial numbers, CPU and GPU details, disk encryption status, uptime and screen-lock state, and could count keyboard actions in five seconds. Anthropic said the test covered fewer than 10 percent of Free, Pro, Max and Ultra accounts, not Team or Enterprise, did not read chats, documents or typed content, and that collected information is being deleted.",
+      "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+      "image_url": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg",
+      "source": "MacRumors",
       "kind": "platform",
-      "simple": "WhatsApp is adding stronger encryption that should resist future quantum computers, starting with individual chats and some groups. There is nothing to switch on yourself; the protection arrives with the app's rollout."
+      "simple": "Anthropic quietly tested software in Claude that gathered details about people's computers, then removed it after complaints. It says chats were not read and the data is being deleted, so there is nothing to act on."
     },
     {
-      "day": "2026-12-28",
-      "title": "Apple wins OpenAI document order",
-      "note": "Judge partly grants Apple's request in its trade-secret lawsuit.",
-      "details": "A US judge has partly granted Apple's request to make OpenAI and former Apple executive Tang Tan hand over documents in Apple's trade-secret lawsuit, while also ordering Apple to narrow its search terms. Apple sued OpenAI, two former employees and Jony Ive's io Products in July, alleging confidential information was shared during recruitment. Apple claims Tan, who once oversaw iPhone and Apple Watch design and now leads OpenAI's hardware work, copied his work Mac before leaving and kept accessing confidential files. The allegations remain unproven, and the case continues.",
-      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5Mac",
-      "kind": "company",
-      "simple": "A judge told OpenAI to hand over some documents in Apple's trade-secret lawsuit, but Apple must narrow what it asks for. This is a court fight between companies, so there is nothing for users to do."
-    },
-    {
-      "day": "2026-12-28",
-      "title": "Springer Nature sites down after attack",
-      "note": "Nature publisher investigates attack detected on 24 December.",
-      "details": "Springer Nature, the publisher behind Nature and BioMed Central, has kept its websites offline for three days after detecting a cyberattack on 24 December. The company said it proactively suspended some systems while investigating and that there is currently no evidence customer data was impacted. The outage has cut researchers off from thousands of widely cited peer-reviewed articles. Springer Nature plans to bring its platforms back online in phases, but it has not said when full access will return or who was behind the attack.",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "day": "2026-12-29",
+      "title": "PlayStation data used to train AI",
+      "note": "Policy change took effect September 29, told Dec 26",
+      "details": "Sony may have used personal data automatically collected from PlayStation accounts to train its AI systems for months before telling users. A notification sent to PlayStation owners as of December 26 said the updated privacy policy allows Sony to use personal information to develop and train artificial intelligence and machine learning models. The changes were effective from September 29, 2026, meaning the permission was in place well before the December notification reached owners, according to The Verge's report on the emailed policy update.",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "source": "The Verge",
-      "kind": "company",
-      "simple": "Springer Nature took its journal websites offline after a cyberattack, cutting researchers off from Nature and other publications for days. The publisher says there is no evidence customer data was affected so far."
-    },
-    {
-      "day": "2026-12-27",
-      "title": "Gmail to drop two import features",
-      "note": "Importing mail from other accounts ends in January 2027.",
-      "details": "In January 2027, Google will end two Gmail features for mail from other providers. 'Check mail from other accounts' will stop importing messages into Gmail on the web, though previously imported mail stays and new mail still arrives in the original inbox. Gmailify, which applies Gmail's spam filters and categories to linked Yahoo or Outlook accounts, is also ending. Google has not given exact dates. Access through Apple Mail and third-party accounts in the Gmail app are unaffected, and Google reversed an earlier plan to remove 'Send mail as' after feedback.",
-      "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
-      "image_url": "https://images.macrumors.com/t/1KYHoSL0Zrr97mP8pkwouUTC7og=/2240x/article-new/2026/12/gmail.png",
-      "source": "MacRumors",
       "kind": "platform",
-      "simple": "In January, Gmail on the web will stop pulling in mail from other accounts and lose its Gmailify filters for linked inboxes. If you rely on that, set up forwarding in the other account before then."
-    },
-    {
-      "day": "2026-12-27",
-      "title": "Rumored: iPhone 20 Pro wider, bigger battery",
-      "note": "Leaker claims larger batteries for the September 2027 models.",
-      "details": "Apple's iPhone 20 Pro and Pro Max will be slightly wider than their predecessors and carry larger batteries, per leaker Fixed Focus Digital via MacRumors. The current iPhone 18 Pro is 71.9mm wide with a 4,288mAh battery; the Pro Max is 78mm with 5,567mAh. Extra width could make room for larger displays, and another leaker has claimed Apple is testing 6.4-inch and 7-inch screens. The models, reportedly codenamed V73 and V74, are expected in September 2027. None of this is confirmed by Apple.",
-      "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
-      "image_url": "https://images.macrumors.com/t/tmrvvR28gvbRXum6SxmipMJWjrw=/2500x/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
-      "source": "MacRumors",
-      "kind": "rumor",
-      "simple": "Unconfirmed: a leaker says the iPhone 20 Pro models will be slightly wider with bigger batteries, possibly making room for larger screens. Apple has announced nothing, so treat this as early speculation only."
-    },
-    {
-      "day": "2026-12-27",
-      "title": "Rumored: iPhone Duo 2 gets Pro camera",
-      "note": "Leaker says the next Duo borrows the 18 Pro camera module.",
-      "details": "The second-generation iPhone Duo will feature a rear camera module similar to the iPhone 18 Pro's, per leaker Fixed Focus Digital via MacRumors, who says confidence in the claim has increased. The current Duo has 48-megapixel Main and Ultra Wide cameras side by side, while the 18 Pro adds a dedicated Telephoto camera and LiDAR Scanner on a camera plateau. Whether the Duo 2 gains those extra sensors is unknown, and the leaker cautioned the device was still at an early prototype stage, so the design could change.",
-      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
-      "image_url": "https://images.macrumors.com/t/0_CgLTWF_ue0AWkKHMW4oNWRpas=/2500x/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
-      "source": "MacRumors",
-      "kind": "rumor",
-      "simple": "Unconfirmed: a leaker is increasingly confident the next iPhone Duo will borrow the iPhone 18 Pro's rear camera design. Whether it also gains a telephoto camera is unknown, and the design could still change."
+      "simple": "Sony changed its PlayStation privacy rules in September to allow personal data to train AI, but only told owners in late December. If you use PlayStation, it is worth checking the updated policy for yourself."
     },
     {
       "day": "2026-12-28",
-      "title": "Rumored: iOS 27 Home Screen upgrades",
-      "note": "Tested editing tools were found hidden in iOS 27 code.",
-      "details": "Apple tested several Home Screen changes before launching iOS 27 but never released them, per leaker pdfu via MacRumors. Signs of the features sit in iOS 27 code added in the first beta. Tested ideas included a floating toolbar when rearranging the Home Screen, an undo option, and a Reflow toggle that stops icons moving to fill gaps when an app is dragged away. Other tests covered selecting multiple apps and previewing where icons would land. Whether any of this ships in a later update is unknown.",
-      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/",
-      "image_url": "https://images.macrumors.com/t/CtgEIC_yCnqJ5m3Gz8TNgtCd4R8=/1600x/article-new/2026/12/ios-27-home-screen-unreleased.jpg",
+      "title": "AirPods Pro 3 bug fills iPhone storage",
+      "note": "Repeated 18MB firmware downloads pile up on some phones",
+      "details": "A bug tied to the latest AirPods Pro 3 firmware is quietly filling iPhone storage on some devices. A malformed entry in Apple's firmware catalog makes iPhones think new firmware is continually available, so they repeatedly download and unpack the already-installed 9B47 firmware, which the AirPods reject. Each copy is 18MB, and copies can pile up faster than iOS deletes them, especially while the AirPods stay connected. One developer reported 42 copies within three hours and over a gigabyte of disk writes in 45 minutes after a restore.",
+      "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "image_url": "https://images.macrumors.com/t/qcS9rkxkyqvCGkAS5iofwfyIluo=/2500x/article-new/2026/11/airpods-pro-3-green-.jpeg",
+      "source": "MacRumors",
+      "kind": "platform",
+      "simple": "Some iPhones keep downloading the same AirPods update again and again, slowly eating storage space. If your storage looks unusually full, disconnecting the AirPods may help until Apple fixes the faulty listing."
+    },
+    {
+      "day": "2026-12-28",
+      "title": "CXMT off Pentagon military list",
+      "note": "Delisting could ease Apple's memory supply options",
+      "details": "The US Department of Defense has confirmed removing Chinese memory maker CXMT from its list of Chinese military companies, a move that could matter for Apple's RAM supply during an ongoing memory shortage. Apple had campaigned for government blessing to source chips from CXMT and YMTC; buying off-the-shelf chips was allowed, but sharing controlled technical information for custom chips would need a Commerce Department export license. Apple reportedly tested CXMT DRAM for devices sold in China in July, and this month announced an $8.5 billion Micron deal for US-made memory from 2028.",
+      "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5Mac",
+      "kind": "company",
+      "simple": "The US removed a Chinese memory-chip maker from a military-linked list, which could make it easier for Apple to buy its chips. Nothing changes for buyers today, but it may help supply during the memory shortage."
+    },
+    {
+      "day": "2026-12-29",
+      "title": "Rumored: iPhone 18e gets Camera Control",
+      "note": "Leaker says entry model gains dedicated camera button",
+      "details": "The iPhone 18e could be Apple's first entry-level model with the Camera Control button, per Chinese leaker Digital Chat Station via MacRumors. The leaker said on Weibo that the phone has a redesigned enclosure and appears to have gained a dedicated camera button, which Apple introduced with iPhone 16 in 2024 but omitted from the 16e and 17e. Dummy models shared earlier this month also showed a second button below the side button and a single rear camera. Apple is expected to introduce the device in spring 2027.",
+      "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
+      "image_url": "https://images.macrumors.com/t/rM2iwkHEfGCJdre7aHYKaHBMIZk=/1600x/article-new/2025/12/iPhone-16-Camera-Control.jpg",
       "source": "MacRumors",
       "kind": "rumor",
-      "simple": "Unconfirmed: a leaker found Home Screen editing features Apple tested for iOS 27 but never released, including an undo button and a floating toolbar. They may never ship, so there is nothing to try yet."
+      "simple": "Unconfirmed: Apple's cheaper iPhone 18e may finally get the side camera button found on pricier models. Nothing is announced yet, so treat this as a leak to watch rather than a reason to wait."
+    },
+    {
+      "day": "2026-12-29",
+      "title": "Rumored: iPhone Air 2 panels split",
+      "note": "LG Display reportedly joins Samsung as panel supplier",
+      "details": "Next year's iPhone Air 2 will use OLED panels from both Samsung Display and LG Display, per Korean research firm UBI Research via MacRumors. LG is expected to make around 3 million displays a year, with supplies said to begin in January, while Apple keeps new orders low by using leftover OLED inventory from the first iPhone Air, which sold well below expectations. That suggests the successor keeps the same 6.5-inch LTPO display with 120Hz ProMotion. The Air 2 is also rumored to gain a second rear camera.",
+      "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/",
+      "image_url": "https://images.macrumors.com/t/_BM3WvQmnhsAKgHBPyn6qOWsvN4=/1958x/article-new/2025/09/iphone-air-thinness.jpg",
+      "source": "MacRumors",
+      "kind": "rumor",
+      "simple": "Unconfirmed: the next thin iPhone Air may get its screen from two suppliers instead of one, using leftover stock first. For buyers it likely means the same screen size and smoothness, with nothing to act on."
+    },
+    {
+      "day": "2026-12-29",
+      "title": "Rumored: iPhone 20 screen, purer colors",
+      "note": "Samsung M17 OLED material reportedly approved first",
+      "details": "Apple has initially approved Samsung Display's next-generation M17 OLED material set for the 20th-anniversary iPhone, per Korean outlet The Elec via MacRumors, with final panel approval expected around May or June ahead of a fall 2027 launch. M17 changes the green dopant to pair phosphorescent and fluorescent materials, which should give purer greens and a wider color range without losing efficiency. Samsung has claimed up to 96 percent coverage of the BT.2020 color standard. The report notes design and volumes are not set, so Apple's use of M17 could still change.",
+      "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/",
+      "image_url": "https://images.macrumors.com/t/28K8GzT_qW1bSru-H9LUBSEsEIQ=/2500x/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
+      "source": "MacRumors",
+      "kind": "rumor",
+      "simple": "Unconfirmed: the anniversary iPhone due in late 2027 may use a new screen material for richer, purer colors. It is still early and plans can change, so there is nothing for buyers to do now."
+    },
+    {
+      "day": "2026-12-29",
+      "title": "Rumored: Better under-display camera",
+      "note": "Second-generation version targeted for 2028 or 2029",
+      "details": "Apple is targeting 2028 or 2029 for a second-generation under-display iPhone camera, per Korean leaker yeux1122 via MacRumors, citing supply-chain sources on Naver. Apple is reportedly developing components that let more light reach the sensor while keeping the screen area above it as bright as the rest of the display, integrating optics with display parts and shrinking components to improve yields and lower costs. The iPhone Duo's current under-display camera was criticized for lacking selfie detail, at a believed 4 megapixels versus 12 on its outer display.",
+      "url": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/",
+      "image_url": "https://images.macrumors.com/t/ibfPxDKqii93dJCGFm_2Av7_Z0o=/1920x/article-new/2026/12/iphone-duo-inner-under-display-camera.png",
+      "source": "MacRumors",
+      "kind": "rumor",
+      "simple": "Unconfirmed: Apple is working on a hidden front camera that takes sharper selfies, possibly for 2028 or 2029. Today's version is weak, so this would fix a real flaw, but nothing is announced yet."
     }
   ]
 }
