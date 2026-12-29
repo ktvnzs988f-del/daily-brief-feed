@@ -149,3 +149,7 @@ Building on entry 26: add a new tab in the Play section called "Podcasts", where
 ## Entry 28 — music.json: singer figures from figure_url (29 Dec 2026)
 
 Chart songs whose artist has a 3D-look singer figure now carry "figure_url": a link to a 1024x1536 WebP figure of that artist (whole body, holding a microphone, plain grey background) in the figures/ folder of this repo. In the app: show the figure from "figure_url" for a song when the field is present; when it is missing or empty, fall back to "artist_image" exactly as today. The same artist always keeps the same figure_url across runs. This is a pilot: only some chart artists have figures so far, and more will be added over time — the app must handle both cases per song. No other music.json fields changed.
+
+## Entry 29 — Singer figures redone with new filenames (30 Dec 2026)
+
+Some singer figures from entry 28 were regenerated in a realistic style with normal body proportions, and group acts now show all members side by side in one picture. Each redone figure has a NEW filename ending in `-v2.webp` in `figures/`, and `figure_url` in music.json already points at the new files. No app change needed: keep reading `figure_url` per song exactly as in entry 28, and do not cache figure images by artist name — always use the current `figure_url` value, since a figure can be replaced under a new filename.
