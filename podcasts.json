@@ -1,6 +1,18 @@
 {
- "at": "2026-12-29T10:15:05Z",
+ "at": "2026-12-29T18:13:40Z",
  "shows": [
+  {
+   "show": "The Joe Rogan Experience",
+   "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/cb9c837a-0320-11f2-ad3c-075590be1dc5/image/4045e5f589ed07162b3c696aea4a2ad3.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "latest": {
+    "title": "#2602 - Brian Cory Dobbs",
+    "published": "2026-12-29T18:00:00Z",
+    "duration_seconds": 10553,
+    "description": "Brian Cory Dobbs is the director of the documentary \"Blue Planet Red,\" which is now available on multiple streaming platforms.www.youtube.com/@briancorydobbswww.blueplanetred.netwww.briandobbs.com Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan. Visit superpower.com/…",
+    "audio_url": "https://traffic.megaphone.fm/GLT8908141753.mp3",
+    "episode_url": ""
+   }
+  },
   {
    "show": "The Rich Roll Podcast",
    "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f3f3b71e-f7f2-11f1-bc13-3730a4c6eb28/image/fd5c49a539cc9adf8697385b43dbd5c1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
@@ -53,7 +65,7 @@
    "show": "The Diary Of A CEO",
    "artwork_url": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01MAD5YT5TACK44M7EE0B2KG57/dr-anna-lembke-cover.jpg",
    "latest": {
-    "title": "Dr Anna Lembke: How To Fix Your Dopamine in 30 Days | Dopamine Detox",
+    "title": "Dopamine Detox: How To Fix Your Dopamine in 30 Days | Dopamine Detox: How To Fix Your Dopamine in 30 Days | Stanford Psychiatrist",
     "published": "2026-12-28T06:00:00Z",
     "duration_seconds": 6856,
     "description": "Why does trying harder to control every aspect of your life only leave you feeling more exhausted? Dr Anna Lembke dives into the neuroscience of radical surrender, sharing how letting go of control and healing from grief after the tragic loss of her infant son completely transformed her understandin…",
@@ -71,18 +83,6 @@
     "description": "If you only do one thing for yourself this year, make it this: The 2027 Reset. In this very special episode, Mel is inviting you to pull up a chair at her dining room table in Vermont, where she’s sitting down with four generations of people she loves, ranging in age from their 20s all the way up to…",
     "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/pdst.fm/e/pdrl.fm/123755/stitcher.simplecastaudio.com/b9de9f5f-6dab-4833-b4c2-05f1d28dd998/episodes/80f6faf2-af05-4874-9b67-548cf74ed662/audio/128/default.mp3?aid=rss_feed&awCollectionId=b9de9f5f-6dab-4833-b4c2-05f1d28dd998&awEpisodeId=80f6faf2-af05-4874-9b67-548cf74ed662&feed=UCwaTX1J",
     "episode_url": "https://www.melrobbins.com/episode/episode-474"
-   }
-  },
-  {
-   "show": "The Joe Rogan Experience",
-   "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/bf079cc0-ff3e-11f1-a811-0f3b61a92ee0/image/17758d2050c577f138fdba6e351de58c.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "latest": {
-    "title": "#2601 - Brian Redban",
-    "published": "2026-12-24T18:00:00Z",
-    "duration_seconds": 9793,
-    "description": "Brian Redban is a comedian, producer, co-host of the podcast and live-streaming YouTube show “Kill Tony,” founder of the Deathsquad podcast network, and co-owner of the Sunset Strip Comedy Club in Austin.www.youtube.com/killtonywww.youtube.com/@redbanwww.sunsetstripatx.comwww.deathsquad.tv Perplexit…",
-    "audio_url": "https://traffic.megaphone.fm/GLT8727673595.mp3",
-    "episode_url": ""
    }
   },
   {
