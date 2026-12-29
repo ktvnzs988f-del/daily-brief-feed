@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-28T05:59:04Z",
-  "date": "2026-12-28",
+  "at": "2026-12-29T05:59:18Z",
+  "date": "2026-12-29",
   "idea": {
-    "author": "Nietzsche",
-    "work": "Thus Spoke Zarathustra",
-    "title": "Become who you are",
+    "author": "Alfred Adler",
+    "work": "The Courage to Be Disliked",
+    "title": "All problems are interpersonal",
     "quote": "",
-    "paragraph": "Nietzsche urged us to become who we are, not by discovering a fixed true self waiting inside, but by actively shaping one. Much of what we call our values, tastes and limits was inherited from family, school, culture or old wounds, often without our choosing it. Self-overcoming means questioning those borrowed rules, letting go of what keeps us small, and creating values we can stand behind. It is uncomfortable, because growth asks more of us than comfort does. Yet each honest choice, repeated over time, turns a life that merely happened to us into one we are deliberately making our own.",
-    "try_today": "Notice one inherited rule today, and ask whether you would choose it yourself."
+    "paragraph": "Adler suggested that almost every human problem is, at root, an interpersonal problem. We worry about work, but often what hurts is comparison, criticism, or feeling unseen; we feel lonely, yet fear the rejection that reaching out might bring. This is not blame, and it does not mean other people cause everything. It means our lives are lived among others, so how we meet them matters. The hopeful side is freedom: we can choose a kinder interpretation, set a boundary, apologise, ask clearly, or stop chasing approval. Small changes in relationship can quietly change the problem itself.",
+    "try_today": "Notice one tense interaction today, and choose the clearest, kindest next sentence you can."
   },
   "book": {
-    "title": "Existentialism Is a Humanism",
-    "author": "Jean-Paul Sartre",
-    "about": "Sartre's short, clear defence of existentialism, arguing that we are condemned to be free and become what we make of ourselves through our choices. A good first Sartre for readers curious about freedom, responsibility and living without ready-made excuses.",
-    "rating": 3.4,
+    "title": "What Happened to You?",
+    "author": "Oprah Winfrey & Bruce Perry",
+    "about": "Oprah Winfrey and trauma specialist Bruce Perry reframe behaviour by asking what happened to a person, rather than what is wrong with them. Through conversation and stories, they explore how early experiences shape the brain, relationships and healing. For readers curious about trauma and resilience.",
+    "rating": 3.8,
     "rating_source": "Open Library",
-    "url": "https://openlibrary.org/works/OL1161181W"
+    "url": "https://openlibrary.org/works/OL24354365W"
   }
 }
