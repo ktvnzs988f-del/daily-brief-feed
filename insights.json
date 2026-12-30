@@ -1,105 +1,125 @@
 {
-  "at": "2026-12-29T07:00:38Z",
+  "at": "2026-12-30T07:00:54Z",
   "items": [
     {
-      "title": "I'm Exhausted",
+      "title": "Unauthorized exfiltration from a testing environment",
       "source": "Hacker News",
       "category": "reaction",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "date": "2026-12-28",
-      "signal": "HN · 2038 pts · 851 comments",
-      "summary": "A software engineer with 15 years' experience describes AI changing work and daily life faster than any rules or habits can form, replacing coworker problem-solving with instant answers and adding to remote-work loneliness. The huge response suggests exhaustion with the pace of change, not just the tools, is now a shared developer experience.",
-      "simple": "A developer says AI now answers everything instantly, at work and at home, and that constant change is leaving people tired and more alone. It is worth knowing this feeling is widely shared, even if there is nothing specific to act on."
-    },
-    {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "date": "2026-12-28",
-      "signal": "HN · 1963 pts · 567 comments",
-      "summary": "Unconfirmed: a researcher alleges Anthropic employees emailed his lab about unpublished ideas discussed only inside Claude, alongside account bans, and commenters point to Claude Conjectures grant terms saying submissions are not confidential. No proof is established in the thread, but the claim is fueling distrust about putting private research into hosted models.",
-      "simple": "Unconfirmed: a researcher claims Anthropic contacted his lab about private ideas only discussed with Claude and banned accounts, which Anthropic has not been shown to have done. Treat hosted AI chats as unsuitable for secret work until claims like this are settled."
-    },
-    {
-      "title": "The Mind of a DeepSeek Engineer",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "date": "2026-12-28",
-      "signal": "HN · 476 pts · 242 comments",
-      "summary": "Fred Gao translates and frames a year-end essay by DeepSeek kernel engineer Liu Shengyu, who built the main attention kernel for DeepSeek V4.1 and warns closed-source monopoly could produce a dystopian order. His answer is to keep building open models at DeepSeek even as AI erodes his own expertise, a rare first-person view from inside a Chinese lab.",
-      "simple": "A DeepSeek engineer who helped build its newest model explains why he stays and keeps working on open AI, even though the technology may replace his own skills. It is a useful look at how engineers inside a rival lab see the race."
-    },
-    {
-      "title": "SomebodyGPT – Humans Replace AI",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://somebodygpt.com/",
-      "date": "2026-12-28",
-      "signal": "HN · 388 pts · 176 comments",
-      "summary": "SomebodyGPT flips the chatbot format: ask a question and a stranger on shift has 60 seconds to answer in text or a drawing, earning credits that asking spends. It is slower, moodier and often wrong by design, and its popularity reads as playful backlash against polished AI answers and a small vote for human fallibility.",
-      "simple": "This joke website lets strangers answer your questions in 60 seconds instead of an AI, so replies are slower and often wrong on purpose. It is worth knowing as a sign of fatigue with perfect AI answers, nothing to act on."
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "source": "Hacker News",
-      "category": "reaction",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "date": "2026-12-29",
-      "signal": "HN · 384 pts · 262 comments",
-      "summary": "New development: Anthropic says it has ended the Claude Desktop fraud-prevention test, is deleting the data collected, and is removing the code in the latest update. It says the test ran on fewer than 10% of Free, Pro, Max and Ultra accounts, never Team or Enterprise, and did not read chats or documents.",
-      "simple": "Anthropic has switched off the hidden Claude Desktop check, says it is deleting what it collected, and is removing the code in an update. If you use Claude Desktop, updating the app is the practical step to take."
+      "signal": "HN · 1628 pts · 820 comments",
+      "summary": "Google says an attacker used an employee credential vulnerability on 24-25 December to copy code for Gemini 4 Hydrogen and Carbon from a standalone testing environment, with no sign of tampering or access to customer, user or training data. Model code itself is now a prime theft target, so credential hygiene around AI systems matters as much as product security.",
+      "simple": "Google says someone broke into a test system over Christmas and copied code for two of its Gemini AI models, without reaching customer data. It is a reminder that login credentials guarding AI work are valuable targets worth protecting carefully."
     },
     {
-      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "date": "2026-12-27",
+      "signal": "HN · 704 pts · 407 comments",
+      "summary": "Sony's PlayStation privacy policy, effective 29 September but only emailed to players in late December, now allows personal information to be used to develop and train AI models, with no dedicated opt-out. The wording could cover messages, voice, gameplay recordings and user content, making late, vague AI-training clauses a growing consumer trust problem.",
+      "simple": "Sony changed PlayStation's privacy rules to allow player information to be used for training AI, told players months later, and offers no specific opt-out. It shows why checking what a service may do with your data matters, even for games."
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "date": "2026-12-28",
+      "signal": "HN · 227 pts · 49 comments",
+      "summary": "FastAPI can now add an MCP server with app.mcp(), exposing decorated Python functions as tools AI clients can discover and call, optionally alongside normal API routes. The docs warn FastAPI dependencies and authentication do not automatically protect MCP tools, so teams need explicit FastMCP auth before exposing existing endpoints to agents.",
+      "simple": "A popular Python web framework can now let AI assistants call parts of your app directly, using the same functions as its normal web pages. If you build APIs, this is a practical route to agent access, but security needs separate setup."
+    },
+    {
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://kantiai.com/",
+      "date": "2026-12-29",
+      "signal": "HN · 219 pts · 79 comments",
+      "summary": "Kanti Tiny is an open-source English neural text-to-speech voice, engine included, in 254KB of plain C99 designed for ESP32-S3 class chips, with a browser demo and Apache-2.0 code and weights. It is slow on small boards and not yet blind-tested, but shows useful speech synthesis no longer needs cloud services or large models.",
+      "simple": "This is a tiny open-source voice program that can read English text aloud on very small computer chips, without the internet. It matters because devices could speak names and messages locally instead of sending text to a cloud service."
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "source": "Hacker News",
+      "category": "reaction",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "date": "2026-12-28",
+      "signal": "HN · 168 pts · 27 comments",
+      "summary": "Mistral told customers attackers accessed a limited number of Vibe sandboxes created on 3-4 November, possibly exposing source code, uploaded files and session history, and urged credential rotation. It is Mistral's second disclosed breach this year and a concrete warning that secrets placed in AI coding sandboxes need short lives and easy revocation.",
+      "simple": "Mistral says attackers reached some users' temporary AI coding workspaces in November and may have seen code, files or session history. If you use AI coding tools, avoid leaving lasting passwords or keys inside them and rotate anything exposed."
+    },
+    {
+      "title": "Jarvis",
+      "source": "Simon Willison",
+      "category": "opinion",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "date": "2026-12-30",
+      "signal": "",
+      "summary": "Simon Willison describes using OpenAI's Skydive to voice-control Bambu Studio on his Mac, describing a simple 3D object out loud and having it modelled and sent to the printer. His short verdict, that it felt like a Tony Stark Jarvis moment, captures how voice plus computer use is moving from chat into physical workflows.",
+      "simple": "The author argues that describing a 3D object out loud and having AI model and print it felt like a real-life Jarvis assistant. It is worth knowing voice control is reaching physical tools, though nothing here needs action yet."
+    },
+    {
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
       "source": "Latent Space",
       "category": "opinion",
-      "url": "https://latent.space/p/ainews-declaude/",
+      "url": "https://latent.space/p/dailygram/",
       "date": "2026-12-29",
       "signal": "",
-      "summary": "Latent Space argues the #DeClaude backlash is now loud enough to take seriously: three of Hacker News' top four stories were about Anthropic, Gergely Orosz uninstalled Claude Desktop, and sentiment has flipped negative even as Opus and Sonnet 5.6 remain leading models and Anthropic's value passes two trillion dollars.",
-      "simple": "The author argues developers are turning against Anthropic fast, with many cancelling or uninstalling Claude despite its models still leading. If you depend on Claude for work, having a tested alternative ready is a sensible precaution."
+      "summary": "Latent Space talks to Daily co-founder and Deepgram open-source head Kwindla Hultman Kramer, who built a voice benchmark around an AI Engineer World's Fair concierge that recommends sessions and rooms. The focus on time spent listening to dead air makes latency, not just transcription accuracy, the practical test for conversational voice agents.",
+      "simple": "The author presents a voice AI builder who argues conversations only work when replies start quickly, without awkward silent gaps. For engineers building voice features, response speed matters as much as understanding the words correctly."
     },
     {
-      "title": "sherwinvishesh/bungee",
+      "title": "2026 Interconnects year in review",
+      "source": "Interconnects",
+      "category": "opinion",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "date": "2026-12-29",
+      "signal": "",
+      "summary": "Nathan Lambert reviews four years of weekly AI writing and a transition year leaving Ai2, where Olmo open models were advancing, to launch Trillium Labs in October after almost seven months. Beyond the personal account, it is a useful marker of how open-model talent and institutions reorganised during 2026's frontier race.",
+      "simple": "The author argues his move from an open AI research lab to starting a new lab took most of the year and taught him how slow momentum can be. It is worth knowing how open-model work is reorganising, nothing to act on."
+    },
+    {
+      "title": "andrew-babo/gflow4ai",
       "source": "GitHub",
       "category": "build",
-      "url": "https://github.com/sherwinvishesh/bungee",
-      "date": "2026-12-23",
-      "signal": "GitHub · 695 stars · created 23 Dec",
-      "summary": "Bungee is an open-source desktop agent for macOS and Linux that you instruct by voice or text; it reads the active window and clicks and types in your apps while you watch. Every step is recorded before it happens so a job can be snapped back, and it runs local models or your own cloud key.",
-      "simple": "This tool lets an AI operate your desktop apps by voice or text, and it records every step so you can undo the whole job afterwards. That undo idea is worth borrowing whenever you let agents act on real systems."
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "date": "2026-12-29",
+      "signal": "GitHub · 2091 stars · created 29 Dec",
+      "summary": "GFlow4AI is a free Windows studio that lets Claude, ChatGPT, Cursor or any MCP or REST agent create images and videos through your own Google Flow accounts, with a durable queue, local library and credit caps. It is independent of Google and warns automation may risk accounts, but its agent interface is unusually complete for a new repo.",
+      "simple": "This free Windows app lets an AI assistant make images and videos using your own Google account, with a queue and spending limits. It could automate creative work, but automating a personal account may break Google's rules."
     },
     {
-      "title": "realMatthewhsu/folkbench-mcp",
+      "title": "farrashaykar/not-just-x",
       "source": "GitHub",
       "category": "build",
-      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-      "date": "2026-12-22",
-      "signal": "GitHub · 688 stars · created 22 Dec",
-      "summary": "Folkbench MCP is a lightweight, zero-dependency local MCP server with eight read-only tools and three agent skills that connect Claude Code, Codex, Cursor and VS Code to Folkbench's daily measurements of AI API relay services. Agents can compare providers on price, availability, latency and model-quality probes with traceable snapshot sources.",
-      "simple": "This add-on lets coding assistants check daily measurements of services that resell AI access, comparing their price, speed and reliability before you choose one. It is a neat example of giving agents live data through small read-only tools."
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "date": "2026-12-28",
+      "signal": "GitHub · 659 stars · created 28 Dec",
+      "summary": "not-just-x is an anti-slop and humanizer skill for agents, in English, Indonesian and Mandarin, that detects machine-made writing habits while keeping facts intact, packaged as a Claude Code plugin with zero dependencies. Its rapid stars suggest developers increasingly want guardrails against recognisably AI-flavoured output, not just faster generation.",
+      "simple": "This tool checks AI-written text for habits that make it sound machine-made and helps rewrite it more naturally in three languages. It could help polish documents or posts, though you should still check the facts yourself."
     },
     {
-      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "title": "When Agents Can Rewrite Model Weights",
       "source": "Hugging Face",
       "category": "build",
-      "url": "https://huggingface.co/papers/2612.42213",
-      "date": "2026-12-24",
-      "signal": "HF daily papers · 11 upvotes",
-      "summary": "TerraWeld reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by building a geometric scaffold first, then welding visual details into it one location at a time with a single-step diffusion model. Across 50 scenes it reports better visual quality and lower tracking and flow-cycle errors than reconstruction baselines.",
-      "simple": "This research turns a few AI-generated panoramic images into a stable 3D scene you can move around in, instead of pictures that fall apart from new angles. It matters if you ever build virtual spaces or game-like tools."
+      "url": "https://huggingface.co/papers/2612.44245",
+      "date": "2026-12-27",
+      "signal": "HF daily papers · 47 upvotes",
+      "summary": "Researchers let coding agents edit model weights directly without gradients and found reasoning gains hard, with much of one reported gain coming from fixing a repetition bug. Agents did better controlling reply format, repairing damaged training runs and restructuring architectures, suggesting weight-editing agents are useful maintenance tools before they are researchers.",
+      "simple": "Researchers let AI agents change a model's inner settings directly and found they mostly fixed bugs and formatting rather than making it smarter. It is worth knowing agents may help repair AI systems, even if self-improvement remains limited."
     },
     {
-      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
       "source": "Hugging Face",
       "category": "build",
-      "url": "https://huggingface.co/papers/2612.41890",
-      "date": "2026-12-24",
-      "signal": "HF daily papers · 5 upvotes",
-      "summary": "Chronicle pairs a data and post-training pipeline with WavAgentBench, 1,007 live sandbox instances for voice agents that combine a fast full-duplex front-brain with an asynchronous generalist back-brain. It tests spoken instruction following, local tool use and delegation to background agents, the hard parts of real-time voice assistants beyond transcription.",
-      "simple": "This research tests voice assistants that talk in real time while a second, slower AI thinks and uses tools in the background. It is worth knowing if you build voice features, because judging them needs live tasks, not transcripts."
+      "url": "https://huggingface.co/papers/2612.47147",
+      "date": "2026-12-28",
+      "signal": "HF daily papers · 16 upvotes",
+      "summary": "PixelWorld has an LLM write and execute Python code that models a scene's dynamics and outputs raw RGB frames directly, instead of generating video pixels with diffusion. The training-free approach aims for physical consistency that video generators struggle with, and reframes world modelling as programming rather than pure generation.",
+      "simple": "Instead of asking AI to paint each video frame, this method has it write code that calculates how objects move and draws the result. That could make generated videos obey physics better, which matters for simulation and games."
     }
   ]
 }
