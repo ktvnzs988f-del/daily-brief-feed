@@ -1,9 +1,7 @@
 {
- "at": "2026-12-30T19:59:40Z",
+ "at": "2026-12-30T20:00:03Z",
  "day": "2026-12-30",
- "waiting": [
-  "News"
- ],
+ "waiting": [],
  "news": [
   {
    "kind": "Politics",
@@ -38,6 +36,16 @@
   {
    "kind": "Breaking",
    "day": "2026-12-30",
+   "title": "Tripoli bus had no weapons",
+   "note": "Lebanese army found no arms in the bus Israel struck.",
+   "details": "Israel struck a Syrian passenger bus in Tripoli on Wednesday, saying it carried a Hezbollah weapons shipment, in a rare attack deep in northern Lebanon. The Lebanese army said its initial field inspection found no weapons or ammunition inside, contradicting Israel's account, and two Syrians who fled the bus were detained.\n\nHezbollah called the strike a message that Israel claims freedom to hit anywhere in Lebanon. The dispute raises fears of wider Israeli operations just as UNIFIL's mandate ends.",
+   "url": "https://x.com/LBCI_NEWS/status/2138339539458658646",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/HazlH8nW8AAKne2_201036.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-30",
    "title": "Beirut roads blocked again",
    "note": "Hezbollah supporters cut key Beirut roads at noon, then withdrew.",
    "details": "Hezbollah supporters blocked Salim Salam Road, the Ring Bridge and Bechara el-Khoury Street in Beirut for about ninety minutes on Wednesday before leaving and letting traffic return to normal, An-Nahar reported. A video showed supporters attacking a car on the Ring Bridge.\n\nThe protests, running since early December over the referral of a seized explosives truck case to the Judicial Council, have repeatedly closed major roads. A group of MPs condemned the actions as coup-like, saying they represent no sect and that nobody is above the state or the law.",
@@ -53,6 +61,16 @@
    "details": "An unidentified projectile struck a tanker at Saudi Aramco's Jazan refinery early Wednesday, the British maritime agency UKMTO said. The crew were reported safe and no environmental impact was identified, and Saudi civil defence lifted a brief danger alert for the region minutes after issuing it.\n\nThe hit followed Houthi claims of attacks on Saudi energy sites and a warning to evacuate Red Sea ports. No party had claimed responsibility for the tanker strike, and UKMTO did not name the vessel.",
    "url": "https://x.com/LBCI_NEWS/status/2138143559094079790",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-30",
+   "title": "Most of Kyiv loses power",
+   "note": "Russian strikes left seven of ten Kyiv districts dark.",
+   "details": "Russian air strikes left most of Kyiv without electricity on Wednesday, affecting seven of the capital's ten districts, Ukrainian officials said, shortly before a holiday ceasefire was due to begin. The attacks were part of a heavy missile and drone barrage across Ukraine.\n\nEnergy infrastructure has been a repeated target through the war, and winter outages hit heating as well as light. The timing, hours before a New Year truce, underlines how fragile the pause remains.",
+   "url": "https://www.arabnews.com/world/most-of-kyiv-without-electricity-after-russian-strikes-officials-say-3018333",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261223/9af9e54793a8-APTOPIX_Russia_Ukraine_War_72992--085de.jpg",
    "video_url": ""
   },
   {
@@ -76,6 +94,16 @@
    "video_url": ""
   },
   {
+   "kind": "World",
+   "day": "2026-12-30",
+   "title": "350 POWs swapped each side",
+   "note": "Russia and Ukraine exchanged prisoners in Belarus.",
+   "details": "Russia and Ukraine each handed over 350 prisoners of war in Belarus on Wednesday, Russia's Defence Ministry said, and President Zelenskyy confirmed 350 Ukrainian servicemen had returned home. Another 350 from each side are due on Thursday, completing a 700-for-700 stage.\n\nThe US and UAE brokered the exchange under agreements reached in Abu Dhabi in November. It is part of the war's largest prisoner swap, even as both sides kept striking before a 48-hour New Year truce.",
+   "url": "https://www.thetimes.com/world/russia-ukraine-war/article/russian-strikes-ukraine-hours-before-ceasefire-qcjzfh5nn",
+   "image_url": "",
+   "video_url": ""
+  },
+  {
    "kind": "Breaking",
    "day": "2026-12-30",
    "title": "420,000 homes lose power",
@@ -96,12 +124,32 @@
    "video_url": ""
   },
   {
+   "kind": "France",
+   "day": "2026-12-30",
+   "title": "Assembly site hacked",
+   "note": "Parliament's website stayed down after a cyberattack.",
+   "details": "France's National Assembly website and the legislative elections site were defaced overnight and remained in maintenance on Wednesday, with Assembly president Yaël Braun-Pivet confirming a cyberattack in the afternoon. Paris prosecutors opened an investigation and ANSSI is helping restore the sites.\n\nPrime Minister Sébastien Lecornu called it part of an unprecedented wave of AI-powered attacks and announced 130 million euros to automate detection and fix flaws. Claims of stolen data remain unconfirmed.",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
+   "image_url": "",
+   "video_url": ""
+  },
+  {
    "kind": "World",
    "day": "2026-12-29",
    "title": "Gaza death toll passes 75,000",
    "note": "Gaza's health ministry says deaths since October 2023 passed 75,000.",
    "details": "Gaza's health ministry said the Palestinian death toll since October 2023 has passed 75,000, the Washington Post reported. About 85 people have been killed since 10 December despite the ceasefire, according to reporting of the ministry figures.\n\nThe milestone underlines the scale of the war's human cost more than three years after it began. The figures come from Gaza's health ministry and are cited by international outlets; the exact toll and how many were civilians remain disputed.",
    "url": "https://x.com/search?q=Gaza%20death%20toll%2075000%20lang%3Aen",
+   "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-30",
+   "title": "Kim vows bigger arsenal",
+   "note": "North Korea cites the Cuba strikes to expand nukes.",
+   "details": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and permanently cement the country as a nuclear weapons state, state media reported Wednesday. He condemned US airstrikes on Cuba as tyrannical, following actions in Venezuela and Iran, and said his missiles would protect North Korea.\n\nKim said mobile intercontinental missiles are being deployed and two new strategic units enter combat alert in January. The speech hardens Pyongyang's position before any talks with Washington.",
+   "url": "https://www.military.com/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country",
    "image_url": "",
    "video_url": ""
   },
@@ -128,6 +176,16 @@
   {
    "kind": "World",
    "day": "2026-12-30",
+   "title": "Gaza camp strike kills 2",
+   "note": "Nine were wounded in Bureij, medical sources said.",
+   "details": "Israeli helicopters bombed a house in the Bureij refugee camp in central Gaza on Wednesday evening, killing two Palestinians and wounding nine, local medical sources and the WAFA news agency reported. The strike came amid continuing Israeli operations in the territory.\n\nRefugee camps house displaced families in dense conditions, so strikes there carry high civilian risk. Casualty figures from Gaza medical sources could not be independently verified on Wednesday night.",
+   "url": "https://www.arabnews.com/middle-east/2-palestinians-killed-9-wounded-in-israeli-strike-on-gaza-refugee-camp-3018328",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798654119580-7d1bb2599ffecaf1.JPG",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-30",
    "title": "914 Houthis hit in Yemen",
    "note": "Yemen's government says its new offensive struck Houthi positions.",
    "details": "Yemen's government forces said on Wednesday they had carried out more than 1,300 strikes in Operation Dawn of Yemen, killing or wounding 914 fighters and destroying or damaging 91 military vehicles and pieces of equipment. The operation included airstrikes, artillery, drones, rocket fire and snipers, military spokesman Colonel Majed al-Nuzaili said.\n\nMost fighting centred on Taiz, Yemen's third-largest city, which has been under Houthi siege for years. The claims could not be independently verified.",
@@ -148,6 +206,16 @@
   {
    "kind": "Politics",
    "day": "2026-12-30",
+   "title": "Israel on alert over Iran",
+   "note": "Reports say Trump may strike Iran again.",
+   "details": "Estimates in Israel are growing that President Donald Trump could order a new military strike on Iran, Hebrew media reported Wednesday, amid reports Tehran may have been involved in a plot against him launched from Cuban territory. Israel has raised its military readiness, An-Nahar reported.\n\nThe reports follow US strikes on Cuba, which Washington linked to an alleged Iranian-backed drone threat. No strike has been confirmed, and the claims about Iran's role remain unproven.",
+   "url": "https://www.annahar.com/international/iran/379780/من-إيران-إلى-كوبا-إعلام-عبري-ترامب-مصمم-على-الانتقام-وإسرائيل-ترفع-جهوزيتها",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/1930001.jpeg_213703.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-30",
    "title": "Pope urges US-Cuba talks",
    "note": "Pope Leo XIV demanded respect for Cuba's sovereignty.",
    "details": "Pope Leo XIV called on Wednesday for urgent talks between the United States and Cuba after US airstrikes on Havana, saying the good of the Cuban people must be central and Cuba's national sovereignty respected. It was the Holy See's first reaction to the attack, delivered at the end of his weekly general audience.\n\nThe American pope said he was following events with deep concern. Washington says the Havana naval shipyard it struck threatened US security, a justification Cuba rejects and several governments, including Germany, say has no basis in international law.",
@@ -163,6 +231,16 @@
    "details": "Iraq's Iran-backed Kataib Hezbollah said on Wednesday it remained committed to a September agreement with the government on regulating armed factions' weapons. The statement signals a possible easing of tensions after Iraq put security forces on high alert over threats from the group.\n\nPrime Minister Ali al-Zaidi has pressed Kataib Hezbollah and other factions to accept state control of arms. The group's stance matters for Iraq's stability and for regional efforts to rein in Iran-backed militias, including in Lebanon.",
    "url": "https://www.arabnews.com/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-3018229",
    "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798580555478-d0fc04dddf7e6170.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-30",
+   "title": "Mozambique massacre reports",
+   "note": "Over 40 reportedly killed, including 34 Christians.",
+   "details": "Mozambique's authorities on Wednesday confirmed recent militant-linked attacks on religious communities but did not comment on reports that more than 40 people were killed, including 34 Christians who were beheaded. A bishop had reported the killings in the country's north.\n\nThe insurgency in Cabo Delgado has displaced hundreds of thousands since 2017. Official silence on the toll leaves the scale of the latest attacks unverified, while religious communities fear further violence.",
+   "url": "https://www.arabnews.com/world/mozambique-condemns-militant-attacks-after-reported-massacre-3018314",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798647058680-735d146da5385cf6.webp",
    "video_url": ""
   },
   {
@@ -188,6 +266,16 @@
   {
    "kind": "World",
    "day": "2026-12-30",
+   "title": "4,400 lost at sea in 2026",
+   "note": "UN counts deaths on six migration routes.",
+   "details": "At least 4,400 people died or went missing since January on six of the world's main sea migration routes, the United Nations announced Wednesday, about 90 people a week. The Mediterranean remains among the deadliest crossings.\n\nThe figure covers only known cases on major routes, so the true toll is likely higher. It comes as European governments tighten border controls and rescue capacity at sea stays limited.",
+   "url": "https://www.annahar.com/international/379767/الأمم-المتحدة-4400-شخصا-قضوا-أو-فقدوا-بالهجرة-البحرية-في-2026",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/11234556679_203013.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-30",
    "title": "Israel advances settlements",
    "note": "Plans for 427 West Bank settlement units go to a planning council.",
    "details": "Israel's Higher Planning Council was expected to decide on Wednesday on advancing plans for 427 new settlement units in the occupied West Bank, including an outpost previously considered illegal by Israel. The plans were announced under the previous government of Benjamin Netanyahu.\n\nNew Prime Minister Gadi Eisenkot has promised to confront a surge of settler attacks on Palestinians, but his fragile coalition supports Jewish settlement of the occupied territories. Settlements are widely seen internationally as breaching international law.",
@@ -203,6 +291,16 @@
    "details": "South Korea's parliament approved extending its Cheonghae naval unit's deployment and widening its area to waters south of Oman, closer to the Strait of Hormuz, by 215 votes to 14. The move followed months of pressure from President Trump for Seoul to contribute to US-led efforts.\n\nIran reacted angrily to the decision. The vote puts South Korean warships nearer a waterway where tankers have repeatedly been hit, raising both protection for shipping and the risk of confrontation.",
    "url": "https://www.arabnews.com/world/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-draws-iranian-ire-3018232",
    "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798581468455-e6d36316c92cd755.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-30",
+   "title": "Houthi projectile hits Jazan",
+   "note": "A projectile landed in southwest Saudi Arabia.",
+   "details": "A projectile launched by Yemen's Iran-backed Houthis landed around Al-Mawsim in Saudi Arabia's southwestern Jazan region on Wednesday, the Coalition to Support Legitimacy in Yemen said. No casualties were immediately reported.\n\nCross-border fire from Yemen has continued despite earlier truces, and Jazan, near the Yemeni border, is a frequent target. The launch adds to regional tension after recent Houthi claims against Saudi energy sites.",
+   "url": "https://www.arabnews.com/saudi-arabia/houthi-projectile-lands-in-saudi-arabias-jazan-region-coalition-says-3018322",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1791139112553-2cb3f30253866ec7.webp",
    "video_url": ""
   },
   {
@@ -228,6 +326,16 @@
   {
    "kind": "France",
    "day": "2026-12-30",
+   "title": "France targets migrant boats",
+   "note": "A new police unit will patrol the northern coast.",
+   "details": "A new French police unit will target migrant boats along the northern coast, the UK government said Wednesday, as figures showed Channel arrivals at a six-year low. France's interior ministry said the dedicated unit will work to disrupt crossings.\n\nThe Channel route remains dangerous, with small boats crossing one of the world's busiest shipping lanes. Britain has pressed France for tougher enforcement, while charities warn deterrence pushes people to riskier routes.",
+   "url": "https://www.arabnews.com/world/french-police-launch-new-unit-to-target-migrant-boats-3018323",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20260923/ec1b4dc58489-France_Britain_Migration_57818--28b64.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "France",
+   "day": "2026-12-30",
    "title": "France may intercept missiles",
    "note": "Paris is studying shooting down Russian missiles over Ukraine.",
    "details": "France is ready to study intercepting Russian missiles inside Ukrainian airspace before they reach NATO territory, Air and Space Force chief General Jerome Bellanger told Le Figaro. He cited a supersonic missile heading toward the Polish border as a case where France should feel authorised to act, while stressing rules of engagement are still being examined.\n\nThe Kremlin called the idea highly provocative and escalatory. NATO Secretary General Mark Rutte said allies have no consensus on interceptions over Ukraine, and Paris has not authorised such operations; the debate revived after Russian strikes hit Polish territory in November.",
@@ -243,6 +351,16 @@
    "details": "Brazil said on Tuesday it is studying countermeasures under its reciprocity law after the European Union suspended imports of Brazilian meat, poultry and other products. The EU halted Brazilian meat imports in early September, saying Brazil had not given sufficient guarantees that products met its standards.\n\nBrasilia's threatened restrictions on EU exports would escalate a trade dispute affecting farmers and food prices on both sides. Whether Brazil imposes the measures, and how Brussels responds, remains to be seen.",
    "url": "https://www.annahar.com/international/world/379484/البرازيل-تلوح-بإجراات-مضادة-ردا-على-قيود-الاتحاد-الأوروبي-على-وارداتها-الغذائية",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/1544351394_163_56521_0055dbd452007936bfc9_063802.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-30",
+   "title": "Iraq militia accepts order",
+   "note": "Al-Nujaba respects the decision to dismantle its brigade.",
+   "details": "The Iran-backed Al-Nujaba movement said Wednesday it respects the Iraqi prime minister's decision to integrate its brigade into formal forces, while maintaining its support for Iran. The move aligns with US pressure on Iraq to curb Iranian influence.\n\nBaghdad has been pushing armed factions under state control, a long-standing demand of Washington. Whether the brigade truly disbands, rather than rebrands, will test the government's authority over militias.",
+   "url": "https://www.arabnews.com/middle-east/iran-backed-group-says-respects-iraqs-decision-to-dismantle-brigade-3018312",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798646643851-00266b05629ce78c.JPG",
    "video_url": ""
   },
   {
@@ -273,6 +391,26 @@
    "details": "Philomena Lee, the Irish adoption rights campaigner whose search for her son inspired the Oscar-nominated film Philomena, has died aged 93, her family said. She died peacefully in St Albans, England, in the early hours of Tuesday after a short illness.\n\nLee was forced to give up her three-year-old son to Irish nuns in 1955 and spent decades searching for him. A UK law named in her honour took effect in October, protecting survivors' welfare payments.",
    "url": "https://x.com/search?q=Philomena%20Lee%20dies%2093%20lang%3Aen",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-30",
+   "title": "Somali pirates seize vessel",
+   "note": "Eight pirates hijacked a fishing boat off Puntland.",
+   "details": "Eight Somali pirates seized a fishing vessel near Durdura in Somalia's Puntland region and moved it toward the Indian Ocean, officials said Wednesday. The number of crew members and their condition were unknown.\n\nPiracy off Somalia had fallen sharply after international naval patrols, but attacks have resurfaced as patrols thinned. A hijacked vessel raises fears for shipping in the western Indian Ocean and the Gulf of Aden.",
+   "url": "https://www.arabnews.com/world/somali-pirates-hijack-a-fishing-vessel-as-piracy-resurges-3018332",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261230/34313c853247-Somalia_Piracy_6484_--d8c87.jpg",
+   "video_url": ""
+  },
+  {
+   "kind": "Death",
+   "day": "2026-12-30",
+   "title": "Keeper and baby son die",
+   "note": "Santos goalkeeper Diogenes was among four killed.",
+   "details": "Santos goalkeeper Diogenes Vinicius, 25, died in a speedboat accident in Brazil that killed four people including his infant son, the club confirmed Wednesday. Vinicius had been unaccounted for since the accident before his death was confirmed.\n\nThe deaths shocked Brazilian football, where Santos is one of the historic clubs. Authorities have not yet given full details of how the speedboat accident happened or who else was aboard.",
+   "url": "https://www.arabnews.com/football/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-in-speedboat-accident-3018319",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261230/7a346654be0f-2026-12-30T025353Z_1686288368_RC2AFJAHAOQ5_RTRMADP_3_SOCCER-BRAZIL-SAN.JPG",
    "video_url": ""
   },
   {
@@ -316,6 +454,16 @@
    "video_url": "https://video.twimg.com/amplify_video/2138024785212760064/vid/avc1/480x848/_gJdKVoItAcgH8eI.mp4?tag=29"
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-30",
+   "title": "Herzog condemns racism",
+   "note": "Israel's president denounced attacks on Arab citizens.",
+   "details": "Israeli President Isaac Herzog on Wednesday condemned the disgusting attacks that have increased in recent weeks against members of Israel's Arab minority, calling on authorities to act firmly. Rights groups say Arab Israelis face rising violence.\n\nThe attacks followed former prime minister Netanyahu's defeat and the new government's inauguration, Arab News reported. Herzog's intervention puts pressure on police to protect Arab citizens and prosecute attackers.",
+   "url": "https://www.arabnews.com/middle-east/israeli-president-condemns-racism-after-attacks-on-arab-minority-3018335",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261230/f8c6550f8873-Israel_Violence_8182--50fe8.jpg",
+   "video_url": ""
+  },
+  {
    "kind": "France",
    "day": "2026-12-30",
    "title": "2027 vote dates squeeze race",
@@ -323,6 +471,16 @@
    "details": "France's 2027 presidential election will now be held on 11 and 25 April, a week earlier than first planned, after the Elysee moved the vote on 23 December. Le Monde reports the change pulls every deadline forward, including candidate sponsorships, now due by 5 March.\n\nIt avoids a second round the day after 1 May demonstrations, but leaves an unusually long gap before the new president takes office on 14 May. Jean-Luc Melenchon criticised the change; most other politicians welcomed it.",
    "url": "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-30",
+   "title": "Syria receives 6 bodies",
+   "note": "UNDOF handed over men killed by Israel this month.",
+   "details": "Syrian authorities on Wednesday received the bodies of six people killed by the Israeli army earlier this month in southern Syria, handed over through the UN disengagement force UNDOF, security and government sources told AFP, An-Nahar reported.\n\nIsrael has carried out repeated operations in southern Syria since the fall of the previous government. The handover through UNDOF shows the UN buffer force still mediating on the Golan frontier despite the wider escalation.",
+   "url": "https://www.annahar.com/syria-news/379777/عبر-قوة-أندوف-سوريا-تتسلم-جثامين-6-أشخاص-قتلتهم-إسرائيل-مطلع-الشهر",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/112345566712_212114.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
   },
   {
@@ -346,6 +504,16 @@
    "video_url": ""
   },
   {
+   "kind": "Incident",
+   "day": "2026-12-30",
+   "title": "Israeli checkpoint in Syria",
+   "note": "Troops set up a post in Quneitra province.",
+   "details": "Israeli forces set up a temporary military checkpoint on Wednesday in Syria's Quneitra province, Syrian media reported, and troops fired shots in neighbouring Daraa province around the same time. The checkpoint was described as temporary.\n\nQuneitra sits beside the Israeli-occupied Golan Heights, where UNDOF monitors the disengagement line. Israeli incursions into southern Syria have become frequent, drawing Syrian and international criticism.",
+   "url": "https://www.arabnews.com/middle-east/israeli-troops-set-up-temporary-checkpoint-in-syrias-quneitra-syrian-media-3018331",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798656923727-c190d3ee8307521c.png",
+   "video_url": ""
+  },
+  {
    "kind": "Economy",
    "day": "2026-12-30",
    "title": "China factories shrink again",
@@ -363,6 +531,16 @@
    "details": "Russia recruited record numbers of foreign fighters to fight in Ukraine this year, more than 16,000 non-Russians, many from Asia and Latin America, the Guardian reported. Some recruits say they were misled about the roles they would serve and did not want to join a war.\n\nThe recruitment helps Moscow sustain its forces without a new domestic mobilisation. It also raises trafficking concerns, as families abroad search for relatives sent to the front.",
    "url": "https://x.com/search?q=Russia%20foreign%20fighters%20recruited%20lang%3Aen",
    "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-30",
+   "title": "Iraq breaks trafficking rings",
+   "note": "252 networks dismantled in 2026, Baghdad says.",
+   "details": "Iraq's interior ministry said Wednesday it dismantled 252 criminal networks for human trafficking and migrant smuggling during 2026, including seven cross-border networks, with 593 victims identified, An-Nahar reported.\n\nIraq is both a source and transit country for smuggling routes toward Europe. The ministry presented the figures as a year-end result, though rights groups say many victims still go uncounted and unprotected.",
+   "url": "https://www.annahar.com/arab-world/arabian-levant/379775/العراق-يفكك-252-شبكة-للاتجار-بالبشر-وتهريب-المهاجرين-في-2026",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/1822916.jpeg1_210928.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
   },
   {
@@ -388,6 +566,16 @@
   {
    "kind": "Economy",
    "day": "2026-12-30",
+   "title": "Iraq oil waste: $660m",
+   "note": "Eleven accused over a northern oilfield contract.",
+   "details": "Iraq's Federal Integrity Commission said Wednesday it found suspected corruption and waste of more than one trillion dinars, about 660 million dollars, in a contract to rehabilitate the Qayyarah oilfield between North Oil Company and a foreign firm, An-Nahar reported. Eleven people were accused.\n\nOil revenue funds most of Iraq's budget, so contract fraud directly hits public services. The case is among the largest sums named by the commission this year.",
+   "url": "https://www.annahar.com/arab-world/arabian-levant/379759/العراق-هدر-660-مليون-دولار-بشركة-نفط-وضبط-11-متهما",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/11234556676_195728.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-30",
    "title": "Damascus as Beirut backup",
    "note": "Lebanon explores using Syria's airport if Beirut's is cut off.",
    "details": "Lebanon is advancing talks with Syria on using Damascus International Airport as a backup if Beirut's Rafic Hariri International Airport cannot operate or be reached, An-Nahar reported. Talks cover counters, flight handling and capacity.\n\nThe search for alternatives follows repeated road closures by Hezbollah supporters that made reaching Beirut airport difficult. Other options include Qlayaat airport, which still needs equipment, and Cyprus, according to Public Works Minister Fayez Rasamny.",
@@ -403,6 +591,16 @@
    "details": "US Treasury Secretary Scott Bessent said early Wednesday that Iran's Revolutionary Guards use civilian aircraft as cover to move weapons, gold and Quds Force personnel, as countries tighten economic measures against Tehran. He said hundreds of Iranians were stranded in Thailand amid the chaos.\n\nWashington is coordinating with Bangkok on suspending flights, Bessent said. The accusation, not independently verified, supports the US campaign to isolate Iran's economy and its regional network.",
    "url": "https://www.annahar.com/international/iran/379453/بيسنت-الحرس-الثوري-الإيراني-يستخدم-طائرات-مدنية-لنقل-أسلحة",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/WZYRLKHZNLAMYRKYSKWTBYSNTFYBRYSBTRYKH16MRS2026RWYTRZ_002848.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-30",
+   "title": "Syria seizes Captagon haul",
+   "note": "800,000 pills found in a Daraa warehouse raid.",
+   "details": "Syrian anti-narcotics officers seized more than 800,000 Captagon pills and arrested a suspected trafficker during a warehouse raid in the eastern Daraa countryside, the Drug Enforcement Department said Wednesday.\n\nCaptagon production in Syria boomed under the previous government and flooded Gulf markets. The new authorities have pledged to dismantle the trade, and large seizures are presented as proof, though smuggling routes remain active.",
+   "url": "https://www.arabnews.com/middle-east/syria-seizes-800000-captagon-pills-in-daraa-warehouse-raid-3018317",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798648822407-493b14fbbefd2a82.jpg",
    "video_url": ""
   },
   {
@@ -423,6 +621,26 @@
    "details": "More than 100 travellers gathered at Havana's Jose Marti airport on Tuesday seeking ways to leave Cuba after flight cancellations and uncertainty over airspace reopening following the US strike. Many were foreign medical students hoping to return home, alongside Cubans living in the United States.\n\nAmerican Airlines suspended Cuba flights through 1 January, while European authorities advised avoiding Cuban airspace until 4 January. When normal travel resumes depends on security decisions in Washington and Havana.",
    "url": "https://www.annahar.com/international/world/379480/مسافرون-عالقون-في-مطار-هافانا-يبحثون-عن-سبل-المغادرة",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/TDHHRTRTTBALSHRKKWBNDYAFYSYWNFYMTRKHWSYHMRTYLDWLYFYHFNBTRYKH29DYSMBR2026AFB_045514.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-30",
+   "title": "German court backs asylum",
+   "note": "Fast-track border checks violated rights, judges ruled.",
+   "details": "Germany's top court ruled Wednesday in favour of two Somali asylum-seekers held at Frankfurt airport, finding their rights were violated by fast-track border procedures. The decision limits how far border rejections can go without proper process.\n\nGermany has tightened asylum policy under political pressure over migration. The ruling signals that courts will still enforce procedural safeguards, even as the government seeks faster returns at the border.",
+   "url": "https://www.arabnews.com/world/german-top-court-backs-asylum-seekers-over-fast-track-border-checks-3018326",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798653781894-1e6cdf9c6cfe0ca5.JPG",
+   "video_url": ""
+  },
+  {
+   "kind": "Breaking",
+   "day": "2026-12-30",
+   "title": "Hay Madi blast investigated",
+   "note": "Sabotage hypothesis leads, LBCI reported.",
+   "details": "The hypothesis of Israeli sabotage is advancing in the Hay Madi explosion in Beirut, LBCI reported Wednesday evening, with a Lebanese army team at the scene investigating. No official conclusion has been announced.\n\nAn explosion in a dense Beirut neighbourhood, blamed possibly on sabotage, would mark a serious escalation inside the capital. Residents await the army's findings to know whether the blast was an accident or an attack.",
+   "url": "https://x.com/LBCI_NEWS/status/2138339616214352063",
+   "image_url": "",
    "video_url": ""
   },
   {
@@ -468,11 +686,31 @@
   {
    "kind": "Politics",
    "day": "2026-12-30",
+   "title": "Lebanon freezes gun licences",
+   "note": "New 2027 carry permits come with stricter papers.",
+   "details": "Lebanon's defence minister, Major General Michel Menassa, issued a decision Wednesday adopting new forms for weapons-carry licences for 2027 and setting required documents, while extending the freeze on existing licences, An-Nahar reported.\n\nLebanon has many weapons outside state control, and licensing is one tool to regulate legal carry. Extending the freeze signals the state is not ready to widen civilian gun permits.",
+   "url": "https://www.annahar.com/lebanon/379753/لبنان-يمدد-تجميد-تراخيص-حمل-الأسلحة-ماذا-عن-شروط-الحصول-عليها-في-2027",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/5c8bf4214b9f4dfb88237a3498d7c745_193115.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-30",
    "title": "Syria-Israel talks to resume",
    "note": "US envoy Barrack says both sides are open to dialogue.",
    "details": "Attention is turning to a new round of Syria-Israel talks under US sponsorship after American envoy Tom Barrack said both sides had shown openness to dialogue and that Washington would join the next round, An-Nahar reported. Tel Aviv denied that security arrangements were being discussed.\n\nThe contacts follow months of Israeli strikes and incursions in southern Syria and US efforts to stabilise the new Syrian government. Any security understandings would affect Lebanon too, given the shared border and the presence of armed groups along it.",
    "url": "https://www.annahar.com/arab-world/arabian-levant/379568/براك-سوريا-وإسرائيل-أبدتا-انفتاحا-على-الحوار",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/images_115830.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": ""
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-30",
+   "title": "Ice closes Tarshish road",
+   "note": "Tarshish-Zahle road shut to all vehicles.",
+   "details": "Traffic control said Wednesday evening that the Tarshish-Zahle road was cut to all vehicles because of a layer of ice forming on the surface, LBCI reported. Drivers were urged to avoid the mountain route.\n\nThe road is a key link between the Metn and the Bekaa, and ice makes its bends especially dangerous at night. Cold weather across Lebanon's mountains has repeatedly closed high roads this winter.",
+   "url": "https://x.com/LBCI_NEWS/status/2138344669532786718",
+   "image_url": "",
    "video_url": ""
   },
   {
@@ -482,6 +720,16 @@
    "note": "Riyadh renewed support for Lebanon's security and stability.",
    "details": "President Joseph Aoun received Saudi Arabia's ambassador to Lebanon, Fahd al-Dosari, on Wednesday and discussed the situation in Lebanon in light of current developments, An-Nahar reported. The ambassador conveyed Riyadh's renewed support for Lebanon's security and stability.\n\nThe meeting came on a day of renewed Hezbollah supporter road blockades in Beirut and as UNIFIL's mandate nears its end. Saudi backing is central to Lebanon's hopes for reconstruction funding and to the government's push to assert state authority over weapons.",
    "url": "https://www.annahar.com/lebanon/379571/عون-يبحث-مع-السفير-السعودي-التطوّرات-والرياض-تجدد-دعمها-لأمن-لبنان-واستقراره",
+   "image_url": "",
+   "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-30",
+   "title": "Cuba envoy: ready to talk",
+   "note": "No talks with Washington yet, ambassador says.",
+   "details": "Cuba's ambassador to the United Nations said Wednesday that Havana held no talks with Washington before or after the US attack and remains ready to negotiate, Bloomberg reported via LBCI. He said nobody in Cuba is thinking of fleeing or surrendering.\n\nThe remarks keep a diplomatic door open days after US strikes on Havana and Cuba's cutting of ties. Whether Washington accepts talks, and on what terms, remains unclear.",
+   "url": "https://x.com/LBCI_NEWS/status/2138344352128647184",
    "image_url": "",
    "video_url": ""
   },
