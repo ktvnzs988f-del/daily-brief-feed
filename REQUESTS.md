@@ -153,3 +153,7 @@ Chart songs whose artist has a 3D-look singer figure now carry "figure_url": a l
 ## Entry 29 — Singer figures redone with new filenames (30 Dec 2026)
 
 Some singer figures from entry 28 were regenerated in a realistic style with normal body proportions, and group acts now show all members side by side in one picture. Each redone figure has a NEW filename ending in `-v2.webp` in `figures/`, and `figure_url` in music.json already points at the new files. No app change needed: keep reading `figure_url` per song exactly as in entry 28, and do not cache figure images by artist name — always use the current `figure_url` value, since a figure can be replaced under a new filename.
+
+## Entry 30 — releases.json reliability fix, no format change (30 Dec 2026)
+
+The daily Arabic-releases task was hardened after two misses: discovery now searches the same 3 days the file keeps (was yesterday/today, so late-indexed releases aged out unseen), artists weak on Apple Music get individual Anghami/Spotify/YouTube checks instead of grouped searches, featured-guest spots are searched explicitly, and known future releases are carried in the task's state until their week arrives instead of being rediscovered daily (an announced EP was lost that way). RULES.md gained a releases.json section documenting the existing format. No field, file or schedule changed: the app needs no change, notes only.
