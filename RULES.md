@@ -79,6 +79,14 @@ Rumors are titled "Rumored: …" with the source named in `details` ("per leaker
 - `image` is the song cover art link and `artist_image` is the artist picture link. Both are links only, never image files in this repo. Carry the previous links over for songs and artists already known; never overwrite a known link with "".
 - `figure_url` (optional, only on songs whose artist has a figure): link to that artist's 3D-look figure WebP in `figures/`. `figures/index.json` maps each exact artist string to its figure filename; an artist in the index keeps the same figure on every run — never regenerate or rename it, except when the user explicitly orders a regeneration; then the new figure gets a new `-v2` filename (never overwrite the old file) and `figures/index.json` plus `figure_url` are updated to it. Songs whose artist has no figure simply have no `figure_url` field; do not add it empty.
 
+## releases.json — new Arabic releases (added 30 Dec 2026)
+
+`releases`: new singles, songs, EPs and albums by the tracked Arabic artists, dated today, yesterday or the day before yesterday (Paris days), newest first. Each item has `artist`, `title`, `type` (Single|Album|EP|Song), `day`, `note`, `url` (the exact release page) and `image` (cover-art link, or `""`). A featured guest spot by a tracked artist counts, with the collaborator named in `note`. Catalogue re-uploads with a fresh date and placeholder tracks from partly released EPs do not count.
+
+`upcoming`: officially announced releases with a confirmed date in the next 7 days, soonest first, at most 10, same fields (`url` is the pre-save or announcement page). Known future releases beyond 7 days are carried in the task's own state until their week arrives; a date that slips is updated, not silently dropped.
+
+Discovery searches the same 3 days the file keeps, so a release indexed late still enters while it is inside the window. The file is under 16,000 bytes.
+
 ## paris.json
 
 - `alerts`: what was newly announced. Each has `kind`, `announced`, `day`, `time`, `title`, `venue`, `note`, `url`, `status`. `announced` is the day of the announcement and is always filled in.
