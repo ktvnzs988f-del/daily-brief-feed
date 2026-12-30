@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-29T05:58:53Z",
+  "at": "2026-12-30T05:59:05Z",
   "fun_fact": {
-    "title": "France spans twelve time zones",
-    "text": "Metropolitan France keeps Central European Time, but its overseas territories stretch the country across 12 different time zones. That is more than any other country in the world, a quiet reminder of how far French territory reaches beyond Europe.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/France-Constituent-Lands.png",
-    "source_url": "https://en.wikipedia.org/wiki/Time_in_France"
+    "title": "An April fish in France",
+    "text": "In France, an April Fools' joke on 1 April is called a poisson d'avril, literally an 'April fish'. The pranks are played on friends and family, and newspapers, radio, television and websites often join in with hoaxes of their own.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Aprilsnar_2001.png",
+    "source_url": "https://fr.wikipedia.org/wiki/Poisson_d'avril"
   },
   "hidden_gem": {
-    "name": "Pérouges",
-    "place": "Pérouges, Ain",
+    "name": "Collonges-la-Rouge",
+    "place": "Corrèze, Nouvelle-Aquitaine",
     "country": "France",
-    "text": "A medieval walled town on a small hill above the Ain plain, Pérouges keeps its cobbled lanes and stone houses in a compact, walkable centre. It sits about 30 km northeast of Lyon, making it an easy day trip by car or regional train plus a short walk.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Cit%C3%A9_m%C3%A9di%C3%A9vale_de_P%C3%A9rouges_-_Marilou_Perino.jpg",
-    "url": "https://en.wikipedia.org/wiki/P%C3%A9rouges"
+    "text": "This medieval village is built almost entirely from red sandstone, giving its lanes, towers and church a warm, rust-red glow unlike anywhere else nearby. It sits about 20 kilometres south-east of Brive-la-Gaillarde, and late spring or early autumn brings softer light and thinner crowds than midsummer.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/COLLONGE_LA_ROUGE.jpg",
+    "url": "https://en.wikipedia.org/wiki/Collonges-la-Rouge"
   },
   "unsolved_mystery": {
-    "title": "The Somerton Man",
-    "text": "On 1 December 1948, an unidentified man was found dead on the beach at Somerton Park, near Adelaide in South Australia. A scrap of paper in his pocket read tamám shud, meaning 'It is over', torn from a copy of the Rubáiyát of Omar Khayyám that later revealed indentations resembling a coded message. Researchers in 2022 proposed an identity for him, but authorities have not settled the case. His identity, cause of death, and the meaning of the apparent code remain unresolved.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/SomertonMan2.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Somerton_Man"
+    "title": "The Wow! signal",
+    "text": "On 15 August 1977, Ohio State University's Big Ear radio telescope picked up a strong, narrowband radio signal lasting about 72 seconds. It appeared to come from the direction of the constellation Sagittarius and had the hallmarks astronomers expected of a signal of extraterrestrial origin. Despite later searches, it has never been detected again. What produced it remains unknown.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Wow_signal.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Wow!_signal"
   },
   "dark_history": {
-    "title": "The Great Molasses Flood of 1919",
-    "text": "On 15 January 1919, a large storage tank in Boston's North End burst, releasing 2.3 million U.S. gallons of molasses. The wave rushed through the streets at an estimated 35 miles per hour, killing 21 people and injuring 150. Cleanup took about two weeks. For decades afterwards, residents said the area still smelled of molasses on hot summer days.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/BostonMolassesDisaster.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+    "title": "The Year Without a Summer",
+    "text": "In 1816, severe climate abnormalities cut average global temperatures by about 0.4 to 0.7 degrees Celsius. Summer temperatures in Europe were the coldest on record between 1766 and 2000. Crops failed across the Northern Hemisphere, bringing major food shortages to communities that depended on a single harvest.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/1816_summer.png",
+    "source_url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
   }
 }
