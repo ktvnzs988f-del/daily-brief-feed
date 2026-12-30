@@ -28,7 +28,9 @@ No problems.
 
 ## playstation.json
 
-No problems.
+**Check**
+
+- The End of History: no announced date. Look for the day it was first announced
 
 ## tech.json
 
