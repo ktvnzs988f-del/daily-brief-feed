@@ -1,6 +1,18 @@
 {
- "at": "2026-12-30T10:14:53Z",
+ "at": "2026-12-30T18:13:37Z",
  "shows": [
+  {
+   "show": "The Joe Rogan Experience",
+   "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/13e59eb2-03ff-11f2-af3b-df76ef63a066/image/9ab5ed4579fc5d41889982b8d236a0ff.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "latest": {
+    "title": "JRE MMA Show #192 - John Danaher & Gordon Ryan",
+    "published": "2026-12-30T18:00:00Z",
+    "duration_seconds": 10672,
+    "description": "Joe sits down with renowned jiu-jitsu practitioners and Kingsway BJJ co-founders and instructors John Danaher and Gordon Ryan.www.bjjfanatics.com/collections/instructional-videos/fighter_john-danaherwww.youtube.com/@Gordonlovesjiujitsuwww.gordonthekingryan.comwww.kingswayjiujitsu.com Perplexity: Dow…",
+    "audio_url": "https://traffic.megaphone.fm/GLT1891185557.mp3",
+    "episode_url": ""
+   }
+  },
   {
    "show": "On Purpose with Jay Shetty",
    "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/0cb56516-756e-11f1-942d-1f48449dfbbc/image/42f32e3155d4f63aa40dc3c59dc1d6e2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
@@ -10,18 +22,6 @@
     "duration_seconds": 2276,
     "description": "Jay takes four listener calls exploring the difficulty of moving on when something feels unfinished. He shares how to forgive yourself when the person you hurt has closed the door, how to recognize whether staying friends with an ex is a sign of healing or a way of holding on, and how to know when a…",
     "audio_url": "https://traffic.megaphone.fm/GLT5696515177.mp3",
-    "episode_url": ""
-   }
-  },
-  {
-   "show": "The Joe Rogan Experience",
-   "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/cb9c837a-0320-11f2-ad3c-075590be1dc5/image/4045e5f589ed07162b3c696aea4a2ad3.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "latest": {
-    "title": "#2602 - Brian Cory Dobbs",
-    "published": "2026-12-29T18:00:00Z",
-    "duration_seconds": 10553,
-    "description": "Brian Cory Dobbs is the director of the documentary \"Blue Planet Red,\" which is now available on multiple streaming platforms.www.youtube.com/@briancorydobbswww.blueplanetred.netwww.briandobbs.com Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan. Visit superpower.com/…",
-    "audio_url": "https://traffic.megaphone.fm/GLT8908141753.mp3",
     "episode_url": ""
    }
   },
@@ -65,7 +65,7 @@
    "show": "The Diary Of A CEO",
    "artwork_url": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01MAD5YT5TACK44M7EE0B2KG57/dr-anna-lembke-cover.jpg",
    "latest": {
-    "title": "Stanford Psychiatrist: How To Fix Your Dopamine in 30 Days | Dopamine Detox",
+    "title": "Dr Anna Lembke: How To Fix Your Dopamine in 30 Days | Dopamine Detox",
     "published": "2026-12-28T06:00:00Z",
     "duration_seconds": 6856,
     "description": "Why does trying harder to control every aspect of your life only leave you feeling more exhausted? Dr Anna Lembke dives into the neuroscience of radical surrender, sharing how letting go of control and healing from grief after the tragic loss of her infant son completely transformed her understandin…",
