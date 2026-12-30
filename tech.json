@@ -1,93 +1,93 @@
 {
-  "at": "2026-12-29T19:57:20Z",
+  "at": "2026-12-30T19:58:07Z",
   "posts": [
     {
-      "day": "2026-12-29",
-      "title": "Anthropic pulls Claude device scan",
-      "note": "Undisclosed test collected device data Dec 15-27",
-      "details": "Anthropic has removed an undisclosed fraud-detection test called Umber Finch from its Claude desktop app after users called it spyware. Running from December 15 to 27, it collected computer IDs, hardware serial numbers, CPU and GPU details, disk encryption status, uptime and screen-lock state, and could count keyboard actions in five seconds. Anthropic said the test covered fewer than 10 percent of Free, Pro, Max and Ultra accounts, not Team or Enterprise, did not read chats, documents or typed content, and that collected information is being deleted.",
-      "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
-      "image_url": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg",
-      "source": "MacRumors",
-      "kind": "platform",
-      "simple": "Anthropic quietly tested software in Claude that gathered details about people's computers, then removed it after complaints. It says chats were not read and the data is being deleted, so there is nothing to act on."
-    },
-    {
-      "day": "2026-12-29",
-      "title": "PlayStation data used to train AI",
-      "note": "Policy change took effect September 29, told Dec 26",
-      "details": "Sony may have used personal data automatically collected from PlayStation accounts to train its AI systems for months before telling users. A notification sent to PlayStation owners as of December 26 said the updated privacy policy allows Sony to use personal information to develop and train artificial intelligence and machine learning models. The changes were effective from September 29, 2026, meaning the permission was in place well before the December notification reached owners, according to The Verge's report on the emailed policy update.",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "day": "2026-12-30",
+      "title": "Snapchat teen limits in $500M deal",
+      "note": "90-minute daily cap for teens, plus up to $500 million to US states.",
+      "details": "Snapchat has agreed to a child safety settlement with US states that adds a 90-minute daily time limit for teenagers, nighttime restrictions, age verification and new controls over its algorithmic feed. The company says it will pay $350 million to the 39 states and territories taking part, and the total could reach $500 million if more states join. The lawsuit accused Snapchat and other social platforms of designing services that are addictive to children. The changes matter because they set concrete limits on how a major teen platform can operate, rather than relying only on parental controls.",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "source": "The Verge",
-      "kind": "platform",
-      "simple": "Sony changed its PlayStation privacy rules in September to allow personal data to train AI, but only told owners in late December. If you use PlayStation, it is worth checking the updated policy for yourself."
-    },
-    {
-      "day": "2026-12-28",
-      "title": "AirPods Pro 3 bug fills iPhone storage",
-      "note": "Repeated 18MB firmware downloads pile up on some phones",
-      "details": "A bug tied to the latest AirPods Pro 3 firmware is quietly filling iPhone storage on some devices. A malformed entry in Apple's firmware catalog makes iPhones think new firmware is continually available, so they repeatedly download and unpack the already-installed 9B47 firmware, which the AirPods reject. Each copy is 18MB, and copies can pile up faster than iOS deletes them, especially while the AirPods stay connected. One developer reported 42 copies within three hours and over a gigabyte of disk writes in 45 minutes after a restore.",
-      "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
-      "image_url": "https://images.macrumors.com/t/qcS9rkxkyqvCGkAS5iofwfyIluo=/2500x/article-new/2026/11/airpods-pro-3-green-.jpeg",
-      "source": "MacRumors",
-      "kind": "platform",
-      "simple": "Some iPhones keep downloading the same AirPods update again and again, slowly eating storage space. If your storage looks unusually full, disconnecting the AirPods may help until Apple fixes the faulty listing."
-    },
-    {
-      "day": "2026-12-28",
-      "title": "CXMT off Pentagon military list",
-      "note": "Delisting could ease Apple's memory supply options",
-      "details": "The US Department of Defense has confirmed removing Chinese memory maker CXMT from its list of Chinese military companies, a move that could matter for Apple's RAM supply during an ongoing memory shortage. Apple had campaigned for government blessing to source chips from CXMT and YMTC; buying off-the-shelf chips was allowed, but sharing controlled technical information for custom chips would need a Commerce Department export license. Apple reportedly tested CXMT DRAM for devices sold in China in July, and this month announced an $8.5 billion Micron deal for US-made memory from 2028.",
-      "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
-      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5Mac",
       "kind": "company",
-      "simple": "The US removed a Chinese memory-chip maker from a military-linked list, which could make it easier for Apple to buy its chips. Nothing changes for buyers today, but it may help supply during the memory shortage."
+      "simple": "Snapchat agreed to limit teenagers to 90 minutes a day and pay up to $500 million to settle a US child safety case. It could change how teen accounts work, but there is nothing for most users to do."
     },
     {
-      "day": "2026-12-29",
-      "title": "Rumored: iPhone 18e gets Camera Control",
-      "note": "Leaker says entry model gains dedicated camera button",
-      "details": "The iPhone 18e could be Apple's first entry-level model with the Camera Control button, per Chinese leaker Digital Chat Station via MacRumors. The leaker said on Weibo that the phone has a redesigned enclosure and appears to have gained a dedicated camera button, which Apple introduced with iPhone 16 in 2024 but omitted from the 16e and 17e. Dummy models shared earlier this month also showed a second button below the side button and a single rear camera. Apple is expected to introduce the device in spring 2027.",
-      "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
-      "image_url": "https://images.macrumors.com/t/rM2iwkHEfGCJdre7aHYKaHBMIZk=/1600x/article-new/2025/12/iPhone-16-Camera-Control.jpg",
-      "source": "MacRumors",
-      "kind": "rumor",
-      "simple": "Unconfirmed: Apple's cheaper iPhone 18e may finally get the side camera button found on pricier models. Nothing is announced yet, so treat this as a leak to watch rather than a reason to wait."
+      "day": "2026-12-30",
+      "title": "US bans death-linked betting markets",
+      "note": "New law bars prediction contracts expected to turn on a death.",
+      "details": "The White House says the president has signed legislation widening the bans on contracts offered by prediction markets registered with the Commodity Futures Trading Commission, including services such as Kalshi and Polymarket. The Death Bets Act writes specific restrictions into law and covers any contract that, when listed, is reasonably expected to be settled mainly based on the death of an individual. The regulator already had power to block wagers judged against the public interest. Supporters say the new wording closes gaps, so markets now face a clearer legal line on morbid contracts.",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
+      "kind": "company",
+      "simple": "The US signed a law stopping regulated prediction markets from offering bets that mainly depend on someone dying. It narrows what platforms like Kalshi and Polymarket can list, with nothing for ordinary users to act on."
     },
     {
-      "day": "2026-12-29",
-      "title": "Rumored: iPhone Air 2 panels split",
-      "note": "LG Display reportedly joins Samsung as panel supplier",
-      "details": "Next year's iPhone Air 2 will use OLED panels from both Samsung Display and LG Display, per Korean research firm UBI Research via MacRumors. LG is expected to make around 3 million displays a year, with supplies said to begin in January, while Apple keeps new orders low by using leftover OLED inventory from the first iPhone Air, which sold well below expectations. That suggests the successor keeps the same 6.5-inch LTPO display with 120Hz ProMotion. The Air 2 is also rumored to gain a second rear camera.",
-      "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/",
-      "image_url": "https://images.macrumors.com/t/_BM3WvQmnhsAKgHBPyn6qOWsvN4=/1958x/article-new/2025/09/iphone-air-thinness.jpg",
-      "source": "MacRumors",
-      "kind": "rumor",
-      "simple": "Unconfirmed: the next thin iPhone Air may get its screen from two suppliers instead of one, using leftover stock first. For buyers it likely means the same screen size and smoothness, with nothing to act on."
+      "day": "2026-12-30",
+      "title": "FBI probes stolen Google Gemini code",
+      "note": "Hackers took code from two Gemini 4 models; extent still unclear.",
+      "details": "The FBI is reportedly investigating a cyberattack on Google in which hackers stole code from two recently released Gemini AI models, Gemini 4 Hydrogen and Carbon. The Financial Times, citing a person familiar with the matter, reports that Google is working with the agency, while exactly what was taken remains unconfirmed. Speculation online has raised the possibility that model weights were stolen, but that has not been established. The distinction matters: weights would be far more valuable to rivals than ordinary code, so the confirmed scope will decide how serious the breach is.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
+      "kind": "company",
+      "simple": "Hackers stole code from two of Google's new Gemini AI models, and the FBI is reportedly investigating with Google. What exactly was taken is still unconfirmed, so there is nothing for users to change or do."
     },
     {
-      "day": "2026-12-29",
-      "title": "Rumored: iPhone 20 screen, purer colors",
-      "note": "Samsung M17 OLED material reportedly approved first",
-      "details": "Apple has initially approved Samsung Display's next-generation M17 OLED material set for the 20th-anniversary iPhone, per Korean outlet The Elec via MacRumors, with final panel approval expected around May or June ahead of a fall 2027 launch. M17 changes the green dopant to pair phosphorescent and fluorescent materials, which should give purer greens and a wider color range without losing efficiency. Samsung has claimed up to 96 percent coverage of the BT.2020 color standard. The report notes design and volumes are not set, so Apple's use of M17 could still change.",
-      "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/",
-      "image_url": "https://images.macrumors.com/t/28K8GzT_qW1bSru-H9LUBSEsEIQ=/2500x/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "source": "MacRumors",
-      "kind": "rumor",
-      "simple": "Unconfirmed: the anniversary iPhone due in late 2027 may use a new screen material for richer, purer colors. It is still early and plans can change, so there is nothing for buyers to do now."
+      "day": "2026-12-30",
+      "title": "Apple starts California age checks",
+      "note": "New Apple Accounts in California now face age confirmation rules.",
+      "details": "Apple has started age confirmation for new Apple Accounts created in California on or after 29 December 2026, ahead of state age assurance legislation taking effect on 1 January 2027. Adults must confirm they are 18 or older to download or buy apps rated 18+, and Apple says a user's age range is always shared with developers who request it to comply with local laws, with no option to turn that off. Children under 13 in California must use a Child Account created and managed by a parent or guardian.",
+      "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5Mac",
+      "kind": "platform",
+      "simple": "Apple now checks ages for new accounts in California, and adults must confirm they are over 18 for adult-rated apps. It shows state laws are changing how phones handle children, but users elsewhere need do nothing."
     },
     {
-      "day": "2026-12-29",
-      "title": "Rumored: Better under-display camera",
-      "note": "Second-generation version targeted for 2028 or 2029",
-      "details": "Apple is targeting 2028 or 2029 for a second-generation under-display iPhone camera, per Korean leaker yeux1122 via MacRumors, citing supply-chain sources on Naver. Apple is reportedly developing components that let more light reach the sensor while keeping the screen area above it as bright as the rest of the display, integrating optics with display parts and shrinking components to improve yields and lower costs. The iPhone Duo's current under-display camera was criticized for lacking selfie detail, at a believed 4 megapixels versus 12 on its outer display.",
-      "url": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/",
-      "image_url": "https://images.macrumors.com/t/ibfPxDKqii93dJCGFm_2Av7_Z0o=/1920x/article-new/2026/12/iphone-duo-inner-under-display-camera.png",
+      "day": "2026-12-30",
+      "title": "SK hynix spends $7B on ASML gear",
+      "note": "Chipmaker buys lithography equipment to expand its output.",
+      "details": "SK hynix will spend about $7 billion on deep ultraviolet lithography equipment from ASML, the Dutch supplier whose machines are central to making advanced chips. Bloomberg reports the purchase reflects an expansion of output as the South Korean memory chipmaker competes with domestic rival Samsung Electronics. Lithography tools print the tiny patterns on silicon wafers, so orders of this size signal where production capacity is heading. The spending matters beyond one company because memory supply affects prices and availability for phones, computers and data centres worldwide.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+      "image_url": "",
+      "source": "Bloomberg Technology",
+      "kind": "company",
+      "simple": "SK hynix will spend about $7 billion on ASML machines that help make computer memory chips. More capacity could ease chip supply over time, but there is nothing for shoppers or users to do now."
+    },
+    {
+      "day": "2026-12-30",
+      "title": "Huawei hits record $150B in sales",
+      "note": "2026 revenue reached 1 trillion yuan, a new company high.",
+      "details": "Huawei reached a new high of 1 trillion yuan, about $150 billion, in sales in 2026, according to Bloomberg. The Chinese technology company also committed to investing to overcome supply bottlenecks in the AI era, when demand for its chips is described as massive. The record shows how strongly Huawei has recovered despite years of export restrictions that limited its access to advanced foreign technology. What remains open is how much of the growth comes from AI hardware versus its phones, networks and other businesses.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+      "image_url": "",
+      "source": "Bloomberg Technology",
+      "kind": "company",
+      "simple": "Huawei says its 2026 sales reached a record 1 trillion yuan, roughly $150 billion, helped by strong AI chip demand. It shows the company keeps growing despite restrictions, with nothing for users to act on."
+    },
+    {
+      "day": "2026-12-30",
+      "title": "Rumored: Titanium iPhone 20 Pro smaller",
+      "note": "Leaker says the special edition could feel better in the hand.",
+      "details": "A titanium special edition of the iPhone 20 Pro could be slightly smaller than the aluminum-framed iPhone 18 models and feel unbeatable in the hand, per leaker Fixed Focus Digital via MacRumors. The same leaker earlier claimed the iPhone 20 Pro and Pro Max would be slightly wider than their predecessors with larger batteries, using model codes Bloomberg's Mark Gurman had linked to glass curving around all four edges. Korean reports say Apple is developing four Pro models for 2027 in two designs. None of this is confirmed by Apple.",
+      "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
+      "image_url": "https://images.macrumors.com/t/FywzQnaWyiH-guHncrSr6CrQ1XE=/2000x/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
       "source": "MacRumors",
       "kind": "rumor",
-      "simple": "Unconfirmed: Apple is working on a hidden front camera that takes sharper selfies, possibly for 2028 or 2029. Today's version is weak, so this would fix a real flaw, but nothing is announced yet."
+      "simple": "Unconfirmed: a leaker says a titanium iPhone 20 Pro edition could be slightly smaller and nicer to hold. Apple has not announced anything, so there is nothing to buy or plan around yet."
+    },
+    {
+      "day": "2026-12-30",
+      "title": "Rumored: Simpler Camera Control button",
+      "note": "iOS 27.4 beta hints future iPhones may lose touch features.",
+      "details": "The iOS 27.4 beta hints that future iPhone models could get a simpler Camera Control button, per leaker pdfu via 9to5Mac. The software now checks whether Camera Control is touch-sensitive before apps add their own controls, whereas iOS 27.3 only checked that the button exists, and an internal setting allows taking photos with a light press. That aligns with an earlier prediction that Apple would drop the touch-sensitive features, which did not happen on the iPhone 18 Pro. Which future models might change remains unknown.",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5Mac",
+      "kind": "rumor",
+      "simple": "Unconfirmed: clues in a new iOS beta suggest future iPhones may get a simpler camera button without touch controls. Nothing changes on current phones, so there is nothing for owners to do."
     }
   ]
 }
