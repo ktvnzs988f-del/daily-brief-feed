@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-29T05:56:25Z",
-  "date": "12-29",
+  "at": "2026-12-30T05:56:55Z",
+  "date": "12-30",
   "items": [
     {
-      "year": 1170,
-      "title": "Thomas Becket murdered in Canterbury Cathedral",
+      "year": 1922,
+      "title": "The Soviet Union is formally created",
       "category": "World",
-      "details": "Four knights serving King Henry II murdered Thomas Becket, Archbishop of Canterbury, inside his cathedral after a long clash over the Church's rights against royal power. The killing shocked medieval Europe, made Becket a saint and martyr, forced Henry into public penance, and turned Canterbury into one of Christendom's great pilgrimage destinations.",
-      "url": "https://en.wikipedia.org/wiki/Thomas_Becket"
+      "details": "The Declaration and Treaty on the Formation of the USSR formally created the Soviet Union, uniting several Soviet republics under a federal government centred in Moscow. The new state became the world's largest country and one of two superpowers, shaping global politics, war and ideology until its dissolution in 1991.",
+      "url": "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics"
     },
     {
-      "year": 1890,
-      "title": "Wounded Knee massacre of Lakota people",
-      "category": "World",
-      "details": "United States cavalry killed between 250 and 300 Lakota men, women and children near Wounded Knee Creek in South Dakota during an attempt to disarm their camp. Long called a battle, it is now widely recognised as a massacre and stands as a defining symbol of the violent dispossession of Native Americans.",
-      "url": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
-    },
-    {
-      "year": 1940,
-      "title": "Second Great Fire of London in the Blitz",
-      "category": "World",
-      "details": "A major Luftwaffe night raid during the Blitz set fires across London over an area larger than the Great Fire of 1666, prompting the name Second Great Fire of London. Fire watches saved St Paul's Cathedral, whose dome became an enduring image of British endurance under German bombing in the Second World War.",
-      "url": "https://en.wikipedia.org/wiki/Second_Great_Fire_of_London"
-    },
-    {
-      "year": 1959,
-      "title": "Feynman foresees nanotechnology at Caltech",
+      "year": 1924,
+      "title": "Hubble shows galaxies beyond the Milky Way",
       "category": "Science",
-      "details": "Physicist Richard Feynman gave his lecture There's Plenty of Room at the Bottom at Caltech, arguing that individual atoms could be manipulated directly to build new materials and machines. Largely unnoticed at first, the talk is now seen as a founding vision of nanotechnology, which underpins modern electronics, medicine and materials science.",
-      "url": "https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom"
+      "details": "American astronomer Edwin Hubble announced evidence that spiral nebulae such as Andromeda were separate galaxies far beyond the Milky Way, not clouds within it. The finding transformed humanity's picture of the cosmos, proving the universe was vastly larger than previously believed and founding modern extragalactic astronomy and observational cosmology.",
+      "url": "https://en.wikipedia.org/wiki/Edwin_Hubble"
+    },
+    {
+      "year": 2006,
+      "title": "Saddam Hussein is executed in Iraq",
+      "category": "World",
+      "details": "Former Iraqi president Saddam Hussein was hanged after an Iraqi tribunal convicted him of crimes against humanity for the 1982 Dujail massacre, in which 148 Shi'ites were killed. His execution closed the rule of a dictator whose wars and repression had destabilised the Middle East for decades.",
+      "url": "https://en.wikipedia.org/wiki/Execution_of_Saddam_Hussein"
     },
     {
       "year": 1920,
-      "title": "French Communists split at Tours Congress",
+      "title": "Tours Congress splits French socialism",
       "category": "France",
-      "details": "At the Tours Congress, the majority of France's socialist SFIO voted to join the Communist International, splitting the French left and creating the movement that became the French Communist Party. The division shaped French politics for decades, through the Popular Front, the Resistance, the Cold War and the long rivalry between Communists and Socialists.",
+      "details": "At the Tours Congress, held from 25 to 30 December, the majority of France's SFIO socialist party voted to join the Communist International, splitting French socialism. The break created what became the French Communist Party in 1921 and shaped left-wing politics in France for the rest of the century.",
       "url": "https://en.wikipedia.org/wiki/Tours_Congress"
+    },
+    {
+      "year": 1921,
+      "title": "Lebanese leader Rashid Karami is born",
+      "category": "Lebanon",
+      "details": "Rashid Karami, born in Tripoli into a prominent Sunni political family, became one of Lebanon's most important statesmen, serving as prime minister eight times over more than three decades, including during much of the civil war. He was assassinated in 1987 while still in office.",
+      "url": "https://en.wikipedia.org/wiki/Rashid_Karami"
     }
   ]
 }
