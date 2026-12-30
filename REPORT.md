@@ -16,9 +16,7 @@ No problems.
 
 ## paris.json
 
-**Fix**
-
-- Link does not open: `https://www.accorarena.com/fr/programmation/all-star-game-lnb-3b9c0`
+No problems.
 
 ## paris-history.json
 
