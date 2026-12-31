@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-30T05:56:55Z",
-  "date": "12-30",
+  "at": "2026-12-31T05:56:49Z",
+  "date": "12-31",
   "items": [
     {
-      "year": 1922,
-      "title": "The Soviet Union is formally created",
+      "year": 2019,
+      "title": "WHO alerted to mystery pneumonia in Wuhan",
       "category": "World",
-      "details": "The Declaration and Treaty on the Formation of the USSR formally created the Soviet Union, uniting several Soviet republics under a federal government centred in Moscow. The new state became the world's largest country and one of two superpowers, shaping global politics, war and ideology until its dissolution in 1991.",
-      "url": "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics"
+      "details": "The World Health Organization was informed of pneumonia cases of unknown cause in Wuhan, China. The illness was later identified as COVID-19, caused by the coronavirus SARS-CoV-2. Within weeks it spread worldwide, becoming a pandemic that reshaped health systems, work, travel and daily life across almost every country.",
+      "url": "https://en.wikipedia.org/wiki/COVID-19"
     },
     {
-      "year": 1924,
-      "title": "Hubble shows galaxies beyond the Milky Way",
+      "year": 1999,
+      "title": "Yeltsin resigns, Putin becomes acting president",
+      "category": "World",
+      "details": "Russian president Boris Yeltsin unexpectedly resigned, leaving prime minister Vladimir Putin as acting president and his chosen successor. The handover began Putin's long dominance of Russian politics, a tenure that has shaped Russia's relations with Europe and the wider world for more than a quarter of a century.",
+      "url": "https://en.wikipedia.org/wiki/Boris_Yeltsin"
+    },
+    {
+      "year": 1998,
+      "title": "Euro exchange rates are frozen in Europe",
+      "category": "World",
+      "details": "Exchange rates for the legacy currencies of the eurozone were frozen, fixing their values against the new euro before its launch the next day. The step locked in monetary union for participating European countries, including France, and paved the way for euro notes and coins used across much of Europe today.",
+      "url": "https://en.wikipedia.org/wiki/Euro"
+    },
+    {
+      "year": 1879,
+      "title": "Edison demonstrates electric lighting in public",
       "category": "Science",
-      "details": "American astronomer Edwin Hubble announced evidence that spiral nebulae such as Andromeda were separate galaxies far beyond the Milky Way, not clouds within it. The finding transformed humanity's picture of the cosmos, proving the universe was vastly larger than previously believed and founding modern extragalactic astronomy and observational cosmology.",
-      "url": "https://en.wikipedia.org/wiki/Edwin_Hubble"
+      "details": "Thomas Edison publicly demonstrated incandescent electric lighting for the first time at Menlo Park, New Jersey. The display showed electric light could move beyond laboratory experiment toward practical use. Edison's later work on bulbs and power distribution helped transform homes, streets, factories and cities after dark.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Edison"
     },
     {
-      "year": 2006,
-      "title": "Saddam Hussein is executed in Iraq",
-      "category": "World",
-      "details": "Former Iraqi president Saddam Hussein was hanged after an Iraqi tribunal convicted him of crimes against humanity for the 1982 Dujail massacre, in which 148 Shi'ites were killed. His execution closed the rule of a dictator whose wars and repression had destabilised the Middle East for decades.",
-      "url": "https://en.wikipedia.org/wiki/Execution_of_Saddam_Hussein"
-    },
-    {
-      "year": 1920,
-      "title": "Tours Congress splits French socialism",
+      "year": 1869,
+      "title": "Henri Matisse, master of colour, is born",
       "category": "France",
-      "details": "At the Tours Congress, held from 25 to 30 December, the majority of France's SFIO socialist party voted to join the Communist International, splitting French socialism. The break created what became the French Communist Party in 1921 and shaped left-wing politics in France for the rest of the century.",
-      "url": "https://en.wikipedia.org/wiki/Tours_Congress"
-    },
-    {
-      "year": 1921,
-      "title": "Lebanese leader Rashid Karami is born",
-      "category": "Lebanon",
-      "details": "Rashid Karami, born in Tripoli into a prominent Sunni political family, became one of Lebanon's most important statesmen, serving as prime minister eight times over more than three decades, including during much of the civil war. He was assassinated in 1987 while still in office.",
-      "url": "https://en.wikipedia.org/wiki/Rashid_Karami"
+      "details": "Henri Matisse was born in Le Cateau-Cambrésis in northern France. He became a leading figure of Fauvism and modern art, known for intense colour, fluid drawing and works such as La Danse. Alongside Picasso, he helped define the revolutionary changes in twentieth-century painting and sculpture.",
+      "url": "https://en.wikipedia.org/wiki/Henri_Matisse"
     }
   ]
 }
