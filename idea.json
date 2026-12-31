@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-30T05:59:16Z",
-  "date": "2026-12-30",
+  "at": "2026-12-31T05:59:25Z",
+  "date": "2026-12-31",
   "idea": {
-    "author": "Brené Brown",
-    "work": "Daring Greatly",
-    "title": "Vulnerability is not weakness",
+    "author": "Dostoevsky",
+    "work": "Crime and Punishment",
+    "title": "Ideas can license cruelty",
     "quote": "",
-    "paragraph": "Brené Brown argues that vulnerability is not the opposite of courage but where it begins. When we hide uncertainty, need, or failure behind armor, we may avoid embarrassment, yet we also block the honesty that lets other people know and trust us. At work, admitting 'I do not know yet' can invite help instead of silent struggle. In friendship, saying we feel lonely is riskier than joking, but it gives connection a real chance. Vulnerability does not mean sharing everything with everyone; it means choosing openness where trust is possible, rather than letting fear make every decision.",
-    "try_today": "Tell one trusted person one honest sentence you would normally hide behind a joke."
+    "paragraph": "Raskolnikov tells himself that a few extraordinary people may step over ordinary morality if their purpose is great enough, and that private theory becomes permission to murder. Dostoevsky is not warning only against one violent act; he shows how a clever idea can slowly deform conscience when it flatters our pride and excuses what we already want to do. At work or in loneliness, the danger is smaller but familiar: a story that says other people do not count, or that our pain makes any response fair. Questioning that story early protects both others and ourselves.",
+    "try_today": "Notice one excuse you are making today, and ask who it quietly leaves out."
   },
   "book": {
-    "title": "When the Body Says No",
-    "author": "Gabor Maté",
-    "about": "Gabor Maté explores how chronic stress, suppressed emotions, and the habit of always putting others first may affect the body. Drawing on patient stories and research, it is for readers curious about the mind-body link and the cost of never saying no.",
-    "rating": 3.6,
+    "title": "The Courage to Be Disliked",
+    "author": "Ichiro Kishimi & Fumitake Koga",
+    "about": "A dialogue between a philosopher and a young man introducing Alfred Adler's psychology: freedom from other people's approval, separating your tasks from theirs, and building courage through contribution. For readers who feel trapped by comparison, resentment, or the need to be liked.",
+    "rating": 3.7,
     "rating_source": "Open Library",
-    "url": "https://openlibrary.org/works/OL8299076W"
+    "url": "https://openlibrary.org/works/OL19744000W"
   }
 }
