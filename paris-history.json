@@ -1,6 +1,50 @@
 {
- "at": "2026-12-30T06:15:45Z",
+ "at": "2026-12-31T06:16:16Z",
  "items": [
+  {
+   "kind": "Event",
+   "day": "2026-12-30",
+   "time": "20:00",
+   "title": "Le Grand Palais de Glace",
+   "venue": "Grand Palais",
+   "note": "Ice rink night session, 30 December.",
+   "details": "A giant indoor ice rink installed under the glass roof of the Grand Palais, with morning, afternoon and night skating sessions. Skate hire is included and evenings turn into a dancefloor on ice with DJs. Skating beneath the 1900 nave is one of the most striking winter experiences in Paris.",
+   "genre": "Ice rink",
+   "price": "from €27",
+   "onsale": "",
+   "pick": false,
+   "url": "https://legrandpalaisdeglace.fr/en/home/",
+   "status": "On sale",
+   "section": "upcoming",
+   "archived": "2026-12-31"
+  },
+  {
+   "kind": "Sport",
+   "day": "2026-12-30",
+   "time": "20:45",
+   "title": "Paris Basketball vs Étoile Rouge",
+   "venue": "Accor Arena",
+   "note": "EuroLeague night at Bercy.",
+   "details": "Paris Basketball hosts Serbian giants Étoile Rouge de Belgrade in a EuroLeague night at the Accor Arena, the club's final match of 2026. Paris's fast, high-scoring style meets one of Europe's most passionate basketball cultures in a top-of-the-table European clash at Bercy.",
+   "genre": "Basketball",
+   "price": "from €15",
+   "onsale": "",
+   "pick": false,
+   "url": "https://orange.francebillet.com/event/paris-basketball-saison-20262027-accor-arena-22432621/?affiliate=QZZ",
+   "status": "On sale",
+   "section": "upcoming",
+   "archived": "2026-12-31"
+  },
+  {
+   "type": "Hidden gem",
+   "day": "2026-12-30",
+   "title": "Arènes de Lutèce",
+   "area": "Latin Quarter, 5th",
+   "note": "A Roman arena hidden behind 49 rue Monge, now a free public square. Go in daylight, sit on the ancient steps and watch pétanque; open 08:00-17:45 on weekdays in winter, métro Place Monge.",
+   "url": "https://www.kraaby.com/spots/1568007-les-arenes-de-lutce",
+   "section": "suggestion",
+   "archived": "2026-12-31"
+  },
   {
    "kind": "Show",
    "day": "2026-12-29",
