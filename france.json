@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-30T05:59:05Z",
+  "at": "2026-12-31T05:59:02Z",
   "fun_fact": {
-    "title": "An April fish in France",
-    "text": "In France, an April Fools' joke on 1 April is called a poisson d'avril, literally an 'April fish'. The pranks are played on friends and family, and newspapers, radio, television and websites often join in with hoaxes of their own.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Aprilsnar_2001.png",
-    "source_url": "https://fr.wikipedia.org/wiki/Poisson_d'avril"
+    "title": "Paris runs between two bookshelves",
+    "text": "The bouquinistes of Paris sell used and antiquarian books and vintage postcards from stalls along large stretches of the Seine's banks. Their presence has inspired a famous description of the river as the only one in the world that runs between two bookshelves.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg/330px-Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Bouquinistes"
   },
   "hidden_gem": {
-    "name": "Collonges-la-Rouge",
-    "place": "Corrèze, Nouvelle-Aquitaine",
-    "country": "France",
-    "text": "This medieval village is built almost entirely from red sandstone, giving its lanes, towers and church a warm, rust-red glow unlike anywhere else nearby. It sits about 20 kilometres south-east of Brive-la-Gaillarde, and late spring or early autumn brings softer light and thinner crowds than midsummer.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/COLLONGE_LA_ROUGE.jpg",
-    "url": "https://en.wikipedia.org/wiki/Collonges-la-Rouge"
+    "name": "Monschau",
+    "place": "Eifel, North Rhine-Westphalia",
+    "country": "Germany",
+    "text": "Monschau is a small resort town in the Eifel hills of western Germany, overlooked by its castle. It makes an easy day trip from Aachen, and spring or autumn suits its quiet old streets best.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Burg_Monschau_2.jpg/330px-Burg_Monschau_2.jpg",
+    "url": "https://en.wikipedia.org/wiki/Monschau"
   },
   "unsolved_mystery": {
-    "title": "The Wow! signal",
-    "text": "On 15 August 1977, Ohio State University's Big Ear radio telescope picked up a strong, narrowband radio signal lasting about 72 seconds. It appeared to come from the direction of the constellation Sagittarius and had the hallmarks astronomers expected of a signal of extraterrestrial origin. Despite later searches, it has never been detected again. What produced it remains unknown.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Wow_signal.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Wow!_signal"
+    "title": "The Mary Celeste",
+    "text": "On 4 December 1872 the merchant brigantine Mary Celeste was found adrift and deserted in the Atlantic off the Azores, a month after leaving New York for Genoa. The ship was seaworthy and well provisioned, its cargo intact and personal belongings undisturbed, but its lifeboat was missing and the last log entry was ten days old. None of those aboard was ever seen again, and no convincing explanation for their disappearance has been established.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg/330px-Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Mary_Celeste"
   },
   "dark_history": {
-    "title": "The Year Without a Summer",
-    "text": "In 1816, severe climate abnormalities cut average global temperatures by about 0.4 to 0.7 degrees Celsius. Summer temperatures in Europe were the coldest on record between 1766 and 2000. Crops failed across the Northern Hemisphere, bringing major food shortages to communities that depended on a single harvest.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/1816_summer.png",
-    "source_url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+    "title": "London's Great Stink of 1858",
+    "text": "In July and August 1858, hot weather intensified the smell of untreated waste and industrial effluent along the banks of the Thames in central London. The city's ageing sewers emptied directly into the river, and many feared the foul air spread disease. The crisis pushed authorities to accept engineer Joseph Bazalgette's plan for intercepting sewers, built from 1859 onwards.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/The_silent_highwayman.jpg/330px-The_silent_highwayman.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Great_Stink"
   }
 }
