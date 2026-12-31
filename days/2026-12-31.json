@@ -1,11 +1,32 @@
 {
- "at": "2026-12-31T19:57:34Z",
+ "at": "2026-12-31T20:00:37Z",
  "day": "2026-12-31",
  "waiting": [
-  "News",
   "AI"
  ],
  "news": [
+  {
+   "kind": "Politics",
+   "day": "2026-12-31",
+   "title": "UNIFIL mandate ends",
+   "note": "After 48 years, the UN force in south Lebanon begins withdrawing.",
+   "details": "The United Nations Interim Force in Lebanon concluded its mandate on Thursday, ending a mission that began in 1978 after Israel invaded the south. Its roughly 7,500 personnel will now draw down in an orderly withdrawal to be completed within one year, carrying out only limited tasks requested by the Security Council.\n\nSecretary-General Antonio Guterres, on his last day in office, praised the peacekeepers and called for a full cessation of hostilities and an Israeli withdrawal from north of the Blue Line. No successor force has been agreed, so the Lebanese army faces a much larger security burden in the south.",
+   "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
+   "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png",
+   "video_url": "",
+   "tag": "peacekeeping"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-31",
+   "title": "Ukraine: 3 dead in truce",
+   "note": "Ukraine counted 3,940 Russian violations in the New Year truce.",
+   "details": "Ukraine's General Staff said three civilians were killed and 11 wounded by Russian violations of the 48-hour New Year ceasefire, counting 3,940 violations by Thursday evening, including 3,142 drone strikes, 750 shelling attacks and 48 assaults. The figures could not be independently verified, and Russia accused Ukraine of violations of its own.\n\nThe pause, the second of three US-brokered holiday truces, runs until Friday night, with a third planned for Orthodox Christmas. The deaths underline how fragile the truce is, even as both sides exchange prisoners and talk of further negotiations.",
+   "url": "https://www.annahar.com/international/europe/380010/مقتل-3-مدنيين-في-أوكرانيا-جرا-انتهاكات-روسية-لهدنة-رأس-السنة",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/AFP__20261231__E3QA4G3__v5__MidRes__TopshotUkraineRussiaConflictCeasefire1_214426.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "war"
+  },
   {
    "kind": "Incident",
    "day": "2026-12-31",
@@ -27,24 +48,26 @@
    "video_url": ""
   },
   {
-   "kind": "Politics",
+   "kind": "Incident",
    "day": "2026-12-31",
-   "title": "UNIFIL mandate ends",
-   "note": "Guterres urged Israel to withdraw as the mission expires.",
-   "details": "UN Secretary-General Antonio Guterres called for a full cessation of hostilities in Lebanon and the withdrawal of Israeli forces from Lebanese territory. His appeal came as UNIFIL, the UN peacekeeping mission that has patrolled southern Lebanon since 1978, reached the end of its mandate after 48 years.\n\nThe end of the mission removes a long-standing international presence along the border at a moment of continued Israeli strikes and tension. What replaces it, and how the south will be monitored during the withdrawal period, remains a central question for Lebanon and the UN.",
-   "url": "https://www.arabnews.com/middle-east/un-chief-calls-for-israeli-withdrawal-from-lebanon-as-peacekeeping-mandate-expires-after-48-years-3018355",
+   "title": "Soldiers hurt in Beirut",
+   "note": "A grenade wounded soldiers reopening a blocked Beirut road.",
+   "details": "Lebanese soldiers were wounded, some seriously, when a grenade was thrown at them on Bliss Street in Beirut as the army worked to reopen roads blocked by protesters on New Year's Eve. Hezbollah supporters had again cut routes around the central bank, Hamra and other intersections, and the army later reopened several roads, including in Kfarshima.\n\nThe protests have run since 1 December against the government's disarmament push and its referral of an explosives case to a top court. The clashes show how quickly the standoff can turn violent, even on a holiday night under exceptional security measures.",
+   "url": "https://x.com/LBCI_NEWS/status/2138715018594074714",
    "image_url": "",
-   "video_url": ""
+   "video_url": "",
+   "tag": "protest"
   },
   {
-   "kind": "World",
-   "day": "2026-12-30",
-   "title": "Ukraine truce begins",
-   "note": "A New Year ceasefire between Ukraine and Russia took effect.",
-   "details": "A New Year ceasefire between Ukraine and Russia took effect on Wednesday night, LBCI reported, shortly after a huge missile and drone attack on Ukraine in the hours before the truce began. The pause follows a large prisoner exchange between the two sides.\n\nPrevious holiday truces have been fragile, and it is not yet known how long this one will hold or whether both sides will fully respect it. Even a short halt matters for civilians facing winter strikes on energy infrastructure, but it does not by itself signal a wider settlement.",
-   "url": "https://x.com/LBCI_NEWS/status/2138396263129264450",
+   "kind": "France",
+   "day": "2026-12-31",
+   "title": "Macron's final wishes",
+   "note": "In his last New Year address, he admitted failures on pensions.",
+   "details": "Emmanuel Macron delivered his tenth and final New Year address on Thursday evening, closing two terms that the Constitution bars him from renewing in 2027. He defended his record on defence, jobs and apprenticeships, but admitted he had not convinced the French that they needed to work longer to protect pensions.\n\nHis three wishes for 2027 were unity, peace and resistance, with continued support for Ukraine and a call to protect the presidential vote from interference. He also confirmed he wants social networks banned for under-15s from 1 April, after a parliamentary debate in January.",
+   "url": "https://politique-francaise.fr/derniers-voeux-macron-bilan/",
    "image_url": "",
-   "video_url": ""
+   "video_url": "",
+   "tag": "france"
   },
   {
    "kind": "Economy",
@@ -65,6 +88,17 @@
    "url": "https://www.annahar.com/economy/379816/النفط-يرتفع-24-بعد-هجمات-جديدة-لجماعة-الحوثي-على-السعودية",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/SWRMLTQTBLAQMRLSTNAYTDHHRDKHNYTSADMNMNSHANFTYFYMNTQJZNBLSAWDYFY26YWLYW2026RWYTRZ_042736.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-31",
+   "title": "Gaza deadline set for April",
+   "note": "Israel gave the Board of Peace until mid-April to disarm Hamas.",
+   "details": "Israel has set a mid-April deadline for the Board of Peace to disarm Hamas in Gaza, warning that military action could follow if disarmament is not achieved, Arab News reported. The deadline turns an earlier threat into a dated test for the body overseeing Gaza's transition.\n\nHamas has resisted giving up its weapons, and no agreed mechanism for disarmament has been announced. If April passes without progress, Israel says it may act itself, which would put the ceasefire and Gaza's fragile calm at serious risk again.",
+   "url": "https://www.arabnews.com/middle-east/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza-3018442",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261231/cc5c96c19a0a-APTOPIX_Israel_Palestinians_Gaza_New_Year_973_6--53414.jpg",
+   "video_url": "",
+   "tag": "war"
   },
   {
    "kind": "France",
@@ -89,6 +123,17 @@
   {
    "kind": "World",
    "day": "2026-12-31",
+   "title": "1,400 prisoners swapped",
+   "note": "Russia and Ukraine exchanged 1,400 prisoners over two days.",
+   "details": "Russia and Ukraine completed a two-day prisoner exchange of 1,400 people, 700 released by each side, through Emirati and American mediation, An-Nahar reported. The swap took place alongside the New Year ceasefire and brings the number returned this month to more than 3,400, according to earlier reporting.\n\nPrisoner exchanges remain one of the few areas where the two sides still cooperate, even while accusing each other of breaking the truce. For the families involved, the returns are the most tangible result of the holiday pause, whatever happens to wider peace talks.",
+   "url": "https://www.annahar.com/arab-world/arabian-gulf/379989/وساطة-إماراتية-أميركية-بين-روسيا-وأوكرانيا-تبادل-1400-أسير-خلال-يومين",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/uub0a5w01ka1jzmpn_181602.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "war"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-31",
    "title": "700 prisoners exchanged",
    "note": "Russia and Ukraine swapped 700 prisoners over two days.",
    "details": "Russia and Ukraine exchanged 700 prisoners of war over two days with American mediation, An-Nahar reported, with Russia saying 350 were swapped from each side in the latest round. The exchange took place during the New Year ceasefire.\n\nPrisoner swaps are among the few areas where the two sides still cooperate, and they bring relief to hundreds of families. They do not, however, settle the wider war or guarantee the truce will hold.",
@@ -105,6 +150,17 @@
    "url": "https://www.annahar.com/international/united-states/379846/ماذا-كشفت-الاستخبارات-الأميركية-عن-صواريخ-كوبا",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/35cfd4b114704fbc94b9e8edd4e8375d_080224.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-31",
+   "title": "Trump undecided on Iran",
+   "note": "Trump reviewed options on Iran but took no decision, officials said.",
+   "details": "President Donald Trump reviewed options for resuming war against Iran but has not decided, two American officials familiar with the meeting told reporters, according to An-Nahar. Tehran has warned that any new American attack would threaten the whole region.\n\nThe indecision leaves a tense standoff in place at the start of 2027, with Iran, Israel and Gulf states all watching Washington's next move. A renewed strike could widen the conflict quickly, while a pause keeps diplomacy, however fragile, still possible.",
+   "url": "https://www.annahar.com/international/united-states/379999/دونالد-ترامب-عن-استئناف-الحرب-على-إيران-لم-نتخذ-قرارا-بعد",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/IDUXMBTS5RK2JG4PH4RFXKEAZI_201727.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "diplomacy"
   },
   {
    "kind": "Politics",
@@ -149,6 +205,17 @@
   {
    "kind": "Politics",
    "day": "2026-12-31",
+   "title": "Cuba seeks dialogue with US",
+   "note": "Havana called for respectful dialogue after the US strike.",
+   "details": "Cuban President Miguel Diaz-Canel called for respectful dialogue with the United States after an American strike on a naval shipyard in Havana, saying differences should be addressed through dialogue based on international law. Separately, American intelligence has not found that Cuba is developing the missiles cited by President Trump, sources said.\n\nThe two reports pull in opposite directions: Havana offering talks while Washington's own intelligence undercuts part of the case for pressure. Whether dialogue actually begins will decide if this crisis cools or deepens in the first weeks of 2027.",
+   "url": "https://www.arabnews.com/world/cuba-leader-calls-for-respectful-dialogue-after-us-strike-3018447",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261230/39187a640b62-2026-12-30T165300Z_354081052_RC2AQKA1PCG8_RTRMADP_3_CUBA-CRISIS-PEOPLE.JPG",
+   "video_url": "",
+   "tag": "diplomacy"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-31",
    "title": "Port blast: officers charged",
    "note": "The army pledged full cooperation with the Beirut inquiry.",
    "details": "After officers were charged in the Beirut port explosion case, the Lebanese army said it fully cooperates with the investigation. Army command also stressed respect for judicial independence and urged that judgments not be prejudged or the military institution targeted.\n\nThe 2020 blast killed more than 200 people and the inquiry has repeatedly stalled amid political disputes. New charges revive hopes of accountability, but victims' families have seen progress reversed before, so the next judicial steps matter.",
@@ -165,6 +232,17 @@
    "url": "https://www.arabnews.com/world/ukrainian-drone-attack-kills-18-in-russias-border-kursk-region-governor-says-3018343",
    "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261230/9dbb5f666e66-Russia_Ukraine_97981--0543b.jpg",
    "video_url": ""
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-31",
+   "title": "Pakistan clashes kill 68",
+   "note": "45 militants and 23 soldiers died in two separate clashes.",
+   "details": "Pakistan said 45 militants and 23 soldiers were killed in two separate clashes, one in Balochistan province in the southwest and another in Khyber Pakhtunkhwa in the northwest, An-Nahar reported. The toll is among the heaviest reported in a single day in recent fighting.\n\nBoth provinces have long faced insurgent violence, and attacks on security forces have risen in recent years. The deaths underline the scale of the challenge facing Islamabad as it tries to contain armed groups on two fronts at once.",
+   "url": "https://www.annahar.com/international/world/379997/باكستان-تعلن-مقتل-45-مسلحا-و23-جنديا-في-اشتباكين-منفصلين",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/1931847.jpeg_191954.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "war"
   },
   {
    "kind": "France",
@@ -197,6 +275,17 @@
    "video_url": ""
   },
   {
+   "kind": "France",
+   "day": "2026-12-31",
+   "title": "ID site offline till Monday",
+   "note": "France's ID services stay shut after a data breach, until Monday.",
+   "details": "France's identity agency kept its online services shut after a data breach, with the shutdown now expected to last until Monday, An-Nahar reported, citing the intrusion that suspended driving licence and ID card requests. The prime minister warned of rising AI-driven cyberattacks.\n\nFor anyone in France needing a licence or identity document renewed, the outage means waiting until next week and watching for official guidance. It also raises fresh questions about how well public services are protected against increasingly sophisticated attacks.",
+   "url": "https://www.arabnews.com/world/france-id-card-website-offline-after-data-breach-ministry-3018438",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798733960562-d9854eed4ca5f670.png",
+   "video_url": "",
+   "tag": "france"
+  },
+  {
    "kind": "Economy",
    "day": "2026-12-31",
    "title": "Lebanon GDP shrinks 8%",
@@ -205,6 +294,17 @@
    "url": "https://levant.today/economy-finance/lebanons-central-bank-puts-2026-economic-contraction-at-8-amid-war",
    "image_url": "https://levant.today/social/965.jpg?t=link",
    "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-31",
+   "title": "Rwanda deepens Congo role",
+   "note": "A UN report says Rwanda deepened its role in Congo's conflict.",
+   "details": "Rwanda has deepened its role in the conflict in eastern Congo despite a peace push, according to a United Nations report cited by Arab News. The finding adds to long-running accusations that Kigali backs armed groups across its border, which Rwanda denies.\n\nEastern Congo's war has displaced millions and repeatedly drawn in neighbours. A UN report pointing to a deeper Rwandan role makes the current peace effort harder to sustain and raises pressure on mediators to address outside involvement, not only the fighting itself.",
+   "url": "https://www.arabnews.com/world/rwanda-deepens-role-in-congo-conflict-despite-peace-push-un-report-says-3018449",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798745724151-20b3aaf3cfca713e.jpg",
+   "video_url": "",
+   "tag": "war"
   },
   {
    "kind": "Politics",
@@ -227,14 +327,15 @@
    "video_url": ""
   },
   {
-   "kind": "World",
+   "kind": "Politics",
    "day": "2026-12-31",
-   "title": "Gaza faces new deadline",
-   "note": "Israel threatened action to disarm Hamas in Gaza.",
-   "details": "Gaza faces a new deadline as Israel threatens to move to disarm Hamas, An-Nahar reported. The exact terms and timing were not fully detailed in the report seen, and Hamas had not accepted disarmament.\n\nA deadline raises the risk of renewed large-scale fighting after immense civilian losses. Whether mediators can turn the ultimatum into a negotiated arrangement will decide if Gaza enters 2027 with a pause or another escalation.",
-   "url": "https://www.annahar.com/arab-world/arabian-levant/379957/غزة-أمام-مهلة-جديدة-إسرائيل-تلوح-بالتحرك-لنزع-سلاح-حماس",
-   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/Q6PVW5PAFJJYJNVEW4KFH5BEJU_153643_large1_094415_large_151020_large_140400.webp?width=1416&height=805&mode=crop&scale=both",
-   "video_url": ""
+   "title": "Hunger strike in Israel",
+   "note": "A detained Palestinian American began a hunger strike in Israel.",
+   "details": "A Palestinian American detained in Israel has begun a hunger strike calling for his release ahead of a court hearing, his family said. The Israeli embassy describes him as linked to a terrorist organization, a claim his family disputes.\n\nHunger strikes by detainees often become a test of both medical care in custody and the evidence behind a detention. His American citizenship also draws Washington into the case, adding diplomatic pressure as the hearing approaches.",
+   "url": "https://www.arabnews.com/world/palestinian-us-citizen-detained-by-israel-begins-hunger-strike-family-says-3018450",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798746735327-7fc86367572a25a1.png",
+   "video_url": "",
+   "tag": "justice"
   },
   {
    "kind": "France",
@@ -245,6 +346,17 @@
    "url": "https://www.tameteo.com/actualites/previsions/bombe-meteo-la-tempete-eric-va-frapper-la-france-6-departements-sont-pour-l-instant-places-en-vigilance-orange.html",
    "image_url": "https://services.meteored.com/img/article/bombe-meteo-la-tempete-eric-va-frapper-la-france-6-departements-sont-pour-l-instant-places-en-vigilance-orange-1798694834355_1280.jpg",
    "video_url": ""
+  },
+  {
+   "kind": "Incident",
+   "day": "2026-12-31",
+   "title": "Driver shot at Ben Gurion",
+   "note": "Security shot a driver who tried to breach an airport checkpoint.",
+   "details": "Israeli security forces shot and wounded a driver who tried to breach checkpoint security at Ben Gurion Airport, Arab News reported. The suspect, an Israeli citizen, was injured in the confrontation, and the airport's security procedures came under immediate scrutiny.\n\nBen Gurion is Israel's main international gateway, so any breach attempt triggers a major response even when it ends quickly. Investigators will need to establish the driver's motive, which had not been announced in the first reports.",
+   "url": "https://www.arabnews.com/middle-east/driver-shot-after-trying-to-breach-israels-ben-gurion-airport-security-3018436",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798730902810-96c4b66a72d7ec1d.jpg",
+   "video_url": "",
+   "tag": "world"
   },
   {
    "kind": "Politics",
@@ -269,6 +381,17 @@
   {
    "kind": "World",
    "day": "2026-12-31",
+   "title": "Migrants rescued off Libya",
+   "note": "Libya's Red Crescent rescued Sudanese migrants after deaths at sea.",
+   "details": "The Libyan Red Crescent rescued Sudanese migrants after a deadly incident at sea off Libya's coast, with deaths and injuries reported among those aboard. Survivors were in critical condition from drowning risks and exposure to gasoline, Arab News reported.\n\nThe central Mediterranean remains one of the world's deadliest migration routes, and Sudanese fleeing war at home are increasingly among those attempting it. Each rescue also highlights how few safe, legal routes exist for people trying to reach Europe.",
+   "url": "https://www.arabnews.com/middle-east/libyan-red-crescent-rescues-sudanese-migrants-after-deadly-incident-at-sea-3018431",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798729941889-d89b668d43398a40.jpg",
+   "video_url": "",
+   "tag": "aid"
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-31",
    "title": "Sudan shelling kills scores",
    "note": "Ethiopia said Sudanese shelling killed scores of civilians.",
    "details": "Ethiopia said shelling from Sudan killed scores of civilians in a border town, in a sign of Sudan's war spilling across frontiers. The exact toll and responsibility were not independently confirmed in the report seen.\n\nSudan's conflict has already displaced millions and strained neighbours. Cross-border shelling risks drawing Ethiopia deeper in and worsening a humanitarian crisis that receives far less attention than other wars.",
@@ -285,6 +408,17 @@
    "url": "https://www.arabnews.com/middle-east/a-defiant-netanyahu-draws-accusations-of-incitement-with-campaign-against-his-rival-3018366",
    "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261230/3226dc956400-2026-12-30T131043Z_562977284_RC23LOA91JFY_RTRMADP_3_ISRAEL-PROTESTS.JPG",
    "video_url": ""
+  },
+  {
+   "kind": "World",
+   "day": "2026-12-31",
+   "title": "Yemen repels Houthi attack",
+   "note": "Yemeni forces said they repelled a Houthi attack in Taiz.",
+   "details": "Yemeni forces said they repelled a Houthi attack in Taiz and reported 764 strikes during the fighting, Arab News reported. Taiz, a major city long divided by front lines, remains one of the most contested places in Yemen's war.\n\nThe scale of fire reported suggests neither side is close to a lasting calm, despite periodic ceasefire efforts. For civilians in Taiz, renewed clashes mean more risk in a city already strained by years of siege-like conditions and shortages.",
+   "url": "https://www.arabnews.com/middle-east/yemeni-forces-say-they-repelled-houthi-attack-in-taiz-report-764-strikes-3018423",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798725438929-2f7daad8b372badc.png",
+   "video_url": "",
+   "tag": "war"
   },
   {
    "kind": "World",
@@ -309,6 +443,17 @@
   {
    "kind": "Politics",
    "day": "2026-12-31",
+   "title": "Officers quizzed on shields",
+   "note": "Three officers were questioned over human shield allegations.",
+   "details": "Israeli authorities interrogated three army officers over allegations that Palestinian civilians were used as human shields during the Gaza conflict, Arab News reported. The officers are accused of endangering civilians by forcing them into dangerous military tasks.\n\nUsing civilians as shields is prohibited under international humanitarian law. Whether the questioning leads to charges will be watched closely, as accountability cases from the Gaza war remain rare and politically sensitive inside Israel and abroad.",
+   "url": "https://www.arabnews.com/middle-east/israeli-army-officers-questioned-over-gaza-human-shield-allegations-3018428",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261229/f418659e1c2b-2026-12-29T170438Z_797342166_RC2QHPAPIYZY_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG",
+   "video_url": "",
+   "tag": "justice"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-31",
    "title": "Turkey drops Russian S-400",
    "note": "Washington welcomed the move as Ankara seeks sanctions relief.",
    "details": "Turkey has given up its Russian S-400 air defence systems and wants the United States to end sanctions as soon as possible, Arab News reported, while Washington welcomed Ankara abandoning the Russian system, LBCI said. The S-400 purchase had long poisoned US-Turkish defence ties.\n\nIf sanctions are lifted, Turkey could regain access to American programmes and NATO cooperation would ease. The move also signals Ankara distancing itself from Moscow on a sensitive military file.",
@@ -325,6 +470,17 @@
    "url": "https://www.annahar.com/international/united-states/379817/ترامب-يحظر-تحويل-الأموال-إلى-الصومال-لـحماية-الأمن-القومي",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/LRYSLAMYRKYDWNLDTRMBFY29DYSMBR2026AFB_044655.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-31",
+   "title": "Israel to cut Lebanon troops",
+   "note": "Channel 12 said Israel will reduce forces on Lebanon's border.",
+   "details": "Israel's Channel 12 reported that the Israeli army will reduce its forces along the Lebanese border during 2027, An-Nahar said. The report comes as UNIFIL ends its mandate and begins a year-long withdrawal from the south.\n\nIf carried out, a smaller Israeli deployment could lower the risk of clashes along the Blue Line, but it would also leave the Lebanese army carrying more responsibility sooner. The report has not been presented as an official announcement, so its scale and timing remain to be confirmed.",
+   "url": "https://www.annahar.com/lebanon/379991/القناة-12-الجيش-الإسرائيلي-سيقلص-قواته-على-الحدود-اللبنانية-في-2027",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/AFP__20260609__B6HN3TM__v1__MidRes__IsraelUsLebanonIranWar_182429.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "lebanon"
   },
   {
    "kind": "France",
@@ -347,6 +503,17 @@
    "video_url": ""
   },
   {
+   "kind": "Politics",
+   "day": "2026-12-31",
+   "title": "Salam vows to save Lebanon",
+   "note": "PM Salam promised no retreat on reform or sovereignty in 2027.",
+   "details": "Prime Minister Nawaf Salam sent New Year greetings to the Lebanese promising to continue his government's course, saying there would be no retreat from completing reform or restoring sovereignty, which he called two linked paths. President Joseph Aoun separately urged unity and faith, LBCI reported.\n\nThe messages set the tone for a difficult 2027, with UNIFIL withdrawing, Hezbollah protesting disarmament in the streets, and the economy still fragile. Whether the government can deliver reform while restoring state authority is the central question of the year ahead.",
+   "url": "https://www.annahar.com/lebanon/379985/رسالة-تهنئة-من-سلام-إلى-اللبنانيين-وعد-بأنني-مستمر-في-هذه-المسيرة",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/921743.jpeg_173604.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "lebanon"
+  },
+  {
    "kind": "France",
    "day": "2026-12-31",
    "title": "93,000 police for New Year",
@@ -367,6 +534,17 @@
    "video_url": ""
   },
   {
+   "kind": "World",
+   "day": "2026-12-31",
+   "title": "Cuba frees dissident",
+   "note": "Cuba released Manuel Cuesta Morua under house arrest, reports said.",
+   "details": "Cuba released prominent dissident Manuel Cuesta Morua after he was arrested following the American strike on Havana's port, imposing a fine and house arrest, An-Nahar reported. His detention had drawn criticism from rights groups watching how Havana responds to the crisis.\n\nReleasing him, even under restrictions, slightly eases one source of tension while Cuba calls for dialogue with Washington. It does not end the pressure on dissidents, but it shows Havana calibrating its response as it seeks talks rather than escalation.",
+   "url": "https://www.annahar.com/international/379981/كوبا-تفرج-عن-معارض-بارز-اعتقل-عقب-الهجوم-الأميركي",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/AFP__20261231__E3QD2KE__v1__MidRes__FilesCubaUsConflictAttackAftermath_162336.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "politics"
+  },
+  {
    "kind": "Economy",
    "day": "2026-12-31",
    "title": "Lebanon ends 2026 balanced",
@@ -385,6 +563,17 @@
    "url": "https://x.com/LBCI_NEWS/status/2138519234988945548",
    "image_url": "",
    "video_url": ""
+  },
+  {
+   "kind": "Economy",
+   "day": "2026-12-31",
+   "title": "Israel revives corridor plan",
+   "note": "Israel aims to revive the India-Middle East-Europe corridor.",
+   "details": "Israel aims to revive the India-Middle East-Europe economic corridor plan, Arab News reported, returning to a project meant to link India to Europe through Gulf states and Israeli ports. The corridor was announced with American backing before regional war froze momentum.\n\nReviving it would require calmer politics across the region, including progress on Gaza and relations with Saudi Arabia. If it moves, the corridor could reshape trade routes; for now it remains an ambition whose conditions are not yet in place.",
+   "url": "https://www.arabnews.com/middle-east/israel-aims-to-revive-india-middle-east-europe-economic-corridor-plan-3018430",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261227/c4f196454bfd-Israel_Politics_97319--c8dff.jpg",
+   "video_url": "",
+   "tag": "economy"
   },
   {
    "kind": "Politics",
@@ -409,6 +598,17 @@
   {
    "kind": "Politics",
    "day": "2026-12-31",
+   "title": "Red Sea mines accusation",
+   "note": "The coalition accused the Houthis of planting mines in the Red Sea.",
+   "details": "The Saudi-led coalition accused the Houthis of planting mines in the Red Sea, Arab News reported, adding a new danger for shipping already threatened by missile and drone attacks. Mines are harder to detect and can endanger civilian vessels long after they are laid.\n\nThe Red Sea carries a large share of world trade between Asia and Europe. Any confirmed mining would raise insurance costs, push more ships around Africa, and increase pressure for an international response to keep the route open.",
+   "url": "https://www.arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-mines-in-red-sea-3018425",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1791192471184-8081fa29f7b649dd.webp",
+   "video_url": "",
+   "tag": "war"
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-31",
    "title": "Salam signs ISF promotions",
    "note": "One name was excluded over a moral reservation, he said.",
    "details": "Prime Minister Nawaf Salam said he signed decrees promoting Internal Security Forces officers, except for one name excluded because of a moral reservation, contrary to what some had tried to promote. The statement sought to end speculation around the promotions file.\n\nSecurity appointments are politically sensitive in Lebanon, especially during protests and a tense New Year period. Salam's public explanation is an attempt to show the process was not blocked for sectarian or political bargaining.",
@@ -425,6 +625,17 @@
    "url": "https://www.arabnews.com/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day-3018336",
    "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261230/5460cef80a02-Greece_Social_Media_Ban_62_42--43812.jpg",
    "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-31",
+   "title": "Syria: 25 years for looting",
+   "note": "Syria threatened up to 25 years for illegal antiquities digging.",
+   "details": "Syria threatened prison terms of up to 25 years for illegal excavation of antiquities, Arab News reported, in a tougher stance against looting of the country's archaeological heritage. Years of war left many sites unguarded and fed a black market in stolen objects.\n\nSyria holds some of the region's richest ancient sites, and losses during the war were extensive. Heavy penalties signal intent, but protecting remote sites will depend on enforcement and on tracking objects already smuggled abroad.",
+   "url": "https://www.arabnews.com/middle-east/syria-threatens-up-to-25-years-in-prison-for-illegal-antiquities-excavation-3018421",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798723899924-24bc36292ea19852.JPG",
+   "video_url": "",
+   "tag": "archaeology"
   },
   {
    "kind": "France",
@@ -445,6 +656,17 @@
    "url": "https://www.arabnews.com/world/37-extreme-heat-related-deaths-recorded-in-northwest-argentina-over-christmas-3018349",
    "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261225/46aa2736ed63-2026-12-25T215917Z_193266621_RC21FPAEA5G2_RTRMADP_3_ARGENTINA-WEATHER.JPG",
    "video_url": ""
+  },
+  {
+   "kind": "Sport",
+   "day": "2026-12-31",
+   "title": "Hamdallah tops Saudi scorers",
+   "note": "Hamdallah became the Saudi league's all-time top scorer, on 162.",
+   "details": "Moroccan striker Abderrazak Hamdallah moved alone to the top of the Saudi Pro League's all-time scoring list with 162 goals, passing Syrian striker Omar Al Somah, An-Nahar reported. The record caps years as one of the league's most consistent finishers.\n\nFor Arab football fans, the milestone is a notable one in a league now filled with global stars. Hamdallah reaching the record ahead of newer, bigger-name signings underlines how long he has performed at the top level in Saudi Arabia.",
+   "url": "https://www.annahar.com/sports/380008/عبد-الرزاق-حمدالله-ينفرد-بصدارة-الهدافين-التاريخيين-للدوري-السعودي",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/Ha4125pW0AAI0NJ_212124.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "sport"
   },
   {
    "kind": "World",
@@ -477,6 +699,17 @@
    "video_url": ""
   },
   {
+   "kind": "Economy",
+   "day": "2026-12-31",
+   "title": "Egypt revamps Pyramid St",
+   "note": "Egypt launched a plan to develop Pyramid Street in Giza.",
+   "details": "Egypt launched a plan to develop Pyramid Street in Giza alongside the fourth metro line, aiming to improve transport and tourism and support urban and economic development in Giza and Cairo, An-Nahar reported. The street is a main approach to the pyramids area.\n\nBetter transport to one of the world's most visited archaeological zones could ease chronic congestion for residents and visitors alike. The test will be whether the works protect the area's heritage while actually improving daily movement through Giza.",
+   "url": "https://www.annahar.com/economy/379634/مصر-تطلق-خطة-لتطوير-شارع-الهرم-كيف-تعيد-رسم-دوره-في-خريطة-النقل-والسياحة",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/JTMARYSLWZRWWZYRLNQLLBHTHKHTLTTWYRWAKHRLMSTJDTMJLSLWZR_142208.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "economy"
+  },
+  {
    "kind": "Incident",
    "day": "2026-12-31",
    "title": "Army arrests 37 for holidays",
@@ -485,6 +718,17 @@
    "url": "https://x.com/LBCI_NEWS/status/2138624257848713605",
    "image_url": "https://cdn4.telesco.pe/file/gtPyx0g0jDex95jKDN-idtKeIzMmvgKvstK4aIfrD3Oz6qdgiosnHYtUsJR9EPaI5eY_Y6nFl26sHfQfmyeKAdMLTc1qmIh5MF0gyu9YBp1xtWvwwnzCPem_ubBqUd7dMGxybAycTn-wn60VTlSWjKuVcpO-vckcadPmIXfzn5o7QVkjO4J1djPsz6wSf7Yq0XONLCPwRq2bq7vJGMHsjRdz0gFc51q5oRBFNnxj1vrDv5t_5P8QKQwj6sKPz01eXhgVNt1vondhTdtkdgaT9fFdrKQXSh8ThGB3EeVnurbSYNknSLytkErAv_AQawoqFtCYE03uFIP7ljhH1X1tfQ.jpg",
    "video_url": ""
+  },
+  {
+   "kind": "Politics",
+   "day": "2026-12-31",
+   "title": "Iran foils arms network",
+   "note": "Iran said it foiled a Mossad-linked weapons network, LBCI reported.",
+   "details": "Iranian television said authorities foiled and dismantled a weapons distribution network linked to Mossad before it could carry out a mission to move and distribute arms inside the country, LBCI reported. Border guards separately said they dismantled an arms-smuggling gang in Sistan and Baluchestan province.\n\nThe announcements come while Tehran warns against any new American attack and accuses Israel of covert operations on its soil. The claims could not be independently verified, but they add to the atmosphere of confrontation at the start of 2027.",
+   "url": "https://x.com/LBCI_NEWS/status/2138713396732211362",
+   "image_url": "",
+   "video_url": "",
+   "tag": "war"
   },
   {
    "kind": "Trending",
