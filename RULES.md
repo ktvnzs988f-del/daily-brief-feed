@@ -39,6 +39,15 @@ Every item of `items` and every post of `posts` also has `details`. It is requir
 - Tech: what is new, what it changes for people who use it, and what is still open.
 - `title` and `note` stay as they are now.
 
+## Picture tags (added 31 Dec 2026)
+
+The app has its own pictures. Every item of `news.json` `items`, `ai.json` `posts`, `tech.json` `posts`, `insights.json` `items`, and every event of `paris.json` `alerts` and `upcoming` has a `tag`: one word from the list below that says which picture fits. It is a word, not a picture field: events still carry no picture. Choose by what the item is about, not by a word it happens to contain. When none fits, use `""`. Never invent a word.
+
+- news.json: `war`, `lebanon`, `justice`, `diplomacy`, `politics`, `economy`, `france`, `world`, `transport`, `energy`, `protest`, `disaster`, `avalanche`, `aid`, `storm`, `fire`, `peacekeeping`, `death`, `culture`, `health`, `science`, `archaeology`, `chip`, `sport`
+- ai.json and insights.json: `newmodel`, `coding`, `assistant`, `voice`, `imagevideo`, `research`, `safety`, `business`, `life` (shopping, food, travel, errands), `games`
+- tech.json: `phone`, `device` (computer, tablet, watch, earphones, glasses), `software`, `security`, `law`, `deal`, `vehicle` (cars, drones, rockets), `social` (social networks, games, children online), `chip`, `launch`, `company`
+- paris.json: `standup`, `show`, `circus`, `dance`, `opera`, `oud`, `pop`, `rock`, `rap` (rap and electronic), `piano` (classical and orchestra), `worldmusic`, `music`, `filmconcert`, `cinema`, `party`, `fireworks`, `christmas`, `christmasmarket`, `carols`, `market`, `food`, `museum`, `exhibition`, `walk`, `gem`, `football`, `basketball`, `handball`, `rugby`, `tennis`, `running`, `fitness`, `sport`, `event` (anything else)
+
 ## news.json
 
 `items`: at most 25, the most important first. Each has `day`, `kind`, `title`, `note`, `details`, `url`, `image_url`, `video_url`. The file must stay under 26,000 bytes; if it would not fit, shorten `details` toward 60 words before dropping any item.
