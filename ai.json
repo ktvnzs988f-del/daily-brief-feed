@@ -1,4 +1,27 @@
 {
-  "at": "2026-12-31T20:00:51Z",
-  "posts": []
+  "at": "2027-01-01T06:44:21Z",
+  "posts": [
+    {
+      "who": "Anthropic",
+      "day": "2027-01-01",
+      "title": "Privacy apology, new steps",
+      "note": "Engineering head apologises for two privacy incidents and slow updates.",
+      "details": "Anthropic's head of engineering, Rahul Patil, posted a personal apology after the company disclosed two user-privacy incidents in the past week. He said mistakes were found in its privacy and anti-fraud systems, and that Anthropic was too slow to tell users directly what had happened.\n\nThe company says it will publish principles for how it handles user privacy, audit its vendor relationships and report findings, and review its own data collection to remove anything it does not need. It is also adding staff and infrastructure investment aimed at preventing this class of problem. This affects anyone who uses Claude products and trusts Anthropic with their data.",
+      "simple": "Anthropic said sorry after two privacy problems with its Claude service and promised clearer rules, checks on its partners, and collecting less user data. If you use Claude at work, there is nothing to change today, but watch for its promised privacy update.",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "image_url": "",
+      "tag": "safety"
+    },
+    {
+      "who": "Muse",
+      "day": "2027-01-01",
+      "title": "Happy New Year from Muse",
+      "note": "Muse invites users to share their big plans for 2027.",
+      "details": "Meta's Muse account marked the start of 2027 with a short New Year post inviting people to send in their big plans for the year ahead. The post is a greeting rather than a product announcement, and it does not introduce a new feature, change pricing, or alter how the assistant works.\n\nFor users, it is mainly a prompt to think about goals they might hand to a personal AI agent, such as planning, errands, or keeping track of commitments. Nothing needs to be installed or changed because of this post, and any plans shared would still be handled through the normal Muse experience.",
+      "simple": "Muse wished everyone a happy new year and asked people to share their big plans for 2027. Nothing new was launched, so there is nothing for you to act on unless you want help planning a goal.",
+      "url": "https://x.com/Muse/status/2138787318265978986",
+      "image_url": "",
+      "tag": "assistant"
+    }
+  ]
 }
