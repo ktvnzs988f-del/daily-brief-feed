@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-31T05:59:02Z",
+  "at": "2027-01-01T05:58:49Z",
   "fun_fact": {
-    "title": "Paris runs between two bookshelves",
-    "text": "The bouquinistes of Paris sell used and antiquarian books and vintage postcards from stalls along large stretches of the Seine's banks. Their presence has inspired a famous description of the river as the only one in the world that runs between two bookshelves.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg/330px-Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Bouquinistes"
+    "title": "Pétanque means 'feet planted'",
+    "text": "In pétanque, players throw metal boules toward a small target ball called the cochonnet, trying to land closer than their opponents. The name comes from the Provençal expression pè tancat, meaning 'foot fixed', because players throw standing inside a circle with both feet on the ground. The modern game was codified in La Ciotat, in Provence, in 1907 or 1910.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Petanque_on_a_beach_of_Nice.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/P%C3%A9tanque"
   },
   "hidden_gem": {
-    "name": "Monschau",
-    "place": "Eifel, North Rhine-Westphalia",
-    "country": "Germany",
-    "text": "Monschau is a small resort town in the Eifel hills of western Germany, overlooked by its castle. It makes an easy day trip from Aachen, and spring or autumn suits its quiet old streets best.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Burg_Monschau_2.jpg/330px-Burg_Monschau_2.jpg",
-    "url": "https://en.wikipedia.org/wiki/Monschau"
+    "name": "La Roque-Gageac",
+    "place": "Dordogne, Nouvelle-Aquitaine",
+    "country": "France",
+    "text": "This small village sits between a steep cliff and the Dordogne river, its stone houses stacked along the water's edge, and it belongs to Les Plus Beaux Villages de France. Late spring and early autumn bring mild weather and quieter riverside paths. It is reached by road through the Dordogne valley.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/La_Roque-Gageac_-_01.jpg",
+    "url": "https://en.wikipedia.org/wiki/La_Roque-Gageac"
   },
   "unsolved_mystery": {
-    "title": "The Mary Celeste",
-    "text": "On 4 December 1872 the merchant brigantine Mary Celeste was found adrift and deserted in the Atlantic off the Azores, a month after leaving New York for Genoa. The ship was seaworthy and well provisioned, its cargo intact and personal belongings undisturbed, but its lifeboat was missing and the last log entry was ten days old. None of those aboard was ever seen again, and no convincing explanation for their disappearance has been established.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg/330px-Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+    "title": "Cicada 3301",
+    "text": "Between 2012 and 2014, three sets of elaborate puzzles appeared online under the name '3301', starting each January 4 and mixing cryptography, steganography and clues hidden in the physical world. The puzzles said they aimed to recruit 'intelligent individuals', and solvers who passed the early stages were led to private websites. The third puzzle remains unsolved, and who ran Cicada 3301, and for what real purpose, is still unknown. Its last verified signed message, in April 2017, warned that unsigned puzzles were not genuine.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/7/7e/Cicada_3301_logo.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Cicada_3301"
   },
   "dark_history": {
-    "title": "London's Great Stink of 1858",
-    "text": "In July and August 1858, hot weather intensified the smell of untreated waste and industrial effluent along the banks of the Thames in central London. The city's ageing sewers emptied directly into the river, and many feared the foul air spread disease. The crisis pushed authorities to accept engineer Joseph Bazalgette's plan for intercepting sewers, built from 1859 onwards.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/The_silent_highwayman.jpg/330px-The_silent_highwayman.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Great_Stink"
+    "title": "The Great Emu War of 1932",
+    "text": "In late 1932, the Australian Army sent soldiers with Lewis machine guns into the Wheatbelt of Western Australia to cull emus that were damaging farmland around Campion. The birds scattered into small, fast-moving groups, proved surprisingly hard to kill, and were compared to 'tanks' by the Australian commander. Two attempts were largely ineffective, and the operation was abandoned amid public ridicule and sympathy for the emus. Farmers later relied on exclusion fences instead of soldiers.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deceased_emu_during_Emu_War.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Emu_War"
   }
 }
