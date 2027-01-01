@@ -1,11 +1,21 @@
 {
- "at": "2027-01-01T19:57:48Z",
+ "at": "2027-01-01T20:00:45Z",
  "day": "2027-01-01",
  "waiting": [
-  "News",
   "AI"
  ],
  "news": [
+  {
+   "kind": "World",
+   "day": "2027-01-01",
+   "title": "Gaza death toll rises to 18",
+   "note": "Afternoon strikes lifted Friday's toll, officials said.",
+   "details": "Israeli strikes across Gaza killed at least 18 Palestinians on Friday, health officials said, up from earlier reports as afternoon attacks hit Qarara in the south and Deir al-Balah in the centre. Seven members of one family, including a four-year-old boy, died when shelling struck a Gaza City apartment just after midnight.\n\nIsrael's military said the strikes targeted Hamas militants and that reports of civilian harm were being examined. The deaths took the toll since Prime Minister Gadi Eisenkot took office on 10 December to at least 100, despite the ceasefire framework.",
+   "url": "https://www.burytimes.co.uk/news/national/26859308.least-18-killed-israeli-strikes-gaza/",
+   "image_url": "https://www.burytimes.co.uk/resources/images/21901131.jpg?type=og-image",
+   "video_url": "",
+   "tag": "war"
+  },
   {
    "kind": "Incident",
    "day": "2027-01-01",
@@ -29,6 +39,28 @@
    "tag": "avalanche"
   },
   {
+   "kind": "World",
+   "day": "2027-01-01",
+   "title": "Congo agrees aid pause",
+   "note": "Government and rebels paused fighting for one month.",
+   "details": "The Congolese government and a rebel coalition agreed on Friday to a one-month humanitarian pause in North Kivu and South Kivu, in eastern Congo, to allow aid delivery where fighting has hampered efforts to contain Ebola. The agreement, announced in a joint statement, can be renewed if both sides agree.\n\nNorth Kivu is one of the main hotspots of an Ebola outbreak that has killed more than 7,000 people, according to reports. Aid groups have struggled to reach affected communities while armed groups battle for territory and roads remain unsafe for medical teams.",
+   "url": "https://www.arabnews.com/world/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-aid-delivery-3018514",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798829487232-646618c55b0b179f.jpg",
+   "video_url": "",
+   "tag": "aid"
+  },
+  {
+   "kind": "France",
+   "day": "2027-01-01",
+   "title": "Storm Eric cuts power widely",
+   "note": "400,000 homes lost power and three people were hurt.",
+   "details": "Storm Eric left about 400,000 homes without electricity by mid-afternoon on Friday, mainly in Brittany, Normandy, Pays de la Loire, Centre-Val de Loire and Bourgogne-Franche-Comté, grid operator Enedis said. Three people were injured, two in Manche and one in Gironde, officials reported by early evening, with gusts near 140 km/h on exposed coasts.\n\nGironde and Landes faced exceptional rain and flood risk into Saturday, while Alpine snow raised avalanche danger. Rail services were suspended or cut in several regions, and more than 1,500 technicians were mobilised to restore power.",
+   "url": "https://www.lefigaro.fr/meteo/vents-violents-pluies-exceptionnelles-avalanches-la-france-entame-l-annee-sous-les-assauts-de-la-tempete-eric-20270101",
+   "image_url": "",
+   "video_url": "",
+   "tag": "storm"
+  },
+  {
    "kind": "Politics",
    "day": "2027-01-01",
    "title": "UNIFIL withdrawal begins",
@@ -47,6 +79,28 @@
    "details": "President Donald Trump said on Thursday there was nothing imminent planned against Iran, while calling Tehran's behaviour misbehaving and refusing to give advance warning of any strike. His security officials had weighed renewed attacks at Mar-a-Lago, and Iran's foreign minister warned his country was ready for war.\n\nAt the same time Tehran said it would host regional countries, reportedly Qatar, Turkey, Saudi Arabia, Egypt and Pakistan, to show good faith in dialogue. Qatar's emir also spoke with Trump about de-escalation and freedom of navigation, leaving diplomacy and military threats running in parallel.",
    "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
    "image_url": "https://assets.maestronewsroom.com/media/shared/wires/afp/20260828/ef4f715801c5-AFP_C6RK8XN.jpg",
+   "video_url": "",
+   "tag": "diplomacy"
+  },
+  {
+   "kind": "Incident",
+   "day": "2027-01-01",
+   "title": "Two tankers hit off Oman",
+   "note": "Projectiles exploded near tankers north of Sohar.",
+   "details": "Two tankers were involved in incidents off Sohar, Oman, on Friday, the United Kingdom Maritime Trade Operations centre said. One tanker reported an explosion from an unknown projectile on its port side nine nautical miles north of Sohar, with damage and any environmental impact unknown and no casualties reported.\n\nIn a second incident, an unidentified projectile landed in the sea close to another tanker about ten nautical miles north of Sohar, and all crew were reported safe. The incidents add to fears for shipping near the Strait of Hormuz amid regional tensions.",
+   "url": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261130/0630122be395-2026-11-30T165900Z_290206201_RC2FYOAXKTKU_RTRMADP_3_IRAN-CRISIS-HORMUZ.JPG",
+   "video_url": "",
+   "tag": "transport"
+  },
+  {
+   "kind": "Politics",
+   "day": "2027-01-01",
+   "title": "UK pulls diplomats from Iran",
+   "note": "London withdrew staff as a precaution over security.",
+   "details": "Britain's foreign ministry said on Friday it had withdrawn diplomatic personnel from Iran as a precautionary measure because of the security situation. The move followed US media reports that President Donald Trump was weighing renewed strikes on Iran, though Trump said on Thursday that nothing was imminent while accusing Tehran of misbehaving.\n\nRegional foreign ministers are expected in Tehran on Sunday for talks aimed at lowering tensions. The British withdrawal signals how seriously governments are treating the risk of a new US-Israeli attack and possible Iranian retaliation across the region.",
+   "url": "https://www.arabnews.com/world/uk-pulls-diplomatic-staff-from-iran-on-security-grounds-3018519",
+   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20270101/08e4c286ea21-Iran_War_87565--ac0be.jpg",
    "video_url": "",
    "tag": "diplomacy"
   },
@@ -73,6 +127,17 @@
    "tag": "protest"
   },
   {
+   "kind": "World",
+   "day": "2027-01-01",
+   "title": "Strikes hit southern Lebanon",
+   "note": "Israeli missiles and drones struck several southern towns.",
+   "details": "Israeli warplanes fired two air-to-ground missiles at houses in Al-Mansouri in the Tyre district on Friday, Lebanon's National News Agency reported, while explosive drones struck a building roof on the Shoukin-Nabatieh road with no injuries reported in the first blasts. Artillery also hit areas near Nabatieh al-Fawqa and Khiam.\n\nThe attacks came on the first day of UNIFIL's drawdown after its mandate ended, leaving Lebanon's army to take fuller responsibility in the south. Casualty and damage details from several strikes were still not provided by officials.",
+   "url": "https://x.com/search?q=Israeli%20strikes%20southern%20Lebanon%20lang%3Aen",
+   "image_url": "",
+   "video_url": "",
+   "tag": "lebanon"
+  },
+  {
    "kind": "France",
    "day": "2027-01-01",
    "title": "Storm Eric: red flood alert",
@@ -93,6 +158,17 @@
    "image_url": "https://www.mediaterranee.com/sites/default/files/styles/partage_1200/public/field/image/2026-12/bbe8b102d29a-20261229-231755.jpg?itok=pVldu6CK",
    "video_url": "",
    "tag": "storm"
+  },
+  {
+   "kind": "Economy",
+   "day": "2027-01-01",
+   "title": "US raises Canada car tariffs",
+   "note": "Washington lifted duties on Canadian cars to 35%.",
+   "details": "President Donald Trump raised US tariffs on passenger cars imported from Canada from 25 to 35 percent and imposed 35 percent duties on key Canadian auto components, the White House said. The new rates take effect within a week of a Commerce Department notice in the Federal Register.\n\nFor vehicles and parts qualifying under the US-Mexico-Canada trade agreement, the duty applies only to the non-American share of content. Canada accused Washington of breaching trade commitments and signalled it could respond, raising costs for North America's integrated car industry.",
+   "url": "https://www.annahar.com/economy/380169/ترامب-يرفع-الرسوم-على-السيارات-الكندية-إلى-35-وأوتاوا-تلوح-بالرد",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/DodgeChargerDaytonasattheStellantisWindsorAssemblyPlantinWindsorOntarioAFP_180222.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "economy"
   },
   {
    "kind": "World",
@@ -117,15 +193,15 @@
    "tag": "fire"
   },
   {
-   "kind": "Incident",
+   "kind": "Politics",
    "day": "2027-01-01",
-   "title": "Crew missing after tanker hit",
-   "note": "Three crew are unaccounted for after a projectile hit a tanker.",
-   "details": "Search and rescue operations were launched after a projectile struck the Liberia-flagged tanker MT Al Faya as it headed toward Fujairah for transit through the Strait of Hormuz, India's shipping minister said. Three personnel remained unaccounted for, including two Indian seafarers, while the rest of the crew stayed aboard and firefighting continued.\n\nMore ships near the strait have come under fire since the war involving Iran began. The incident again raises fears for shipping and energy supplies through one of the world's most sensitive waterways.",
-   "url": "https://www.arabnews.com/world/two-more-indian-crew-members-missing-after-tanker-struck-near-strait-of-hormuz-3018493",
-   "image_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261121/35f34e893d8b-Strait_of_Hormuz_Swimmer_3_274--6c5a0.jpg",
+   "title": "Trump weighs Iran operation",
+   "note": "A US official said no decision has been taken yet.",
+   "details": "President Donald Trump is considering a military operation against Iran but has not made a decision, a US official told Axios, in reporting relayed by LBCI on Friday evening. Trump also spoke by phone with Israeli Prime Minister Gadi Eisenkot on Thursday about Iran, US officials said, and was expected to meet his national security team again.\n\nIsraeli officials said their military was on high alert and ready if strikes resume, but had not been told of a final decision. Trump publicly said nothing was imminent, leaving the region waiting on his choice.",
+   "url": "https://x.com/LBCI_NEWS/status/2139061254291632206",
+   "image_url": "",
    "video_url": "",
-   "tag": "transport"
+   "tag": "war"
   },
   {
    "kind": "Economy",
@@ -172,15 +248,15 @@
    "tag": "war"
   },
   {
-   "kind": "Economy",
-   "day": "2026-12-31",
-   "title": "US raises Canada car tariff",
-   "note": "Washington lifted the rate on Canadian vehicles to 35%.",
-   "details": "President Trump signed a proclamation raising US tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%, effective within a week of a Federal Register notice. Vehicles qualifying under the North American trade pact are taxed only on their non-US content.\n\nCanada's Prime Minister Mark Carney called the increase unjustified and a breach of the pact, saying Ottawa would act to protect workers. The move, short of the threatened 50%, pressures one of the world's most integrated car supply chains.",
-   "url": "https://x.com/LBCI_NEWS/status/2138873921923428608",
+   "kind": "World",
+   "day": "2027-01-01",
+   "title": "Cuba says drones defensive",
+   "note": "Havana said the US-hit site held defensive drones.",
+   "details": "A Cuban official said the site targeted by a US strike held 60 aerial drones and 50 naval drones intended for defensive purposes, LBCI reported on Friday. Havana presented the equipment as protection rather than a threat, after Washington accused Cuba of hosting attack drones and foreign military advisers, claims Iran also denied.\n\nThe dispute has raised fears of wider US action against Cuba, while Cuban authorities say they are open to dialogue. What exactly was destroyed, and whether any foreign personnel were present, has not been independently confirmed by outside inspectors or governments.",
+   "url": "https://x.com/LBCI_NEWS/status/2139041920085262416",
    "image_url": "",
    "video_url": "",
-   "tag": "economy"
+   "tag": "war"
   },
   {
    "kind": "Politics",
@@ -205,6 +281,17 @@
    "tag": "economy"
   },
   {
+   "kind": "Incident",
+   "day": "2027-01-01",
+   "title": "Beirut protesters block roads",
+   "note": "Hezbollah supporters cut the Ring road on Friday.",
+   "details": "Hezbollah supporters blocked the Ring bridge road toward the Venetia area in Beirut on Friday evening, traffic authorities reported via LBCI, after an earlier closure of the Ziad Rahbani highway was reopened. The roadblocks followed New Year's Eve protests in which a grenade wounded security personnel and road closures spread around the capital.\n\nThe protests are tied to anger over the state's push to restrict weapons to official forces. Each new closure tests the army's ability to keep Beirut moving without escalating clashes with demonstrators or their political backers.",
+   "url": "https://x.com/LBCI_NEWS/status/2139075265934336474",
+   "image_url": "",
+   "video_url": "",
+   "tag": "protest"
+  },
+  {
    "kind": "Politics",
    "day": "2027-01-01",
    "title": "Egypt rebuffs Ethiopia claim",
@@ -217,14 +304,14 @@
   },
   {
    "kind": "World",
-   "day": "2026-12-31",
-   "title": "Congo agrees aid pause",
-   "note": "Government and rebels halt fighting for a month in the east.",
-   "details": "The Congolese government and a rebel alliance including the Rwanda-backed M23 agreed in Doha to a one-month humanitarian pause in eastern Congo, starting Thursday night and renewable by agreement. The pause covers active fronts in North and South Kivu and is meant to let aid reach people where fighting has hampered the Ebola response.\n\nThe outbreak has recorded about 14,000 confirmed cases and more than 7,000 deaths since May, though Ituri, the hardest-hit province, is not covered. Whether the guns actually fall silent is still unconfirmed.",
-   "url": "https://www.reflector.com/news/national/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article_5ad4ad1f-76eb-5e10-b973-73ca8ed52acb.html",
-   "image_url": "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/4/9b/49b460bd-6932-54f9-8136-0fa0ab5cd3de/6b22f91a697fb.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+   "day": "2027-01-01",
+   "title": "Iraq repatriates Daesh men",
+   "note": "Three senior militants were returned, Baghdad said.",
+   "details": "Iraqi intelligence said on Friday that three senior members of the Daesh group, including one with close ties to slain leader Abu Bakr al-Baghdadi, had been repatriated after coordination with neighbouring countries. Baghdad did not immediately name the men or say where they had been held before their return to Iraq.\n\nDaesh seized large parts of Iraq in 2014 before Baghdad, backed by a US-led coalition, declared victory in 2017. Iraqi courts have since handed down hundreds of life and death sentences for terrorism offences, and officials present repatriations as part of closing remaining files.",
+   "url": "https://www.arabnews.com/middle-east/iraq-says-repatriates-three-senior-daesh-militants-3018518",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798831858164-d1ac8bb4530edd20.webp",
    "video_url": "",
-   "tag": "aid"
+   "tag": "justice"
   },
   {
    "kind": "Economy",
@@ -247,6 +334,17 @@
    "image_url": "",
    "video_url": "",
    "tag": "health"
+  },
+  {
+   "kind": "Politics",
+   "day": "2027-01-01",
+   "title": "Eisenkot presses two fronts",
+   "note": "Israel kept up military pressure under its new premier.",
+   "details": "Under Prime Minister Gadi Eisenkot, Israel has kept up military operations in Gaza and Lebanon despite hopes that his predecessor's departure might open a diplomatic path, Naharnet reported on Friday. Strikes continued in both arenas on New Year's Day while Israeli officials linked any easing to security conditions and disarmament demands.\n\nFor Lebanon, the pressure coincides with UNIFIL's withdrawal and a domestic fight over Hezbollah's weapons. For Gaza, it leaves the ceasefire framework fragile, with Palestinian officials demanding a halt to killings and aid restrictions while Israel says it targets militants.",
+   "url": "https://www.naharnet.com/stories/en/324769-eisenkot-keeps-military-pressure-on-gaza-lebanon-with-eye-on-diplomacy",
+   "image_url": "",
+   "video_url": "",
+   "tag": "lebanon"
   },
   {
    "kind": "Economy",
@@ -273,6 +371,17 @@
   {
    "kind": "World",
    "day": "2027-01-01",
+   "title": "Syria foils Tartus plot",
+   "note": "Security forces said a cell planned New Year attacks.",
+   "details": "Syria's internal security forces said on Friday they had foiled a terrorist plot targeting New Year celebrations in Tartus province, in an operation with the counter-terrorism administration. Officials said a cell linked to remnants of the former regime planned attacks on crowds gathering for the holiday in the coastal city.\n\nSecurity units had deployed heavily in squares and main streets across Syrian provinces for New Year's Eve. The announcement underlines the new authorities' concern that loyalist networks could still stage attacks, though officials gave no names, arrests or evidence details in the statement.",
+   "url": "https://www.annahar.com/syria-news/380160/الأمن-السوري-يحبط-مخططا-إرهابيا-لاستهداف-احتفالات-رأس-السنة-في-طرطوس",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/WhatsAppImage20270101at5.52.22PM_165434.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "justice"
+  },
+  {
+   "kind": "World",
+   "day": "2027-01-01",
    "title": "Pope warns against power",
    "note": "Pope Leo used his New Year homily to reject domination.",
    "details": "Pope Leo warned against the worship of power in his New Year homily at St Peter's Basilica, saying neither domination nor technological progress can by themselves bring peace. He urged unity over division at the start of this new year 2027.\n\nThe message landed as wars continue in Gaza, Lebanon, Ukraine, Sudan and Yemen, and as governments expand military and surveillance technology.",
@@ -291,6 +400,17 @@
    "image_url": "",
    "video_url": "",
    "tag": "politics"
+  },
+  {
+   "kind": "World",
+   "day": "2027-01-01",
+   "title": "Iran fortifies Pickaxe site",
+   "note": "Imagery showed blocked entrances at the mountain site.",
+   "details": "Iran has blocked tunnel entrances and possible helicopter landing spots at the Pickaxe Mountain site in recent weeks, according to imagery analysis reported by An-Nahar on Friday. Earth piles closed vertical landing areas between 5 and 21 December, roads to western tunnel portals remained blocked, and only scattered security vehicles were visible.\n\nThe work appears designed to complicate a special-forces attack amid fears of renewed US strikes. Analysts have long watched the site, near Natanz, as a possible location for sensitive nuclear-related activity, though Iran denies seeking nuclear weapons.",
+   "url": "https://www.annahar.com/international/iran/380164/إيران-تغلق-منافذ-جبل-الفأس-هل-تستعد-لهجوم-أميركي",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/1932263.jpeg_170736.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "war"
   },
   {
    "kind": "World",
@@ -315,6 +435,17 @@
    "tag": "politics"
   },
   {
+   "kind": "World",
+   "day": "2027-01-01",
+   "title": "Yemen mosque shelling alleged",
+   "note": "Army accused Houthis of hitting Friday prayers.",
+   "details": "Yemen's armed forces accused the Houthis of shelling the Uqbah bin Nafi Mosque in Taiz during Friday prayers, saying dozens of civilians were dead or wounded. Military spokesperson Majed Abdullah al-Nuzaili said the mosque in the al-Jahmaliyah district was targeted while worshippers were praying.\n\nThe army presented the strike as part of a wider pattern of attacks, while casualty figures could not be independently confirmed in the initial report. Taiz has long been divided by front lines, and attacks on civilian sites there repeatedly draw condemnation without ending the fighting.",
+   "url": "https://www.arabnews.com/middle-east/yemen-army-accuses-houthis-of-shelling-taiz-mosque-during-friday-prayers-3018504",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798810761097-fe2b0f506a7a2e9b.png",
+   "video_url": "",
+   "tag": "war"
+  },
+  {
    "kind": "Economy",
    "day": "2027-01-01",
    "title": "TotalEnergies adds $166m",
@@ -333,6 +464,17 @@
    "details": "President Trump announced Lee Zeldin, head of the Environmental Protection Agency, as acting US ambassador to the United Nations, replacing Mike Waltz while Zeldin keeps his environment role. The appointment puts a Trump loyalist into America's top diplomatic seat during wars in Ukraine and the Middle East.\n\nAn acting envoy can speak and vote for Washington, but the dual role may draw questions in Congress and among allies. How long Zeldin serves in both jobs is not yet clear.",
    "url": "https://www.arabnews.com/world/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un-3018461",
    "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798756853984-ce3f20c53537346a.jpg",
+   "video_url": "",
+   "tag": "diplomacy"
+  },
+  {
+   "kind": "Politics",
+   "day": "2027-01-01",
+   "title": "Palestinians demand halt",
+   "note": "Leadership warned over Gaza killings and aid blocks.",
+   "details": "Palestinian presidential spokesperson Nabil Abu Rudeineh warned on Friday of the dangers of continued Israeli military operations and attacks in Gaza, demanding a halt to killings and aid blockades. The statement came as Friday's death toll in Gaza rose and hospitals reported children among the dead.\n\nPalestinian officials say restrictions on aid deepen a humanitarian crisis for displaced families, while Israel says operations target Hamas and allied fighters. The leadership's appeal adds diplomatic pressure, but no new enforcement mechanism or ceasefire guarantee was announced alongside the warning.",
+   "url": "https://www.arabnews.com/middle-east/palestinian-leadership-demands-halt-to-israeli-killings-aid-blockades-3018513",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798829146696-74fee2826999804d.jpg",
    "video_url": "",
    "tag": "diplomacy"
   },
@@ -361,6 +503,17 @@
   {
    "kind": "Politics",
    "day": "2027-01-01",
+   "title": "UK tobacco ban takes effect",
+   "note": "Britain barred tobacco sales to those born from 2009.",
+   "details": "A British ban on tobacco sales to anyone born on or after 1 January 2009 took effect on Friday, making the United Kingdom the first country in Europe to enforce a generational sales ban. The Tobacco and Vapes Act effectively raises the legal buying age by one year every year for the affected generation.\n\nSmoking itself is not banned, and someone born a day earlier can buy cigarettes legally for life. Retailers face fines for breaches, while the government pledged funding against illegal tobacco and vape sales as the smoke-free generation policy begins.",
+   "url": "https://wtbx.com/2027/01/01/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban/",
+   "image_url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2027-01/01/2027-01-01T095928Z_1_LYNXMPEN0017N_RTROPTP_3_BRITAIN-SMOKING.JPG",
+   "video_url": "",
+   "tag": "health"
+  },
+  {
+   "kind": "Politics",
+   "day": "2027-01-01",
    "title": "Rifai: Quds Force directed",
    "note": "MP Ashraf Rifai claimed Iran ordered a new escalation phase.",
    "details": "Lebanese MP Ashraf Rifai said on Friday he had information from a source he considers reliable that Iran's Quds Force instructed Hezbollah to begin a second phase of escalation in Beirut and other Lebanese areas, An-Nahar reported. The claim was not independently confirmed.\n\nRifai is a vocal critic of Hezbollah, so his statement should be read as an allegation, not established fact. Still, it reflects the political battle in Lebanon over who is driving the protests and whether outside powers are directing events.",
@@ -379,6 +532,17 @@
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/MSHHDAMLMJMATSKNYFYSYWLKWRYLJNWBYRWYTRZ_044810.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": "",
    "tag": "chip"
+  },
+  {
+   "kind": "Tech",
+   "day": "2027-01-01",
+   "title": "Greece bans under-15 socials",
+   "note": "Greece became the EU's first to set a social age limit.",
+   "details": "Greece's ban on social media access for under-15s took effect on 1 January, the first national age limit of its kind in the European Union. Only those born in 2012 or earlier may keep accounts, and Meta and TikTok have committed to deactivating underage accounts from early January, finishing by the end of February.\n\nPlatforms must report deactivation numbers every two weeks, with the first update due on 15 January. The policy will test whether age bans can be enforced without pushing children toward less regulated services or false birth dates.",
+   "url": "https://x.com/search?q=Greece%20social%20media%20under-15%20ban%20lang%3Aen",
+   "image_url": "",
+   "video_url": "",
+   "tag": "politics"
   },
   {
    "kind": "Incident",
@@ -401,6 +565,28 @@
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/MYTWTSB_184019_large_082236.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": "",
    "tag": "justice"
+  },
+  {
+   "kind": "World",
+   "day": "2027-01-01",
+   "title": "Damascus Gate plan discussed",
+   "note": "Al-Sharaa reviewed plans to rebuild parts of Damascus.",
+   "details": "President Ahmad al-Sharaa met ministers at the People's Palace in Damascus on Friday to discuss the proposed Damascus Gate project, aimed at rebuilding several areas of the capital and its surroundings. The plan covers Jobar and Qaboun, eastern Bab Sharqi and parts of Harasta, districts heavily damaged during Syria's war.\n\nOfficials reviewed the project's details and requirements, with al-Sharaa stressing coordination between bodies. Reconstruction is central to the new authorities' promise of normal life, but funding, property rights for displaced owners and timelines were not set out in the initial announcement.",
+   "url": "https://www.arabnews.com/middle-east/al-sharaa-discusses-damascus-gate-reconstruction-project-with-ministers-3018511",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798828744849-b62a929b89a7b018.png",
+   "video_url": "",
+   "tag": "world"
+  },
+  {
+   "kind": "Death",
+   "day": "2027-01-01",
+   "title": "Ali Itani of Arab News dies",
+   "note": "He led the paper's Japan and French editions.",
+   "details": "Arab News mourned Ali Itani, regional head of Arab News Japan and Arab News en Français, who died after an illness, the paper announced on Friday. Itani helped launch both editions and led them for seven years, turning them into distinctive voices in the newspaper's digital and global expansion.\n\nArab News Japan launched in Tokyo in October 2019, and the French edition later built a bridge to francophone readers. Colleagues credited Itani with building partnerships across Japan, France and the Arab world, and with mentoring journalists in both newsrooms.",
+   "url": "https://www.arabnews.com/media/arab-news-mourns-ali-itani-the-man-who-built-its-bridges-to-japan-and-france-3018517",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798830598984-383f2eb371e1d721.jpeg",
+   "video_url": "",
+   "tag": "death"
   },
   {
    "kind": "Incident",
@@ -447,6 +633,17 @@
    "tag": "france"
   },
   {
+   "kind": "Sport",
+   "day": "2027-01-01",
+   "title": "Al-Hilal beat Al-Nassr 1-0",
+   "note": "Sultan Mandash scored the Riyadh derby winner.",
+   "details": "Al-Hilal beat Riyadh rivals Al-Nassr 1-0 in the New Year's Day derby on Friday, moving six points clear at the top of the Saudi Pro League. Sultan Mandash scored the winner for Simone Inzaghi's side, who had started the match three points ahead of their hosts with a far better goal difference.\n\nAl-Nassr pressed early in a fiery home atmosphere, but Al-Hilal took their chance and defended the lead. The result strengthens Hilal's title push and leaves Nassr needing to close a growing gap in the second half of the season.",
+   "url": "https://www.arabnews.com/sport/al-hilal-beat-al-nassr-to-move-6-points-clear-at-top-of-spl-3018512",
+   "image_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798828771541-7655424e43773a1a.jpeg",
+   "video_url": "",
+   "tag": "sport"
+  },
+  {
    "kind": "World",
    "day": "2027-01-01",
    "title": "Incense use 7,000 years ago",
@@ -469,6 +666,17 @@
    "tag": "diplomacy"
   },
   {
+   "kind": "Tech",
+   "day": "2027-01-01",
+   "title": "Italian utility data stolen",
+   "note": "A cyberattack exposed some customers' data.",
+   "details": "An Italian utility company announced on Friday that data belonging to some of its customers had been stolen in a cyberattack, An-Nahar reported. The company said the intrusion affected customer information, though the initial report did not specify how many people were involved or what categories of data were taken.\n\nUtilities are frequent targets because they hold billing details and operate essential services. Customers were left waiting for guidance on whether passwords, payment details or identity documents were exposed, and regulators typically require notification when personal data breaches are confirmed.",
+   "url": "https://www.annahar.com/international/europe/380165/شركة-مرافق-إيطالية-تعلن-سرقة-بيانات-بعض-عملائها-في-هجوم-إلكتروني",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/images_174241.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "energy"
+  },
+  {
    "kind": "Economy",
    "day": "2027-01-01",
    "title": "Syria cuts farm customs",
@@ -487,6 +695,17 @@
    "details": "Wall Street closed 2026 with a decline, and the S&P 500 fell for four consecutive months for the first time since 1957, a sign of investor caution after a long run of gains. Worries about interest rates, valuations and geopolitical shocks weighed on shares into the year-end.\n\nFor savers with pension or investment funds, a four-month slide is a reminder that markets do not rise in a straight line. How 2027 opens will depend heavily on inflation data and central-bank signals.",
    "url": "https://www.annahar.com/economy/380025/وول-ستريت-تغلق-2026-بتراجع-وستاندرد-ند-بورز-يهبط-لأربعة-أشهر-متتالية-لأول-مرة-منذ-1957",
    "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/LALMLAMYRKYKHLFLFTWWLSTRYTBLQRBMNBWRSNYWYWRKAFB_000718.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "economy"
+  },
+  {
+   "kind": "Economy",
+   "day": "2027-01-01",
+   "title": "Binance Wallet suspends Relay",
+   "note": "Services paused after a security incident.",
+   "details": "Binance Wallet suspended its Relay services for cryptocurrencies after a security incident, An-Nahar reported on Friday. The pause was presented as a protective step while the platform investigated what happened, though the initial report gave no figure for losses or the number of users affected.\n\nRelay-style services move assets between networks, so a flaw can expose funds in transit. Users were left waiting for word on when services would resume and whether any balances would be reimbursed, a familiar test for crypto platforms after security scares.",
+   "url": "https://www.annahar.com/economy/380154/بينانس-واليت-تعلق-خدمات-ريلاي-للعملات-المشفرة-بعد-واقعة-أمنية",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/getty_6ae4b014341793372180_162337.webp?width=1416&height=805&mode=crop&scale=both",
    "video_url": "",
    "tag": "economy"
   },
@@ -515,6 +734,17 @@
   {
    "kind": "Politics",
    "day": "2027-01-01",
+   "title": "EU opposes Taiwan change",
+   "note": "Brussels rejected unilateral moves on Taiwan's status.",
+   "details": "The European Union said on Friday it opposes any unilateral change to the status of the Taiwan Strait, An-Nahar reported, as China's leader urged people in Taiwan to join reunification and Taiwan's president called for peace and stronger defences. The EU statement restated support for stability across the strait.\n\nEuropean governments worry that coercion around Taiwan could disrupt trade and semiconductor supplies. Beijing claims Taiwan as its territory, while Taipei rejects that claim and says only its people can decide the island's future, leaving the EU balancing deterrence with economic ties.",
+   "url": "https://www.annahar.com/international/europe/380146/الاتحاد-الأوروبي-يعارض-أي-تغيير-أحادي-لوضع-مضيق-تايوان",
+   "image_url": "https://www.annahar.com/Assets/ContentPhotos/Photos/images_154732.webp?width=1416&height=805&mode=crop&scale=both",
+   "video_url": "",
+   "tag": "diplomacy"
+  },
+  {
+   "kind": "Politics",
+   "day": "2027-01-01",
    "title": "Rai: south must live safely",
    "note": "The patriarch said southerners have a right to safety and dignity.",
    "details": "Maronite Patriarch Bechara Boutros al-Rai said the people of southern Lebanon have the right to live on their land in safety and dignity, as UNIFIL began its organised withdrawal, An-Nahar reported. He said he hoped the phase would mark the start of lasting stability in the south.\n\nReligious leaders carry weight in Lebanon's debate over the south, where residents have endured war, displacement and Israeli strikes. Rai's words put the focus on civilians rather than armed actors as peacekeepers prepare to leave.",
@@ -531,6 +761,17 @@
    "details": "Lebanon's traffic control reported zero investigated road accidents between 7am and midnight on 31 December, an unusually quiet New Year's Eve on the roads. Between midnight and 7am on Friday, one crash injured three people, the service said in its morning update.\n\nThe figures come despite roadblocks and clashes in Beirut during the night, which kept many people off the streets. Road safety groups in Lebanon have long warned that holiday nights, alcohol and speeding make a deadly mix.",
    "url": "https://x.com/LBCI_NEWS/status/2138865552643027354",
    "image_url": "https://cdn4.telesco.pe/file/ppMFRNuuDLTB_CBgDeOWmr_TgVzDr1SH-zhHEDgsC2Rjs22om2PhhT7tYBknQAsShMRtI9s312igSaEKyJ5xXO_7fHhm9jlZRFikCy2rKIqOMJ5gmRvNJ8OI-GI2TH0h_PTL-Brh8GeW9D3t5aU6cwcEwcAwRIvw7IOVwvQKg7iHAcWWopPQlEMREx_mCfYFdhJDaP9zBbgVnBHC4qn4NjGUYFxQIF3Sp_lamCoiFzy4FhseIDmpi2zmfaODinuEyzPXzMEKvj3Sc8ymG-5ZP_fF0XPf1sP2IVmDrux6hkjVko7XH7EL6CEcWoxUhCYfQpru34HGpQd4S0Z3IlrlHw.jpg",
+   "video_url": "",
+   "tag": "lebanon"
+  },
+  {
+   "kind": "Politics",
+   "day": "2027-01-01",
+   "title": "French envoy backs Lebanon",
+   "note": "Ambassador told Lebanese they can rely on France.",
+   "details": "France's ambassador congratulated the Lebanese on the new year on Friday, saying they can always rely on France, LBCI reported. The message came as Lebanon faced renewed Israeli strikes in the south, UNIFIL's withdrawal and domestic protests over weapons and road closures in Beirut.\n\nParis has long presented itself as a partner for Lebanon's army and institutions, and French diplomacy is closely watched in Beirut during crises. The ambassador's words offered reassurance, though no new aid package, visit or security commitment was announced with the greeting.",
+   "url": "https://x.com/LBCI_NEWS/status/2139038649195151584",
+   "image_url": "",
    "video_url": "",
    "tag": "lebanon"
   },
