@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-31T05:59:25Z",
-  "date": "2026-12-31",
+  "at": "2027-01-01T05:59:09Z",
+  "date": "2027-01-01",
   "idea": {
-    "author": "Dostoevsky",
-    "work": "Crime and Punishment",
-    "title": "Ideas can license cruelty",
+    "author": "Erich Fromm",
+    "work": "The Art of Loving",
+    "title": "Love is a practice, not a feeling",
     "quote": "",
-    "paragraph": "Raskolnikov tells himself that a few extraordinary people may step over ordinary morality if their purpose is great enough, and that private theory becomes permission to murder. Dostoevsky is not warning only against one violent act; he shows how a clever idea can slowly deform conscience when it flatters our pride and excuses what we already want to do. At work or in loneliness, the danger is smaller but familiar: a story that says other people do not count, or that our pain makes any response fair. Questioning that story early protects both others and ourselves.",
-    "try_today": "Notice one excuse you are making today, and ask who it quietly leaves out."
+    "paragraph": "Fromm argues that love is not mainly something that happens to us, or a feeling we wait to be struck by. Like music or painting, it is an art we learn through discipline, concentration and patience. Mature love means caring for another person, taking responsibility, respecting who they really are, and taking time to know them. That shifts the question from 'Am I loved enough?' to 'How am I practising love?' — in friendships, family, and even how we treat ourselves on lonely or difficult days.",
+    "try_today": "Notice one small act of care you can practise today, without waiting to feel inspired."
   },
   "book": {
-    "title": "The Courage to Be Disliked",
-    "author": "Ichiro Kishimi & Fumitake Koga",
-    "about": "A dialogue between a philosopher and a young man introducing Alfred Adler's psychology: freedom from other people's approval, separating your tasks from theirs, and building courage through contribution. For readers who feel trapped by comparison, resentment, or the need to be liked.",
-    "rating": 3.7,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "about": "A practical guide to building good habits and breaking bad ones through tiny, consistent changes. Clear shows how environment, identity and small improvements compound over time. It suits anyone who wants steady progress without relying on motivation alone.",
+    "rating": 4.0,
     "rating_source": "Open Library",
-    "url": "https://openlibrary.org/works/OL19744000W"
+    "url": "https://openlibrary.org/works/OL17930368W"
   }
 }
