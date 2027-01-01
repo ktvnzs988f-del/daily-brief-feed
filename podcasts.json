@@ -1,6 +1,18 @@
 {
- "at": "2027-01-01T10:15:14Z",
+ "at": "2027-01-01T18:13:32Z",
  "shows": [
+  {
+   "show": "The Joe Rogan Experience",
+   "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/db931366-0578-11f2-b4cd-af9aed695881/image/4d169f6caebe4dac4c39e00ff801cee9.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "latest": {
+    "title": "#2604 - Joey Diaz",
+    "published": "2027-01-01T18:00:00Z",
+    "duration_seconds": 9150,
+    "description": "Joey Diaz is a stand-up comedian, actor, and writer. He is the host of the podcast “The Church of What’s Happening Now: The New Testament” and the author of “Tremendous: The Life of a Comedy Savage.” Episode recorded : 12/17/26www.youtube.com/@JoeyDiazwww.patreon.com/JoeyDiazwww.joeydiaz.net Perplex…",
+    "audio_url": "https://traffic.megaphone.fm/GLT9384942284.mp3",
+    "episode_url": ""
+   }
+  },
   {
    "show": "On Purpose with Jay Shetty",
    "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/0cb56516-756e-11f1-942d-1f48449dfbbc/image/42f32e3155d4f63aa40dc3c59dc1d6e2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
@@ -22,18 +34,6 @@
     "duration_seconds": 1872,
     "description": "You can't create a new future while running the same old programs. Here’s how to stop repeating the same year over and over. Dr Joe Dispenza is a world-leading voice on the power of the mind, whose research has unlocked a practical formula to help millions of people rewire their minds and create lon…",
     "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MAJ3ZVFKDQM11W03RJKXS320.mp3",
-    "episode_url": ""
-   }
-  },
-  {
-   "show": "The Joe Rogan Experience",
-   "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/b626661a-04af-11f2-9cea-63ca4e4bd817/image/ab13f990c1671deccbef732f45817196.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "latest": {
-    "title": "#2603 - Brian Simpson",
-    "published": "2026-12-31T18:00:00Z",
-    "duration_seconds": 11597,
-    "description": "Brian Simpson is a comedian, writer, host of the \"Bottom of the Barrel\" comedy show at the Comedy Mothership, and host of the podcast \"BS with Brian Simpson.\" His special, \"Live from the Mothership,\" is available on YouTube. He is currently on tour.https://youtu.be/NqK1gyTYt8Mhttps://www.youtube.com…",
-    "audio_url": "https://traffic.megaphone.fm/GLT2704339099.mp3",
     "episode_url": ""
    }
   },
