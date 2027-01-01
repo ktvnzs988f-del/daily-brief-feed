@@ -1,5 +1,24 @@
 {
-  "at": "2026-12-31T05:59:40Z",
-  "releases": [],
+  "at": "2027-01-01T06:03:26Z",
+  "releases": [
+    {
+      "artist": "Wael Kfoury",
+      "title": "تعي",
+      "type": "Single",
+      "day": "2026-12-31",
+      "note": "Lyrics by Seen, music by Tarek Abou Jaoude",
+      "url": "https://music.apple.com/lb/album/ta3i-single/6854217577",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/7c/87/3b7c8735-778c-7df1-92cc-39795c292dcb/6221117238696.jpg/600x600bb.jpg"
+    },
+    {
+      "artist": "Assala",
+      "title": "إلى كل الناس",
+      "type": "Single",
+      "day": "2026-12-31",
+      "note": "Lyrics by Amr Tayam, music by Mostafa El Assal",
+      "url": "https://www.youtube.com/watch?v=kKX7dTn4C8s",
+      "image": ""
+    }
+  ],
   "upcoming": []
 }
