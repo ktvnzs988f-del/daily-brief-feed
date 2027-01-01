@@ -1,9 +1,7 @@
 {
- "at": "2027-01-01T20:00:45Z",
+ "at": "2027-01-01T20:01:10Z",
  "day": "2027-01-01",
- "waiting": [
-  "AI"
- ],
+ "waiting": [],
  "news": [
   {
    "kind": "World",
@@ -799,6 +797,17 @@
   }
  ],
  "ai": [
+  {
+   "who": "Muse",
+   "day": "2027-01-01",
+   "title": "2027 goals with Muse",
+   "note": "Muse kicks off the new year by inviting users to start on their goals.",
+   "details": "Meta's Muse account posted a short New Year message with a video, inviting people to get started on their goals for 2027 with Muse. It is a seasonal greeting and a prompt to use the assistant for planning, rather than a product launch.\n\nThe post does not announce a new feature, pricing change, or change to how Muse works. For existing users, it is simply a reminder that goals and plans can be handed to the assistant at the start of the year. Nothing needs to be installed, enabled, or changed because of this post.",
+   "simple": "Muse posted a new year video inviting people to start working on their 2027 goals with its help. No new feature was announced, so there is nothing to act on unless you want help planning a goal.",
+   "url": "https://x.com/Muse/status/2139013778087789043",
+   "image_url": "",
+   "tag": "assistant"
+  },
   {
    "who": "Anthropic",
    "day": "2027-01-01",
