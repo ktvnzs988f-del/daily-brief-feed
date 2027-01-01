@@ -105,6 +105,7 @@ Discovery searches the same 3 days the file keeps, so a release indexed late sti
 - Every event of `alerts` and `upcoming` also has these fields, which the app shows:
   - `details`, required: 40 to 90 words in your own words on who or what it is and why it is worth going. Only confirmed facts.
   - `genre`: one or two words, like `"Rap"`, `"Gospel"`, `"Handball"` or `"Photography"`. `""` when unclear.
+  - `tag`: the picture tag from "Picture tags" above, on every `alerts` and `upcoming` event. A word, not a picture field.
   - `price`: the lowest price, like `"from €26.50"`, or `"Free"`. `""` when not published.
   - No pictures: events carry no `image_url` and no `image` field. The app chooses its own pictures for events; do not add, keep or restore any picture field on an event.
   - `onsale`: when tickets go on sale, `"YYYY-MM-DDTHH:MM"` in Paris, or `"YYYY-MM-DD"`. `""` when not announced or already on sale. Never guess it.
@@ -113,6 +114,7 @@ Discovery searches the same 3 days the file keeps, so a release indexed late sti
 - Keep the `title` and `day` of an event the same on every run. The app knows an event by these two, and a change looks like a new event.
 - `alerts` holds at most 20 active items plus at most 10 dormant tracked picks. The active count is the items with `dormant`: `false` (general announcements and active picks); dormant tracked picks are exactly the items with `dormant`: `true`.
 - `suggestion`: one idea with `type`, `day`, `title`, `area`, `note`, `url`. No picture field: the app chooses its own pictures.
+- The file stays under 25,000 bytes.
 
 ## paris-history.json
 
