@@ -1,41 +1,41 @@
 {
-  "at": "2026-12-31T05:56:49Z",
-  "date": "12-31",
+  "at": "2027-01-01T05:56:28Z",
+  "date": "01-01",
   "items": [
     {
-      "year": 2019,
-      "title": "WHO alerted to mystery pneumonia in Wuhan",
+      "year": 1863,
+      "title": "Lincoln issues the Emancipation Proclamation",
       "category": "World",
-      "details": "The World Health Organization was informed of pneumonia cases of unknown cause in Wuhan, China. The illness was later identified as COVID-19, caused by the coronavirus SARS-CoV-2. Within weeks it spread worldwide, becoming a pandemic that reshaped health systems, work, travel and daily life across almost every country.",
-      "url": "https://en.wikipedia.org/wiki/COVID-19"
+      "details": "During the American Civil War, President Abraham Lincoln declared enslaved people in the secessionist Confederate states legally free, changing the status of more than 3.5 million people. It turned the Union war effort into a fight against slavery itself, opened the army to formerly enslaved men, and paved the way for abolition nationwide two years later.",
+      "url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
+    },
+    {
+      "year": 1804,
+      "title": "Haiti proclaims independence from France",
+      "category": "World",
+      "details": "After a long revolution by enslaved people against French colonial rule in Saint-Domingue, Jean-Jacques Dessalines proclaimed the independence of Haiti. It became a state free from slavery and ruled by former captives, something almost unheard of in history, and it terrified slave-owning powers across the Americas while inspiring liberation movements for generations.",
+      "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
     },
     {
       "year": 1999,
-      "title": "Yeltsin resigns, Putin becomes acting president",
+      "title": "The euro is introduced in 11 EU countries",
       "category": "World",
-      "details": "Russian president Boris Yeltsin unexpectedly resigned, leaving prime minister Vladimir Putin as acting president and his chosen successor. The handover began Putin's long dominance of Russian politics, a tenure that has shaped Russia's relations with Europe and the wider world for more than a quarter of a century.",
-      "url": "https://en.wikipedia.org/wiki/Boris_Yeltsin"
-    },
-    {
-      "year": 1998,
-      "title": "Euro exchange rates are frozen in Europe",
-      "category": "World",
-      "details": "Exchange rates for the legacy currencies of the eurozone were frozen, fixing their values against the new euro before its launch the next day. The step locked in monetary union for participating European countries, including France, and paved the way for euro notes and coins used across much of Europe today.",
+      "details": "Eleven European Union countries, including France, Germany, Italy and Spain, adopted the euro as their common currency, at first for electronic payments and accounting. Notes and coins followed in 2002. The single currency reshaped daily life, travel and trade across Europe, and today it is the official money of most EU member states.",
       "url": "https://en.wikipedia.org/wiki/Euro"
     },
     {
-      "year": 1879,
-      "title": "Edison demonstrates electric lighting in public",
+      "year": 1983,
+      "title": "ARPANET switches to TCP/IP, creating the Internet",
       "category": "Science",
-      "details": "Thomas Edison publicly demonstrated incandescent electric lighting for the first time at Menlo Park, New Jersey. The display showed electric light could move beyond laboratory experiment toward practical use. Edison's later work on bulbs and power distribution helped transform homes, streets, factories and cities after dark.",
-      "url": "https://en.wikipedia.org/wiki/Thomas_Edison"
+      "details": "The ARPANET, the United States research network that pioneered packet switching, officially switched to the TCP/IP protocol suite. That common language let different computer networks connect and exchange data reliably, becoming the technical foundation of the modern Internet that now carries communication, commerce and much of everyday life around the world.",
+      "url": "https://en.wikipedia.org/wiki/ARPANET"
     },
     {
-      "year": 1869,
-      "title": "Henri Matisse, master of colour, is born",
-      "category": "France",
-      "details": "Henri Matisse was born in Le Cateau-Cambrésis in northern France. He became a leading figure of Fauvism and modern art, known for intense colour, fluid drawing and works such as La Danse. Alongside Picasso, he helped define the revolutionary changes in twentieth-century painting and sculpture.",
-      "url": "https://en.wikipedia.org/wiki/Henri_Matisse"
+      "year": 1818,
+      "title": "Mary Shelley's Frankenstein is published",
+      "category": "Culture",
+      "details": "Frankenstein; or, The Modern Prometheus was first published anonymously in London, written by Mary Shelley, who had begun it at eighteen. Her story of Victor Frankenstein and the creature he creates founded modern science fiction and still shapes how we debate ambition, responsibility and what happens when creators abandon what they make.",
+      "url": "https://en.wikipedia.org/wiki/Frankenstein"
     }
   ]
 }
