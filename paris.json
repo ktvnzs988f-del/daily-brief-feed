@@ -1,6 +1,23 @@
 {
- "at": "2026-12-31T16:43:55Z",
+ "at": "2027-01-01T06:16:02Z",
  "alerts": [
+  {
+   "kind": "Concert",
+   "announced": "2026-12-30",
+   "day": "2027-01-12",
+   "time": "20:30",
+   "title": "Amin Al Aiedy",
+   "venue": "Studio de l'Ermitage",
+   "note": "Arab jazz quartet launches QAMAR",
+   "details": "Amin Al Aiedy brings his quartet to launch QAMAR, a new album weaving Arabic maqam melodies with contemporary jazz freedom, improvisation and shifting rhythms. The oud and nay player follows SHAMS, his Levant-inspired first album, with piano, double bass and drums.",
+   "genre": "Arab jazz",
+   "price": "from €16",
+   "onsale": "",
+   "pick": true,
+   "dormant": false,
+   "url": "https://concerts.paris/events/tour-amin-al-aiedy",
+   "status": "On sale"
+  },
   {
    "kind": "Show",
    "announced": "2026-12-29",
@@ -225,66 +242,6 @@
  ],
  "upcoming": [
   {
-   "kind": "Event",
-   "day": "2026-12-31",
-   "time": "",
-   "title": "Nouvel An aux Cèdres du Liban",
-   "venue": "Cèdres du Liban",
-   "note": "Lebanese New Year's Eve dinner.",
-   "details": "Les Cèdres du Liban serves a Lebanese New Year's Eve dinner near Montparnasse, built around twelve hot and cold mezze, mixed grills and Lebanese pastries. This family restaurant, open since 1972, pairs shish taouk and kafta with Lebanese music and party favours.",
-   "genre": "Lebanese",
-   "price": "from €65",
-   "onsale": "",
-   "pick": true,
-   "url": "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/359411-nouvel-an-2027-au-cedres-du-liban-a-paris-diner-libanais-a-65",
-   "status": "On sale"
-  },
-  {
-   "kind": "Event",
-   "day": "2026-12-31",
-   "time": "19:00",
-   "title": "New Year on the Champs-Élysées",
-   "venue": "Champs-Élysées",
-   "note": "Free; mapping 23:50, fireworks midnight.",
-   "details": "Paris closes the Champs-Élysées to traffic for a free New Year's Eve gathering, with a five-act video-mapping show projected onto the Arc de Triomphe from 23:50 and ten minutes of fireworks at midnight. It is the city's biggest countdown, drawing huge crowds along the avenue from Concorde.",
-   "genre": "Fireworks",
-   "price": "Free",
-   "onsale": "",
-   "pick": false,
-   "url": "https://www.paris.fr/evenements/le-feu-d-artifice-du-31-sur-les-champs-elysees-129226",
-   "status": "Announced"
-  },
-  {
-   "kind": "Event",
-   "day": "2026-12-31",
-   "time": "20:00",
-   "title": "Arabic House Night",
-   "venue": "Electric Paris",
-   "note": "New Year's Eve party.",
-   "details": "Arabic House Night turns Electric Paris into a New Year's Eve celebration where oriental melodies meet electronic music, live musicians and DJ sets. DJ Char Bell leads a 360-degree set blending Afro, oriental and melodic house, limited to 400 guests for an intimate countdown to 2027.",
-   "genre": "Arabic house",
-   "price": "from €65",
-   "onsale": "",
-   "pick": true,
-   "url": "https://shtgn.live/fr/events/parisnewyearevearabichousenight",
-   "status": "Selling fast"
-  },
-  {
-   "kind": "Event",
-   "day": "2026-12-31",
-   "time": "22:00",
-   "title": "Nouvel An — La Blëdvilloise",
-   "venue": "La Bellevilloise",
-   "note": "Maghreb and Middle East New Year's Eve.",
-   "details": "A New Year's Eve party by the La Blëdarde collective across several rooms of La Bellevilloise, mixing raï, chaâbi, electronic music and cabaret performances. The line-up draws on the Maghreb, the Middle East and their diasporas, with names including Nashwa, Guedra Guedra and Kabylie Minogue.",
-   "genre": "Arab party",
-   "price": "from €40",
-   "onsale": "",
-   "pick": true,
-   "url": "https://concerts.paris/events/serie-nouvel-an-la-bledvilloise-2026-12-31",
-   "status": "On sale"
-  },
-  {
    "kind": "Concert",
    "day": "2027-01-01",
    "time": "21:00",
@@ -345,6 +302,21 @@
    "status": "Announced"
   },
   {
+   "kind": "Show",
+   "day": "2027-01-03",
+   "time": "14:30",
+   "title": "Odyssée — Cirque de Pékin",
+   "venue": "Cirque Phénix",
+   "note": "Beijing circus acrobats on 3 January",
+   "details": "Odyssée is a wordless circus production by the Stars of the Beijing Circus, staged under the Cirque Phénix big top on the Pelouse de Reuilly. Around forty acrobats chain leaps, balances, hoop diving and aerial numbers to driving music, without animals.",
+   "genre": "Circus",
+   "price": "from €25",
+   "onsale": "",
+   "pick": false,
+   "url": "https://concerts.paris/en/events/serie-odyssee-par-les-etoiles-du-cirque-de-pekin-creation",
+   "status": "On sale"
+  },
+  {
    "kind": "Sport",
    "day": "2027-01-03",
    "time": "17:15",
@@ -358,14 +330,44 @@
    "pick": false,
    "url": "https://billetterie.parisfc.fr/fr/catalogue/match-journee-01",
    "status": "On sale"
+  },
+  {
+   "kind": "Show",
+   "day": "2027-01-04",
+   "time": "20:00",
+   "title": "Casse-Noisette",
+   "venue": "Casino de Paris",
+   "note": "Tchaikovsky's Christmas ballet on 4 January",
+   "details": "Casse-Noisette is Tchaikovsky's beloved Christmas ballet, following Clara, her nutcracker prince and a journey through snowflakes and sweets. This touring production by the St Petersburg Ballets Russes pairs Petipa's choreography with the famous score, in a gilded music-hall setting made for festive ballet.",
+   "genre": "Ballet",
+   "price": "from €39",
+   "onsale": "",
+   "pick": false,
+   "url": "https://www.ticketmaster.com/casse-noisette-billets/artist/1970988",
+   "status": "On sale"
+  },
+  {
+   "kind": "Exhibition",
+   "day": "2027-01-05",
+   "time": "10:00",
+   "title": "Mika Ninagawa: Alive with Shadows",
+   "venue": "Grand Palais",
+   "note": "Photography and installations to 21 March",
+   "details": "Alive with Shadows fills Grand Palais galleries with Mika Ninagawa's saturated photographs, videos and installations, made with her collective EiM. The Japanese artist explores beauty, nature and transience through flowers, light and shadow, ending in an immersive floral labyrinth of colour.",
+   "genre": "Photography",
+   "price": "from €12",
+   "onsale": "",
+   "pick": false,
+   "url": "https://www.musa.guide/en/discover/paris/exhibitions/grand-palais/mika-ninagawa-eim-alive-with-shadows",
+   "status": "On sale"
   }
  ],
  "suggestion": {
   "type": "Museum",
-  "day": "2026-12-31",
-  "title": "Musée Carnavalet",
-  "area": "Le Marais, 3rd",
-  "note": "Paris's history museum in two Marais mansions: period rooms and Proust's bedroom. Collections free, no booking; Tue-Sun 10:00-18:00, closed 1 January.",
-  "url": "https://www.carnavalet.paris.fr/visiter/informations-pratiques"
+  "day": "2027-01-01",
+  "title": "Musée de Cluny",
+  "area": "Latin Quarter, 5th",
+  "note": "Medieval art and the Lady and the Unicorn tapestries over Roman baths. Closed 1 January; go 2 January, last day for the Roman frigidarium before works. Tue-Sun 9:30-18:15.",
+  "url": "https://billetterie.musee-moyenage.fr/en/visit/2"
  }
 }
