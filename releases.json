@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T06:03:26Z",
+  "at": "2027-01-02T06:02:14Z",
   "releases": [
     {
       "artist": "Wael Kfoury",
@@ -17,6 +17,15 @@
       "day": "2026-12-31",
       "note": "Lyrics by Amr Tayam, music by Mostafa El Assal",
       "url": "https://www.youtube.com/watch?v=kKX7dTn4C8s",
+      "image": ""
+    },
+    {
+      "artist": "Tamer Hosny",
+      "title": "في القلب إنت (Acoustic Version)",
+      "type": "Song",
+      "day": "2026-12-31",
+      "note": "First track from the Mesh Hatkarar acoustic edition",
+      "url": "https://www.youtube.com/watch?v=Yh8fYUy3SGM",
       "image": ""
     }
   ],
