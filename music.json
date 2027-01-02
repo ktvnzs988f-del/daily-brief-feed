@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T06:53:15Z",
+ "at": "2027-01-02T06:46:18Z",
  "charts": [
   {
    "category": "Lebanon",
@@ -31,18 +31,18 @@
     },
     {
      "rank": 4,
+     "title": "اتاري",
+     "artist": "akhras & Wadih El Cheikh",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/22/b2/c022b283-c9ad-2226-e097-87edc93db8c1/5283024064936_Cover.jpg/600x600bb.jpg",
+     "artist_image": ""
+    },
+    {
+     "rank": 5,
      "title": "غزالي",
      "artist": "اليانا",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/99/14/dd9914d2-3b10-08d7-025b-a9f4e6ac948c/ticket.xqyogcig.jpg/600x600bb.jpg",
      "artist_image": "https://i.scdn.co/image/ab6772690000dd22e86d2ee4cd81fb9d591f8680",
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/elyanna-131075-v2.webp"
-    },
-    {
-     "rank": 5,
-     "title": "اتاري",
-     "artist": "akhras & Wadih El Cheikh",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/22/b2/c022b283-c9ad-2226-e097-87edc93db8c1/5283024064936_Cover.jpg/600x600bb.jpg",
-     "artist_image": ""
     },
     {
      "rank": 6,
@@ -53,11 +53,10 @@
     },
     {
      "rank": 7,
-     "title": "بي بي",
-     "artist": "الشامي",
-     "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/al-shami-13ac2c-v2.webp"
+     "title": "غدارة",
+     "artist": "الأخرس ونوردو",
+     "image": "https://artwork.anghcdn.co/webp/?id=281316741&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=281316741&size=296"
     },
     {
      "rank": 8,
@@ -69,10 +68,11 @@
     },
     {
      "rank": 9,
-     "title": "غدارة",
-     "artist": "الأخرس ونوردو",
-     "image": "https://artwork.anghcdn.co/webp/?id=281316741&size=456",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=281316741&size=296"
+     "title": "بي بي",
+     "artist": "الشامي",
+     "image": "https://artwork.anghcdn.co/webp/?id=287893082&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=288379413&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/al-shami-13ac2c-v2.webp"
     },
     {
      "rank": 10,
@@ -84,18 +84,18 @@
     },
     {
      "rank": 11,
+     "title": "صفصاف (feat. Al Walid Hallani)",
+     "artist": "Al Walid Hallani & Karl Husein",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/80/9b/f6809b10-4f65-9ef9-d5fe-35b488d1c110/5283024066091_Cover.jpg/600x600bb.jpg",
+     "artist_image": ""
+    },
+    {
+     "rank": 12,
      "title": "خاتم",
      "artist": "زيد خالد و أحمد ضياء",
      "image": "https://artwork.anghcdn.co/webp/?id=239769426&size=456",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=244191121&size=296",
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/ziad-khaled-ahmad-diaa-a74495-v2.webp"
-    },
-    {
-     "rank": 12,
-     "title": "صفصاف (feat. Al Walid Hallani)",
-     "artist": "Al Walid Hallani & Karl Husein",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/80/9b/f6809b10-4f65-9ef9-d5fe-35b488d1c110/5283024066091_Cover.jpg/600x600bb.jpg",
-     "artist_image": ""
     },
     {
      "rank": 13,
@@ -107,13 +107,6 @@
     },
     {
      "rank": 14,
-     "title": "نانو",
-     "artist": "TUL8TE & Saint Levant",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/e4/8f/e9e48fb1-33f2-487f-3eca-433ba3e8b0ca/cover.jpg/600x600bb.jpg",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=263197599&size=296"
-    },
-    {
-     "rank": 15,
      "title": "زينة",
      "artist": "الوليد الحلاني",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/f3/08/8af3085b-86e3-df26-57d8-d1a09c561685/cover.jpg/600x600bb.jpg",
@@ -121,20 +114,27 @@
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/walid-al-hallani-fbd291.webp"
     },
     {
+     "rank": 15,
+     "title": "نانو",
+     "artist": "TUL8TE & Saint Levant",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/e4/8f/e9e48fb1-33f2-487f-3eca-433ba3e8b0ca/cover.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=263197599&size=296"
+    },
+    {
      "rank": 16,
+     "title": "تعي",
+     "artist": "وائل كفوري",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/7c/87/3b7c8735-778c-7df1-92cc-39795c292dcb/6221117238696.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=284829312&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/wael-kfoury-b5a591.webp"
+    },
+    {
+     "rank": 17,
      "title": "تلات كلمات",
      "artist": "جاد نخلة",
      "image": "https://artwork.anghcdn.co/webp/?id=280933029&size=456",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=282465794&size=296",
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/jad-nakhla-3d8119.webp"
-    },
-    {
-     "rank": 17,
-     "title": "MASLA7JIYA / مصلحجية",
-     "artist": "سانت ليفانت",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/eb/ad/0debad8e-3cc9-e09c-ddfb-1de93e3f0ecc/823375385400_Cover.jpg/600x600bb.jpg",
-     "artist_image": "https://artwork.anghcdn.co/?id=272890849&size=296",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/saint-levant-a685bd.webp"
     },
     {
      "rank": 18,
@@ -146,18 +146,19 @@
     },
     {
      "rank": 19,
-     "title": "جمالو",
-     "artist": "آدم",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/5d/f1/c15df115-1820-ea6a-6337-e9ce505905b6/5283024060990_Cover.jpg/600x600bb.jpg",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=239964582&size=296"
-    },
-    {
-     "rank": 20,
      "title": "قلبي الغالي",
      "artist": "وائل كفوري",
      "image": "https://artwork.anghcdn.co/webp/?id=283534791&size=456",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=284829312&size=296",
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/wael-kfoury-b5a591.webp"
+    },
+    {
+     "rank": 20,
+     "title": "MASLA7JIYA / مصلحجية",
+     "artist": "سانت ليفانت",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/eb/ad/0debad8e-3cc9-e09c-ddfb-1de93e3f0ecc/823375385400_Cover.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/?id=272890849&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/saint-levant-a685bd.webp"
     }
    ]
   },
@@ -167,19 +168,19 @@
    "songs": [
     {
      "rank": 1,
-     "title": "ساعات",
-     "artist": "الماس",
-     "image": "https://artwork.anghcdn.co/webp/?id=285298490&size=456",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=185262621&size=296",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/almas-8aa68a.webp"
-    },
-    {
-     "rank": 2,
      "title": "ما تنسانيش",
      "artist": "بهاء سلطان",
      "image": "https://artwork.anghcdn.co/?id=287939457&size=456",
      "artist_image": "https://artwork.anghcdn.co/?id=172747971&size=296",
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/bahaa-sultan-83936a.webp"
+    },
+    {
+     "rank": 2,
+     "title": "ولاد الحلال",
+     "artist": "تامر عاشور",
+     "image": "https://artwork.anghcdn.co/webp/?id=269087078&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=269259255&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/tamer-ashour-dae828.webp"
     },
     {
      "rank": 3,
@@ -191,11 +192,11 @@
     },
     {
      "rank": 4,
-     "title": "ولاد الحلال",
-     "artist": "تامر عاشور",
-     "image": "https://artwork.anghcdn.co/webp/?id=269087078&size=456",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=269259255&size=296",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/tamer-ashour-dae828.webp"
+     "title": "ساعات",
+     "artist": "الماس",
+     "image": "https://artwork.anghcdn.co/webp/?id=285298490&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=185262621&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/almas-8aa68a.webp"
     },
     {
      "rank": 5,
@@ -207,22 +208,6 @@
     },
     {
      "rank": 6,
-     "title": "مافيش شبهك",
-     "artist": "حمزة نمرة",
-     "image": "https://artwork.anghcdn.co/webp/?id=286043586&size=456",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=286568455&size=296",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/hamza-namira-209d60.webp"
-    },
-    {
-     "rank": 7,
-     "title": "الحظ",
-     "artist": "ويجز",
-     "image": "https://artwork.anghcdn.co/?id=279993869&size=456",
-     "artist_image": "https://artwork.anghcdn.co/?id=239951469&size=296",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/wegz-4f7696.webp"
-    },
-    {
-     "rank": 8,
      "title": "شبابيك",
      "artist": "محمد منير",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/76/83/9d768394-f412-beb2-1b71-8a46ac612fc6/820233837132.jpg/600x600bb.jpg",
@@ -230,10 +215,26 @@
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/mohamed-mounir-a7ddea.webp"
     },
     {
-     "rank": 9,
+     "rank": 7,
      "title": "ضيّ (من فيلم سيرة أهل الضيّ)",
      "artist": "محمد منير",
      "image": "",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/mohamed-mounir-a7ddea.webp"
+    },
+    {
+     "rank": 8,
+     "title": "الحظ",
+     "artist": "ويجز",
+     "image": "https://artwork.anghcdn.co/?id=279993869&size=456",
+     "artist_image": "https://artwork.anghcdn.co/?id=239951469&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/wegz-4f7696.webp"
+    },
+    {
+     "rank": 9,
+     "title": "المريلة كوحلى",
+     "artist": "محمد منير",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c2/9f/a7/c29fa723-7336-e82b-b1a1-fbc8276aabaf/Ya_Eskenderia.jpg/600x600bb.jpg",
      "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/mohamed-mounir-a7ddea.webp"
     },
@@ -247,37 +248,13 @@
     },
     {
      "rank": 11,
-     "title": "روحي فيها",
-     "artist": "حمزة نمرة",
-     "image": "https://artwork.anghcdn.co/webp/?id=286043586&size=456",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=286568455&size=296",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/hamza-namira-209d60.webp"
-    },
-    {
-     "rank": 12,
-     "title": "طب دا كلام ياطيري",
-     "artist": "حمو المرشدي",
-     "image": "https://artwork.anghcdn.co/webp/?id=280612757&size=456",
-     "artist_image": "https://artwork.anghcdn.co/webp/?id=274938564&size=296",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/hammo-el-morshedy-a7e09d.webp"
-    },
-    {
-     "rank": 13,
      "title": "سوبريم",
      "artist": "عفروتو",
      "image": "https://artwork.anghcdn.co/webp/?id=276522401&size=456",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=261923537&size=296"
     },
     {
-     "rank": 14,
-     "title": "المريلة كوحلى",
-     "artist": "محمد منير",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c2/9f/a7/c29fa723-7336-e82b-b1a1-fbc8276aabaf/Ya_Eskenderia.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/mohamed-mounir-a7ddea.webp"
-    },
-    {
-     "rank": 15,
+     "rank": 12,
      "title": "مراية الحب",
      "artist": "تامر عاشور",
      "image": "https://artwork.anghcdn.co/webp/?id=269087078&size=456",
@@ -285,14 +262,30 @@
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/tamer-ashour-dae828.webp"
     },
     {
-     "rank": 16,
+     "rank": 13,
+     "title": "طب دا كلام ياطيري",
+     "artist": "حمو المرشدي",
+     "image": "https://artwork.anghcdn.co/webp/?id=280612757&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=274938564&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/hammo-el-morshedy-a7e09d.webp"
+    },
+    {
+     "rank": 14,
      "title": "نانو",
      "artist": "TUL8TE & Saint Levant",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/e4/8f/e9e48fb1-33f2-487f-3eca-433ba3e8b0ca/cover.jpg/600x600bb.jpg",
      "artist_image": "https://artwork.anghcdn.co/webp/?id=263197599&size=296"
     },
     {
-     "rank": 17,
+     "rank": 15,
+     "title": "مافيش شبهك",
+     "artist": "حمزة نمرة",
+     "image": "https://artwork.anghcdn.co/webp/?id=286043586&size=456",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=286568455&size=296",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/hamza-namira-209d60.webp"
+    },
+    {
+     "rank": 16,
      "title": "الشباب نباره",
      "artist": "حمو المرشدي",
      "image": "https://artwork.anghcdn.co/webp/?id=275295040&size=456",
@@ -300,12 +293,19 @@
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/hammo-el-morshedy-a7e09d.webp"
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "EL BADLA WEL FOSTAN",
      "artist": "abulhawa",
      "image": "https://artwork.anghcdn.co/webp/?id=287031488&size=456",
      "artist_image": "https://artwork.anghcdn.co/?id=268526634&size=296",
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/abulhawa-6ee844.webp"
+    },
+    {
+     "rank": 18,
+     "title": "جريئة اوي - A COLORS SHOW",
+     "artist": "TUL8TE & COLORS",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/16/d8/1716d894-4de6-0494-3568-5d36af85304e/840054915345.png/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=266956273&size=296"
     },
     {
      "rank": 19,
@@ -317,11 +317,10 @@
     },
     {
      "rank": 20,
-     "title": "لما النسيم",
-     "artist": "محمد منير",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/18/15/8b181516-d1ab-2737-c594-b12c068730f9/2001_Mohammed_Mounir_-_Ana_2alby_Masaken_Sha3beya.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000939b546588ee6fa93705438e10df",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/mohamed-mounir-a7ddea.webp"
+     "title": "لو تعرف",
+     "artist": "رامي صبري",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/79/b4/9879b499-a6b8-2ae4-4b7a-f4486b30199b/197048057292_cover.jpg/600x600bb.jpg",
+     "artist_image": "https://artwork.anghcdn.co/webp/?id=264895734&size=296"
     }
    ]
   },
@@ -347,22 +346,6 @@
     },
     {
      "rank": 3,
-     "title": "The End Of The World",
-     "artist": "SIENNA SPIRO",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101ffb0ab819bbd4502028cd1feb",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/sienna-spiro-c7cd63.webp"
-    },
-    {
-     "rank": 4,
-     "title": "the cure",
-     "artist": "Olivia Rodrigo",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/92/51/b9925128-dac6-2cef-5674-d5ebbe1a4e83/26UMGIM75556.rgb.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101fb14eb4dcfd2f3858bed06e44",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/olivia-rodrigo-3c25eb.webp"
-    },
-    {
-     "rank": 5,
      "title": "Housewife",
      "artist": "Tate McRae",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/600x600bb.jpg",
@@ -370,39 +353,7 @@
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/tate-mcrae-807b7f.webp"
     },
     {
-     "rank": 6,
-     "title": "Babydoll",
-     "artist": "Jamie Miller",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101feacc346eb50276f366ac542c",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/jamie-miller-51a167.webp"
-    },
-    {
-     "rank": 7,
-     "title": "Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
-     "artist": "Justice",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101f31f6a05c867dce1ef426c2e0",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/justice-5f9740-v2.webp"
-    },
-    {
-     "rank": 8,
-     "title": "back to friends",
-     "artist": "sombr",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d5/ad/5dd5ad1b-fabf-9218-77f0-3adbfd5328ac/054391237118.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101f78edaa6468cae153565c2c97",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/sombr-0f8b36.webp"
-    },
-    {
-     "rank": 9,
-     "title": "Ain't In LA",
-     "artist": "ADÉLA",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/c6/9a/53c69a6a-d1c4-0983-a20c-a67dceae554f/26UMGIM82372.rgb.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101f2005cc18964c60e22c4759b5",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/adela-572293.webp"
-    },
-    {
-     "rank": 10,
+     "rank": 4,
      "title": "Beauty And A Beat (w/ Nicki Minaj)",
      "artist": "Justin Bieber",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/600x600bb.jpg",
@@ -410,22 +361,45 @@
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/justin-bieber-c32af3.webp"
     },
     {
-     "rank": 11,
+     "rank": 5,
+     "title": "Babydoll",
+     "artist": "Jamie Miller",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101feacc346eb50276f366ac542c",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/jamie-miller-51a167.webp"
+    },
+    {
+     "rank": 6,
      "title": "Resenha 011 (w/ Mc Livinho, Mc Lele JP, MC Jvila, DLIMA7, Davi Motta, Iguzin, Mc Davi, Mc Don Juan, Gaab, MC Dricka, MC Mari)",
      "artist": "DG e Batidão Stronda",
      "image": "",
      "artist_image": ""
     },
     {
-     "rank": 12,
-     "title": "The One That Got Away",
-     "artist": "Katy Perry",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/d3/42/c8d342af-26d9-3ec2-c511-e1eaf860e299/13UABIM57787.rgb.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101fb2fc60388e7581b878a2a4a8",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/katy-perry-2b37d6.webp"
+     "rank": 7,
+     "title": "The End Of The World",
+     "artist": "SIENNA SPIRO",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101ffb0ab819bbd4502028cd1feb",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/sienna-spiro-c7cd63.webp"
     },
     {
-     "rank": 13,
+     "rank": 8,
+     "title": "Ain't In LA",
+     "artist": "ADÉLA",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/c6/9a/53c69a6a-d1c4-0983-a20c-a67dceae554f/26UMGIM82372.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f2005cc18964c60e22c4759b5",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/adela-572293.webp"
+    },
+    {
+     "rank": 9,
+     "title": "Billie Jean",
+     "artist": "Michael Jackson",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/188c4fec0fcdb8d074ca9d6a805afec38946c49c"
+    },
+    {
+     "rank": 10,
      "title": "Nicole Kidman",
      "artist": "ADÉLA",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/c6/9a/53c69a6a-d1c4-0983-a20c-a67dceae554f/26UMGIM82372.rgb.jpg/600x600bb.jpg",
@@ -433,15 +407,15 @@
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/adela-572293.webp"
     },
     {
-     "rank": 14,
-     "title": "Do I Wanna Know?",
-     "artist": "Arctic Monkeys",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg",
-     "artist_image": "",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/arctic-monkeys-25399e.webp"
+     "rank": 11,
+     "title": "Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
+     "artist": "Justice",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f31f6a05c867dce1ef426c2e0",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/justice-5f9740-v2.webp"
     },
     {
-     "rank": 15,
+     "rank": 12,
      "title": "Man I Need",
      "artist": "Olivia Dean",
      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/600x600bb.jpg",
@@ -449,40 +423,63 @@
      "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/olivia-dean-6f838e.webp"
     },
     {
-     "rank": 16,
-     "title": "Die With A Smile (w/ Bruno Mars)",
-     "artist": "Lady Gaga",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/ae/f2/11aef294-f57c-bab9-c9fc-529162984e62/24UMGIM85348.rgb.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101faadc18cac8d48124357c38e6",
-     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/lady-gaga-89a282.webp"
+     "rank": 13,
+     "title": "the cure",
+     "artist": "Olivia Rodrigo",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/92/51/b9925128-dac6-2cef-5674-d5ebbe1a4e83/26UMGIM75556.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101fb14eb4dcfd2f3858bed06e44",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/olivia-rodrigo-3c25eb.webp"
     },
     {
-     "rank": 17,
-     "title": "Iris",
-     "artist": "The Goo Goo Dolls",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2c/13/18/2c131801-00af-58b1-3cc2-13abf4ad5416/093624919162.jpg/600x600bb.jpg",
+     "rank": 14,
+     "title": "back to friends",
+     "artist": "sombr",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d5/ad/5dd5ad1b-fabf-9218-77f0-3adbfd5328ac/054391237118.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101f78edaa6468cae153565c2c97",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/sombr-0f8b36.webp"
+    },
+    {
+     "rank": 15,
+     "title": "Mr. Brightside",
+     "artist": "The Killers",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/64/9c/11649c80-2066-dba8-77a9-df7eecae26c1/17UM1IM06937.rgb.jpg/600x600bb.jpg",
      "artist_image": ""
     },
     {
+     "rank": 16,
+     "title": "The One That Got Away",
+     "artist": "Katy Perry",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/d3/42/c8d342af-26d9-3ec2-c511-e1eaf860e299/13UABIM57787.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101fb2fc60388e7581b878a2a4a8",
+     "figure_url": "https://raw.githubusercontent.com/ktvnzs988f-del/daily-brief-feed/main/figures/katy-perry-2b37d6.webp"
+    },
+    {
+     "rank": 17,
+     "title": "Choosin' Texas",
+     "artist": "Ella Langley",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000939bc4670378a4188c3174ef2ca9"
+    },
+    {
      "rank": 18,
-     "title": "Vuelve",
-     "artist": "Anuel AA",
-     "image": "",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101fa23ceb177745632b517cb7b2"
+     "title": "I Gotta Feeling",
+     "artist": "Black Eyed Peas",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/fc/47/42fc4794-3c69-8c00-e528-1c7e92b5ac93/09UMGIM13833.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab676167000012176f16382618eca2163b7aa43b"
     },
     {
      "rank": 19,
-     "title": "Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-     "artist": "Fuerza Regida",
-     "image": "https://i.scdn.co/image/ab67616d0000b27380028ec6e7fb8f21fb3ba153",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101fce436c411ab2436c7ab2c04d"
+     "title": "Every Breath You Take",
+     "artist": "The Police",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/b7/db/42b7dbe1-d13f-c600-5b78-daa57c5d0f08/06UMGIM50761.rgb.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/72fe2cadb69ab59960ae3dbd29618549e4432699"
     },
     {
      "rank": 20,
-     "title": "Sweater Weather",
-     "artist": "The Neighbourhood",
-     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/28/71/00/287100fb-5c31-0195-5343-e6b3625886d0/886443969834.jpg/600x600bb.jpg",
-     "artist_image": "https://i.scdn.co/image/ab6761610000101fdf0b5ac84376a0a4b2166816"
+     "title": "Love Me Not",
+     "artist": "Ravyn Lenae",
+     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/8c/6c/078c6c94-d38d-0451-d57b-23e957b569f8/075679660893.jpg/600x600bb.jpg",
+     "artist_image": "https://i.scdn.co/image/ab6761610000101fe881d4df24e1b39bd7154778"
     }
    ]
   }
