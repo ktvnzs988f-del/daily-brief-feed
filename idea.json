@@ -1,20 +1,20 @@
 {
-  "at": "2027-01-01T05:59:09Z",
-  "date": "2027-01-01",
+  "at": "2027-01-02T06:00:02Z",
+  "date": "2027-01-02",
   "idea": {
-    "author": "Erich Fromm",
-    "work": "The Art of Loving",
-    "title": "Love is a practice, not a feeling",
+    "author": "Camus",
+    "work": "Notebooks",
+    "title": "In the depth of winter, an invincible summer",
     "quote": "",
-    "paragraph": "Fromm argues that love is not mainly something that happens to us, or a feeling we wait to be struck by. Like music or painting, it is an art we learn through discipline, concentration and patience. Mature love means caring for another person, taking responsibility, respecting who they really are, and taking time to know them. That shifts the question from 'Am I loved enough?' to 'How am I practising love?' — in friendships, family, and even how we treat ourselves on lonely or difficult days.",
-    "try_today": "Notice one small act of care you can practise today, without waiting to feel inspired."
+    "paragraph": "Camus pictured a hard season outside and, underneath it, a steadier season within. That inner summer is not cheerfulness forced on top of pain, and it does not deny cold, loss, or long stretches when life feels bare. It is the part of a person that can still notice light, keep a promise to themselves, or begin again after a setback. Resilience, in this view, is less about defeating winter once and for all than about remembering that winter is not the whole of you. Even a small warmth, honestly kept, can carry a day.",
+    "try_today": "Notice one small sign of warmth today and write down where you found it."
   },
   "book": {
-    "title": "Atomic Habits",
-    "author": "James Clear",
-    "about": "A practical guide to building good habits and breaking bad ones through tiny, consistent changes. Clear shows how environment, identity and small improvements compound over time. It suits anyone who wants steady progress without relying on motivation alone.",
-    "rating": 4.0,
+    "title": "Beyond Good and Evil",
+    "author": "Friedrich Nietzsche",
+    "about": "Nietzsche's sharp, aphoristic challenge to inherited morality, herd thinking, and easy ideas about truth. It asks what values do to life, and imagines freer spirits who can question them. For readers who like philosophy that unsettles before it consoles.",
+    "rating": 4.4,
     "rating_source": "Open Library",
-    "url": "https://openlibrary.org/works/OL17930368W"
+    "url": "https://openlibrary.org/works/OL98174W"
   }
 }
