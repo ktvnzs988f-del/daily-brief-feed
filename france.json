@@ -1,29 +1,29 @@
 {
-  "at": "2027-01-01T05:58:49Z",
+  "at": "2027-01-02T05:59:30Z",
   "fun_fact": {
-    "title": "Pétanque means 'feet planted'",
-    "text": "In pétanque, players throw metal boules toward a small target ball called the cochonnet, trying to land closer than their opponents. The name comes from the Provençal expression pè tancat, meaning 'foot fixed', because players throw standing inside a circle with both feet on the ground. The modern game was codified in La Ciotat, in Provence, in 1907 or 1910.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Petanque_on_a_beach_of_Nice.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/P%C3%A9tanque"
+    "title": "The anthem written in Strasbourg",
+    "text": "France's national anthem, La Marseillaise, was written in Strasbourg in 1792 by Claude Joseph Rouget de Lisle, after France declared war on Austria. It was first called the \"Chant de Guerre pour l'Armée du Rhin\" — the War Song for the Army of the Rhine. It took its famous name from volunteers from Marseille who sang it as they marched to Paris.",
+    "image_url": "",
+    "source_url": "https://en.wikipedia.org/wiki/La_Marseillaise"
   },
   "hidden_gem": {
-    "name": "La Roque-Gageac",
-    "place": "Dordogne, Nouvelle-Aquitaine",
+    "name": "Riquewihr",
+    "place": "Haut-Rhin, Grand Est",
     "country": "France",
-    "text": "This small village sits between a steep cliff and the Dordogne river, its stone houses stacked along the water's edge, and it belongs to Les Plus Beaux Villages de France. Late spring and early autumn bring mild weather and quieter riverside paths. It is reached by road through the Dordogne valley.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/La_Roque-Gageac_-_01.jpg",
-    "url": "https://en.wikipedia.org/wiki/La_Roque-Gageac"
+    "text": "Riquewihr is a small medieval wine village in Alsace, ringed by old ramparts and lined with colourful half-timbered houses along one main street. Vineyards rise on the hills just outside the walls, and the village is at its loveliest in late spring or during the autumn grape harvest. It is an easy bus ride from Colmar, which has direct trains from Strasbourg.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/0_Riquewihr_%281%29.jpg",
+    "url": "https://en.wikipedia.org/wiki/Riquewihr"
   },
   "unsolved_mystery": {
-    "title": "Cicada 3301",
-    "text": "Between 2012 and 2014, three sets of elaborate puzzles appeared online under the name '3301', starting each January 4 and mixing cryptography, steganography and clues hidden in the physical world. The puzzles said they aimed to recruit 'intelligent individuals', and solvers who passed the early stages were led to private websites. The third puzzle remains unsolved, and who ran Cicada 3301, and for what real purpose, is still unknown. Its last verified signed message, in April 2017, warned that unsigned puzzles were not genuine.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/en/7/7e/Cicada_3301_logo.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Cicada_3301"
+    "title": "The Flannan Isles lighthouse keepers",
+    "text": "In December 1900, a relief ship reached the lighthouse on Eilean Mòr in Scotland's Outer Hebrides and found it empty: all three keepers had vanished. The lamp was cleaned and ready, a meal sat unfinished, and one set of oilskins remained, suggesting a keeper had gone out without them. No bodies were ever found. A freak wave sweeping the men away is the most common theory, but what actually happened that night remains unknown.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/St._Flannan%27s_Cell_and_Flannan_Isles_Lighthouse_-_geograph.org.uk_-_623920.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
   },
   "dark_history": {
-    "title": "The Great Emu War of 1932",
-    "text": "In late 1932, the Australian Army sent soldiers with Lewis machine guns into the Wheatbelt of Western Australia to cull emus that were damaging farmland around Campion. The birds scattered into small, fast-moving groups, proved surprisingly hard to kill, and were compared to 'tanks' by the Australian commander. Two attempts were largely ineffective, and the operation was abandoned amid public ridicule and sympathy for the emus. Farmers later relied on exclusion fences instead of soldiers.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deceased_emu_during_Emu_War.jpg",
-    "source_url": "https://en.wikipedia.org/wiki/Emu_War"
+    "title": "The Battle of Karánsebes, 1788",
+    "text": "On the night of 21–22 September 1788, during the Austro-Turkish War, Austrian troops camped near Karánsebes mistook each other for the enemy in the dark. Shouting and gunfire spread through the camp, units fired on one another, and the army fled in disorder, abandoning the town. When Ottoman forces arrived two days later, they found it undefended. Historians still debate the casualty figures, but the episode is remembered as one of history's worst friendly-fire incidents.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Picture_showing_Ottoman_Forces_advance_to_Caransebes.png",
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Kar%C3%A1nsebes"
   }
 }
