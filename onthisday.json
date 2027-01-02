@@ -1,41 +1,41 @@
 {
-  "at": "2027-01-01T05:56:28Z",
-  "date": "01-01",
+  "at": "2027-01-02T05:56:47Z",
+  "date": "01-02",
   "items": [
     {
-      "year": 1863,
-      "title": "Lincoln issues the Emancipation Proclamation",
+      "year": 1492,
+      "title": "Granada surrenders, ending the Reconquista",
       "category": "World",
-      "details": "During the American Civil War, President Abraham Lincoln declared enslaved people in the secessionist Confederate states legally free, changing the status of more than 3.5 million people. It turned the Union war effort into a fight against slavery itself, opened the army to formerly enslaved men, and paved the way for abolition nationwide two years later.",
-      "url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
+      "details": "The Emirate of Granada, the last Muslim-ruled state in Iberia, surrendered to Ferdinand and Isabella, ending the centuries-long Reconquista. The fall of the city completed the Catholic Monarchs' control of the peninsula and opened a decisive year in Spanish history, shaping the monarchy that soon sponsored voyages across the Atlantic and pursued religious uniformity at home.",
+      "url": "https://en.wikipedia.org/wiki/Reconquista"
     },
     {
-      "year": 1804,
-      "title": "Haiti proclaims independence from France",
-      "category": "World",
-      "details": "After a long revolution by enslaved people against French colonial rule in Saint-Domingue, Jean-Jacques Dessalines proclaimed the independence of Haiti. It became a state free from slavery and ruled by former captives, something almost unheard of in history, and it terrified slave-owning powers across the Americas while inspiring liberation movements for generations.",
-      "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
-    },
-    {
-      "year": 1999,
-      "title": "The euro is introduced in 11 EU countries",
-      "category": "World",
-      "details": "Eleven European Union countries, including France, Germany, Italy and Spain, adopted the euro as their common currency, at first for electronic payments and accounting. Notes and coins followed in 2002. The single currency reshaped daily life, travel and trade across Europe, and today it is the official money of most EU member states.",
-      "url": "https://en.wikipedia.org/wiki/Euro"
-    },
-    {
-      "year": 1983,
-      "title": "ARPANET switches to TCP/IP, creating the Internet",
+      "year": 1959,
+      "title": "Luna 1 becomes first craft to reach Moon's vicinity",
       "category": "Science",
-      "details": "The ARPANET, the United States research network that pioneered packet switching, officially switched to the TCP/IP protocol suite. That common language let different computer networks connect and exchange data reliably, becoming the technical foundation of the modern Internet that now carries communication, commerce and much of everyday life around the world.",
-      "url": "https://en.wikipedia.org/wiki/ARPANET"
+      "details": "The Soviet Union launched Luna 1 from Baikonur, sending the first spacecraft to reach the vicinity of the Moon and escape Earth's gravity into an orbit around the Sun. It missed its intended lunar impact, but the flight proved deep-space travel was possible and opened the race to explore the Moon.",
+      "url": "https://en.wikipedia.org/wiki/Luna_1"
     },
     {
-      "year": 1818,
-      "title": "Mary Shelley's Frankenstein is published",
+      "year": 1942,
+      "title": "Jean Moulin parachutes into occupied France",
+      "category": "France",
+      "details": "Jean Moulin was parachuted into the Alpilles during the night of 1 to 2 January as Charles de Gaulle's delegate, charged with uniting the main Resistance movements in southern France. His mission led toward a unified Resistance and the National Council of the Resistance in 1943, a cornerstone of wartime France.",
+      "url": "https://fr.wikipedia.org/wiki/Jean_Moulin"
+    },
+    {
+      "year": 1921,
+      "title": "R.U.R. premieres and gives the world 'robot'",
       "category": "Culture",
-      "details": "Frankenstein; or, The Modern Prometheus was first published anonymously in London, written by Mary Shelley, who had begun it at eighteen. Her story of Victor Frankenstein and the creature he creates founded modern science fiction and still shapes how we debate ambition, responsibility and what happens when creators abandon what they make.",
-      "url": "https://en.wikipedia.org/wiki/Frankenstein"
+      "details": "Karel Čapek's science-fiction play R.U.R. had its world premiere in Hradec Králové, introducing the word robot to English and to science fiction. Its factory-made artificial workers rebel against their creators, a story that still frames debates about automation, labour, artificial intelligence and what makes a being human.",
+      "url": "https://en.wikipedia.org/wiki/R.U.R."
+    },
+    {
+      "year": 2022,
+      "title": "Kazakhstan unrest erupts over fuel prices",
+      "category": "World",
+      "details": "Protests erupted in Kazakhstan after fuel price caps were lifted, then spread nationwide amid anger over poverty and government corruption. The unrest turned violent, especially in Almaty, and a crackdown left more than 200 people dead. It exposed deep fractures in Central Asia's largest state and shook a government long seen as stable.",
+      "url": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
     }
   ]
 }
