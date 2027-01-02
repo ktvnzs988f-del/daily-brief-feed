@@ -4,10 +4,7 @@ Written by `check.py` after each push. What to do with it is in `RULES.md`.
 
 ## news.json
 
-**Check**
-
-- Strikes hit southern Lebanon: the url is an X search. Use the exact post, or an article
-- Greece bans under-15 socials: the url is an X search. Use the exact post, or an article
+No problems.
 
 ## ai.json
 
