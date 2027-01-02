@@ -1,6 +1,18 @@
 {
- "at": "2027-01-01T18:13:32Z",
+ "at": "2027-01-02T10:15:24Z",
  "shows": [
+  {
+   "show": "Modern Wisdom",
+   "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/43f9c5ec-2c78-11f1-829e-cf442f3dd2a8/image/e08d2b90834839b26e20b003351ea4c0.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "latest": {
+    "title": "The Psychology Of People Who Refuse To Quit - Ross Edgley - #1196",
+    "published": "2027-01-02T06:00:00Z",
+    "duration_seconds": 5510,
+    "description": "Ross Edgley is an endurance athlete and an author. Expect to learn what happens in your brain the moment you decide to quit, how Ross survived 112 days swimming around Iceland, what ancient Viking warriors can teach us about overcoming pain, how to overcome fear in extreme situations, the hidden cos…",
+    "audio_url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB7870546624.mp3",
+    "episode_url": ""
+   }
+  },
   {
    "show": "The Joe Rogan Experience",
    "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/db931366-0578-11f2-b4cd-af9aed695881/image/4d169f6caebe4dac4c39e00ff801cee9.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
@@ -82,18 +94,6 @@
     "duration_seconds": 8494,
     "description": "What a year. And what a way to end it! Part 2 brings together voices on recovery, resilience, creativity and the courage to begin again. Going back through these conversations reminded me how much ground we’ve covered this year. Thank you for showing up for every conversation. I'm grateful for our c…",
     "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1112/traffic.megaphone.fm/VAOGC4524531753.mp3",
-    "episode_url": ""
-   }
-  },
-  {
-   "show": "Modern Wisdom",
-   "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/3260a8f0-2c78-11f1-96d5-f72f1d2893ec/image/e848c2f5763f6167ecf85785df3c578d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "latest": {
-    "title": "17 Lessons For 2027 - #1195",
-    "published": "2026-12-28T06:00:00Z",
-    "duration_seconds": 4719,
-    "description": "Get my free End Of Year Review Template here - https://chriswillx.com/review/ It’s the end of 2026 and to celebrate I thought I’d run through some of the best lessons I’ve picked up over the last 12 months. This year has had over 10,000 minutes of episodes produced so there was a lot to choose from…",
-    "audio_url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB5772853582.mp3",
     "episode_url": ""
    }
   }
